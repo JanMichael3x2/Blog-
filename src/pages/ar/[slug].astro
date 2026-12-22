@@ -1,0 +1,8 @@
+---
+import PostPage from '../../components/PostPage.astro';
+import { postsIn, slugOf } from '../../site';
+export async function getStaticPaths() {
+  return (await postsIn('ar')).map((post) => ({ params: { slug: slugOf(post) }, props: { post } }));
+}
+---
+<PostPage post={Astro.props.post} />

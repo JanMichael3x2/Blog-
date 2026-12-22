@@ -1,0 +1,23 @@
+---
+import Art from './Art.astro';
+import { showDate, urlOf, type Lang, type Post } from '../site';
+interface Props { posts: Post[]; lang: Lang; title: string; class?: string }
+const { posts, lang, title, class: extra } = Astro.props;
+---
+<section class:list={['posts', extra]}>
+  <div class="wrap">
+    <h2>{title}</h2>
+    <ul>
+      {posts.map((post) => (
+        <li>
+          <div class="thumb"><Art post={post} /></div>
+          <div>
+            <h3><a href={urlOf(post)}>{post.data.title}</a></h3>
+            <p>{post.data.description}</p>
+            <time datetime={post.data.date.toISOString().slice(0, 10)}>{showDate(post.data.date, lang)}</time>
+          </div>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>

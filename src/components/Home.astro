@@ -1,0 +1,30 @@
+---
+import Base from '../layouts/Base.astro';
+import PostList from './PostList.astro';
+import { home, phrases, postsIn, text, type Lang } from '../site';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = text[lang];
+const posts = await postsIn(lang);
+---
+<Base lang={lang} title={t.siteTitle} description={t.intro} otherUrl={home(lang === 'en' ? 'ar' : 'en')}>
+  <section class="hero">
+    <img class="art" src="/art/hero.svg" alt="" fetchpriority="high" />
+    <div class="wrap">
+      <h1>{t.headline}</h1>
+      <p>{t.intro}</p>
+    </div>
+  </section>
+  <PostList posts={posts} lang={lang} title={t.posts} />
+  <section class="phrases">
+    <div class="wrap">
+      <h2>{t.phrasesTitle}</h2>
+      <p>{t.phrasesIntro}</p>
+      <dl>
+        {phrases.map(([en, ar]) => (
+          <div><dt lang="en" dir="ltr">{en}</dt><dd lang="ar" dir="rtl">{ar}</dd></div>
+        ))}
+      </dl>
+    </div>
+  </section>
+</Base>

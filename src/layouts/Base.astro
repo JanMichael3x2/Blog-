@@ -1,0 +1,71 @@
+---
+import '@fontsource/lalezar/arabic.css';
+import '@fontsource/lalezar/latin.css';
+import '@fontsource-variable/readex-pro';
+import '../styles/global.css';
+import { text, home, type Lang } from '../site';
+
+interface Props {
+  lang: Lang;
+  title: string;
+  description: string;
+  /** Address of this page in the other language */
+  otherUrl: string;
+  image?: string;
+  type?: 'website' | 'article';
+  noindex?: boolean;
+}
+const { lang, title, description, otherUrl, image = '/og.png', type = 'website', noindex = false } = Astro.props;
+const t = text[lang];
+const other: Lang = lang === 'en' ? 'ar' : 'en';
+const full = (path: string) => new URL(path, Astro.site).href;
+const here = full(Astro.url.pathname);
+const en = lang === 'en' ? here : full(otherUrl);
+const ar = lang === 'ar' ? here : full(otherUrl);
+---
+<!doctype html>
+<html lang={lang} dir={t.dir}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {noindex ? <meta name="robots" content="noindex" /> : (
+      <Fragment>
+        <link rel="canonical" href={here} />
+        <link rel="alternate" hreflang="en" href={en} />
+        <link rel="alternate" hreflang="ar" href={ar} />
+        <link rel="alternate" hreflang="x-default" href={en} />
+      </Fragment>
+    )}
+    <link rel="alternate" type="application/rss+xml" title={t.siteTitle} href={`${home(lang)}rss.xml`} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#1c1613" />
+    <meta property="og:type" content={type} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={here} />
+    <meta property="og:image" content={full(image)} />
+    <meta property="og:locale" content={lang === 'ar' ? 'ar_AE' : 'en_GB'} />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <a class="skip" href="#content">{t.skip}</a>
+    <header class="top">
+      <div class="wrap">
+        <a class="brand" href={home(lang)}>{t.name}</a>
+        <a href={otherUrl} lang={other} hreflang={other}>{t.other}</a>
+      </div>
+    </header>
+    <main id="content"><slot /></main>
+    <footer class="foot">
+      <div class="wrap">
+        <p>{t.footer}</p>
+        <nav aria-label={t.name}>
+          <a href={home(lang)}>{t.all}</a>
+          <a href={`${home(lang)}rss.xml`}>{t.rss}</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

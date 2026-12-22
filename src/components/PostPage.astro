@@ -1,0 +1,31 @@
+---
+import { render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Art from './Art.astro';
+import PostList from './PostList.astro';
+import { home, langOf, postsIn, showDate, slugOf, text, urlOf, type Post } from '../site';
+interface Props { post: Post }
+const { post } = Astro.props;
+const lang = langOf(post);
+const other = lang === 'en' ? 'ar' : 'en';
+const t = text[lang];
+const { Content } = await render(post);
+// Same file name in the other language = the translation of this post.
+const twin = (await postsIn(other)).find((p) => slugOf(p) === slugOf(post));
+const more = (await postsIn(lang)).filter((p) => p.id !== post.id).slice(0, 2);
+---
+<Base lang={lang} title={`${post.data.title} | ${t.name}`} description={post.data.description}
+  otherUrl={twin ? urlOf(twin) : home(other)} image={post.data.cover?.src} type="article">
+  <article>
+    <header class="lead">
+      <div class="wrap">
+        <h1>{post.data.title}</h1>
+        <p>{post.data.description}</p>
+        <time datetime={post.data.date.toISOString().slice(0, 10)}>{showDate(post.data.date, lang)}</time>
+      </div>
+    </header>
+    <div class="wrap"><div class="figure"><Art post={post} labelled /></div></div>
+    <div class="prose"><Content /></div>
+  </article>
+  {more.length > 0 && <PostList posts={more} lang={lang} title={t.more} class="more" />}
+</Base>

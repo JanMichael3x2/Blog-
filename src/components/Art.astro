@@ -1,0 +1,27 @@
+---
+// A post's picture: its photo if it has one, otherwise one of the hair drawings.
+import { Image } from 'astro:assets';
+import { text, guards, langOf, type Post } from '../site';
+interface Props { post: Post; labelled?: boolean }
+const { post, labelled = false } = Astro.props;
+const { art, cover, coverAlt } = post.data;
+const t = text[langOf(post)];
+const growthMm = [6, 11, 16, 21];
+---
+{cover ? (
+  <Image src={cover} alt={labelled ? coverAlt : ''} widths={[480, 960, 1600]} sizes="(max-width: 700px) 100vw, 960px" loading={labelled ? 'eager' : 'lazy'} />
+) : (
+  <img class="art" src={`/art/${art}.svg`} alt="" width="1200" height="800" loading={labelled ? 'eager' : 'lazy'} />
+)}
+{labelled && !cover && art === 'fades' && (
+  <ul class="labels">{t.fades.map((name) => <li><b>{name}</b></li>)}</ul>
+)}
+{labelled && !cover && art === 'guards' && (
+  <Fragment>
+    <ul class="labels many">{guards.map(([n, mm]) => <li><b>{n}</b>{mm}</li>)}</ul>
+    <p class="unit">{t.guard === 'Guard' ? 'Guard number, and hair length in millimetres' : 'رقم المشط، وطول الشعر بالملّيمتر'}</p>
+  </Fragment>
+)}
+{labelled && !cover && art === 'growth' && (
+  <ul class="labels">{t.growth.map((name, i) => <li><b>{growthMm[i]} {t.mm}</b>{name}</li>)}</ul>
+)}

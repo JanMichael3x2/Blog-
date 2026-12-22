@@ -1,0 +1,18 @@
+{
+  "name": "newlook-blog",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "art": "node scripts/art.mjs"
+  },
+  "dependencies": {
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.8",
+    "@fontsource-variable/readex-pro": "^5.3.1",
+    "@fontsource/lalezar": "^5.3.1",
+    "astro": "^7.5.3"
+  }
+}
