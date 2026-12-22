@@ -31,6 +31,15 @@ Write the post here.
 
 Save to the `main` branch and the site rebuilds by itself once hosting is connected.
 
+## "Coming soon" switch
+
+`site.config.mjs` holds one line: `export const comingSoon = true;`
+
+- `true`: visitors see only the "Coming soon" page at `/` and `/ar/`. The posts are not published, the RSS feeds are empty, and search engines are told not to list the page.
+- `false`: the blog is open, with the home page, every post and the RSS feeds.
+
+Change the word, save to `main`, and the site rebuilds. The page itself is `src/components/ComingSoon.astro`, and its words are the `soon…` lines in `src/site.ts`.
+
 ## Change the fixed words
 
 Headlines, buttons and the English/Arabic phrase list are all in `src/site.ts`. Colours are at the top of `src/styles/global.css`.
@@ -45,15 +54,24 @@ npm run dev      # preview at http://localhost:4321
 npm run build    # final site in dist/
 ```
 
-## Put it online (Cloudflare Pages)
+## Put it online (GitHub Pages)
 
-1. In Cloudflare: **Workers & Pages**, create a Pages project, connect GitHub and pick this repository.
-2. Build command `npm run build`, output folder `dist`.
-3. After the first deploy, open **Custom domains** in the project and add `blog.newlookbusinessae.com`.
-4. In IONOS, in the DNS settings for `newlookbusinessae.com`, add one record:
+Already in place:
+
+- `.github/workflows/deploy.yml` builds the site and publishes it every time `main` changes.
+- In IONOS, the DNS settings for `newlookbusinessae.com` have this record:
 
 | Type | Host name | Points to |
 |---|---|---|
-| CNAME | `blog` | `<project-name>.pages.dev` |
+| CNAME | `blog` | `janmichael3x2.github.io` |
 
-Do step 3 before step 4. Leave every other record and the name servers alone: the main site and email use them.
+Leave every other record and the name servers alone: the main site and email use them.
+
+Still to do once, in this repository's **Settings** on GitHub:
+
+1. GitHub Pages on the free plan works only for a public repository. Either make this repository public (**General**, at the bottom) or move the account to a paid plan.
+2. **Pages**: under "Build and deployment", set Source to **GitHub Actions**.
+3. **Pages**: under "Custom domain", type `blog.newlookbusinessae.com` and save. The `public/CNAME` file does not do this by itself.
+4. When GitHub has issued the certificate, tick **Enforce HTTPS**.
+
+Then run the "Deploy blog to GitHub Pages" workflow again from the **Actions** tab, or save any change to `main`.

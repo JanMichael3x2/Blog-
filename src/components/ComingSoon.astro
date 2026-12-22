@@ -1,0 +1,212 @@
+---
+// The page visitors see while `comingSoon` is true in src/site.ts.
+// It has its own look (soft cards) and does not use the blog's layout or global.css.
+import '@fontsource-variable/plus-jakarta-sans';
+import '@fontsource/tajawal/400.css';
+import '@fontsource/tajawal/700.css';
+import '@fontsource/tajawal/800.css';
+import { allPosts, home, text, type Lang } from '../site';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = text[lang];
+const other: Lang = lang === 'en' ? 'ar' : 'en';
+// Real titles of the newest finished posts, shown as plain text (the posts stay hidden).
+const first = (await allPosts(lang)).slice(0, 3);
+const here = new URL(Astro.url.pathname, Astro.site).href;
+---
+<!doctype html>
+<html lang={lang} dir={t.dir}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{t.soonTitle}</title>
+    <meta name="description" content={t.intro} />
+    <meta name="robots" content="noindex" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#edf3ee" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={t.soonTitle} />
+    <meta property="og:description" content={t.intro} />
+    <meta property="og:url" content={here} />
+  </head>
+  <body class={lang}>
+    <div class="page">
+      <header class="bar">
+        <span class="brand">{t.name}</span>
+        <a class="lang" href={home(other)} lang={other} hreflang={other}>{t.other}</a>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="copy">
+            <ul class="chips">
+              <li class="chip on">{t.soonChip}</li>
+              <li class="chip"><span lang="en">English</span> · <span lang="ar">العربية</span></li>
+            </ul>
+            <h1>{t.soonHeadline}</h1>
+            <p class="lede">{t.intro}</p>
+            <a class="btn" href="https://newlookbusinessae.com">
+              {t.soonVisit}
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="M13 6l6 6-6 6" /></svg>
+            </a>
+          </div>
+          <div class="art" aria-hidden="true">
+            <svg viewBox="0 0 280 220">
+              <rect x="56" y="26" width="190" height="122" rx="22" fill="#c9e2d4" transform="rotate(8 151 87)" />
+              <rect x="36" y="44" width="190" height="122" rx="22" fill="#f4f9f6" transform="rotate(-5 131 105)" />
+              <rect x="46" y="70" width="190" height="122" rx="22" fill="#ffffff" />
+              <circle cx="80" cy="104" r="13" fill="#1f6b4a" />
+              <rect x="104" y="97" width="102" height="14" rx="7" fill="#14261c" />
+              <rect x="67" y="134" width="148" height="10" rx="5" fill="#dfe8e2" />
+              <rect x="67" y="156" width="108" height="10" rx="5" fill="#dfe8e2" />
+            </svg>
+          </div>
+        </section>
+
+        {first.length > 0 && (
+          <section class="firsts" aria-labelledby="first-up">
+            <h2 id="first-up">{t.soonFirst}</h2>
+            <ol>
+              {first.map((post, i) => (
+                <li><span class="num" aria-hidden="true">{i + 1}</span><span>{post.data.title}</span></li>
+              ))}
+            </ol>
+          </section>
+        )}
+      </main>
+
+      <footer>{t.soonPlace}</footer>
+    </div>
+  </body>
+</html>
+
+<style>
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    --ground: #edf3ee;
+    --card: #ffffff;
+    --ink: #14261c;
+    --text: #3b4c43;
+    --muted: #55675d;
+    --accent: #1f6b4a;
+    --mint: #e0efe6;
+    --pale: #f3f7f4;
+    --latin: 'Plus Jakarta Sans Variable', 'Tajawal', system-ui, sans-serif;
+    --arabic: 'Tajawal', 'Plus Jakarta Sans Variable', 'Segoe UI', Tahoma, sans-serif;
+    margin: 0;
+    background: var(--ground);
+    color: var(--text);
+    font: 400 17px/1.7 var(--latin);
+    overflow-x: clip;
+  }
+  body.ar { font-family: var(--arabic); font-size: 18px; line-height: 1.8; }
+  .page, .page * { box-sizing: border-box; min-width: 0; }
+  .page {
+    max-width: 1010px;
+    min-height: 100svh;
+    margin: 0 auto;
+    padding: 20px clamp(16px, 5vw, 40px) 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+  /* Top bar */
+  .bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    background: var(--card);
+    border-radius: 999px;
+    padding: 8px;
+    padding-inline-start: 26px;
+  }
+  .brand { font-weight: 800; font-size: 18px; line-height: 1.3; color: var(--ink); }
+  .lang {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 22px;
+    border-radius: 999px;
+    background: var(--mint);
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 1.3;
+    text-decoration: none;
+  }
+  .lang:lang(ar), .chip :lang(ar) { font-family: var(--arabic); }
+  .lang:lang(en), .chip :lang(en) { font-family: var(--latin); }
+  .lang:hover { background: var(--accent); color: #ffffff; }
+
+  /* The main card */
+  main { margin-block: auto; display: flex; flex-direction: column; gap: 16px; }
+  .hero {
+    background: var(--card);
+    border-radius: 28px;
+    padding: clamp(22px, 4.4vw, 44px);
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    gap: clamp(20px, 4vw, 44px);
+    align-items: stretch;
+  }
+  .copy { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 20px; padding-block: clamp(4px, 2vw, 22px); }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+  .chip { font-size: 13px; font-weight: 700; line-height: 1.5; padding: 6px 14px; border-radius: 999px; background: var(--pale); color: var(--muted); }
+  .chip.on { background: var(--mint); color: var(--accent); }
+  h1 {
+    margin: 0;
+    font-family: inherit;
+    font-weight: 800;
+    font-size: clamp(36px, 5.4vw, 60px);
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    text-wrap: balance;
+  }
+  .ar h1 { line-height: 1.25; letter-spacing: 0; }
+  .lede { margin: 0; font-size: clamp(17px, 1.7vw, 19px); max-width: 30em; }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 52px;
+    padding: 0 28px;
+    border-radius: 999px;
+    background: var(--accent);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 1.3;
+    text-decoration: none;
+  }
+  .btn:hover { background: var(--ink); }
+  .btn svg { flex: none; }
+  .ar .btn svg { transform: translateY(-2px) scaleX(-1); }
+  .art { background: var(--mint); border-radius: 22px; padding: 18px; display: flex; align-items: center; justify-content: center; }
+  .art svg { display: block; width: 100%; max-width: 300px; height: auto; }
+
+  /* First posts */
+  .firsts h2 { margin: 6px 8px 10px; font-family: inherit; font-size: 14px; font-weight: 700; line-height: 1.5; letter-spacing: 0; color: var(--muted); }
+  .firsts ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 16px; }
+  .firsts li { background: var(--card); border-radius: 24px; padding: 18px 20px; display: flex; align-items: center; gap: 14px; font-weight: 700; line-height: 1.4; color: var(--ink); }
+  .ar .firsts li { line-height: 1.45; }
+  .num { flex: none; width: 34px; height: 34px; border-radius: 999px; background: var(--mint); color: var(--accent); font-weight: 800; font-size: 15px; display: flex; align-items: center; justify-content: center; }
+
+  footer { text-align: center; font-size: 13px; line-height: 1.6; color: var(--muted); padding-top: 2px; }
+
+  /* Tajawal draws its letters high in the line, so one-line Arabic labels get a small push down. */
+  .ar .brand { padding-top: 0.22em; }
+  .ar .chip.on { padding-block: calc(6px + 0.2em) calc(6px - 0.2em); }
+  .ar .btn, .lang:lang(ar) { padding-top: 0.26em; }
+
+  @media (max-width: 720px) {
+    .hero { grid-template-columns: minmax(0, 1fr); }
+    .art { order: -1; padding: 10px; }
+    .art svg { max-width: 210px; }
+    .bar { padding-inline-start: 20px; }
+  }
+</style>

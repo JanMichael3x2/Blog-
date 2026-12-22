@@ -1,4 +1,6 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
+// The "Coming soon" switch lives in site.config.mjs, at the top of the project.
+import { comingSoon } from '../site.config.mjs';
 
 export type Lang = 'en' | 'ar';
 export type Post = CollectionEntry<'posts'>;
@@ -26,6 +28,12 @@ export const text = {
     lostText: 'The link may be old or mistyped. All the posts are on the home page.',
     fades: ['Low', 'Mid', 'High'],
     growth: ['Fresh cut', '2 weeks', '4 weeks', '6 weeks'],
+    soonTitle: 'Blog coming soon | New Look 1973',
+    soonChip: 'Blog',
+    soonHeadline: 'Our blog is coming soon',
+    soonFirst: 'First up',
+    soonVisit: 'Visit our website',
+    soonPlace: 'New Look 1973 Gents Salon · Umm Al Sheif, Dubai',
   },
   ar: {
     dir: 'rtl',
@@ -48,6 +56,12 @@ export const text = {
     lostText: 'قد يكون الرابط قديمًا أو مكتوبًا بشكل خاطئ. تجد كل المقالات في الصفحة الرئيسية.',
     fades: ['منخفض', 'متوسط', 'عالٍ'],
     growth: ['بعد القص', 'أسبوعان', '4 أسابيع', '6 أسابيع'],
+    soonTitle: 'المدونة قريبًا | نيو لوك 1973',
+    soonChip: 'المدونة',
+    soonHeadline: 'مدونتنا تنطلق قريبًا',
+    soonFirst: 'أولى المقالات',
+    soonVisit: 'زوروا موقعنا',
+    soonPlace: 'نيو لوك 1973 · أم الشيف، دبي',
   },
 } as const;
 
@@ -70,9 +84,15 @@ export const slugOf = (post: Post) => post.id.split('/')[1];
 export const langOf = (post: Post) => post.id.split('/')[0] as Lang;
 export const urlOf = (post: Post) => home(langOf(post)) + slugOf(post) + '/';
 
-export async function postsIn(lang: Lang) {
+/** Every finished post in one language, newest first. */
+export async function allPosts(lang: Lang): Promise<Post[]> {
   const all = await getCollection('posts', (p) => p.id.startsWith(lang + '/') && !p.data.draft);
   return all.sort((a, b) => +b.data.date - +a.data.date || a.id.localeCompare(b.id));
+}
+
+/** The posts visitors can open. None while the blog is "coming soon". */
+export async function postsIn(lang: Lang): Promise<Post[]> {
+  return comingSoon ? [] : allPosts(lang);
 }
 
 export const showDate = (date: Date, lang: Lang) =>
