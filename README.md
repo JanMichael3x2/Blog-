@@ -38,7 +38,7 @@ Save to the `main` branch and the site rebuilds by itself once hosting is connec
 - `true`: visitors see only the "Coming soon" page at `/` and `/ar/`. The posts are not published, the RSS feeds are empty, and search engines are told not to list the page.
 - `false`: the blog is open, with the home page, every post and the RSS feeds.
 
-Change the word, save to `main`, and the site rebuilds. The page itself is `src/components/ComingSoon.astro`, and its words are the `soon…` lines in `src/site.ts`.
+Change the word, save to `main`, and the site rebuilds. The page itself is `src/components/ComingSoon.astro`. Its colours are at the top of that file's style block, and its words are the `soon…` lines and `crest` in `src/site.ts`.
 
 ## Change the fixed words
 

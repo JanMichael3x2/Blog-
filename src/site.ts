@@ -30,7 +30,8 @@ export const text = {
     growth: ['Fresh cut', '2 weeks', '4 weeks', '6 weeks'],
     soonTitle: 'Blog coming soon | New Look 1973',
     soonChip: 'Blog',
-    soonHeadline: 'Our blog is coming soon',
+    soonHeadline: 'Our blog is',
+    soonHeadlineGold: 'coming soon',
     soonFirst: 'First up',
     soonVisit: 'Visit our website',
     soonPlace: 'New Look 1973 Gents Salon · Umm Al Sheif, Dubai',
@@ -58,12 +59,16 @@ export const text = {
     growth: ['بعد القص', 'أسبوعان', '4 أسابيع', '6 أسابيع'],
     soonTitle: 'المدونة قريبًا | نيو لوك 1973',
     soonChip: 'المدونة',
-    soonHeadline: 'مدونتنا تنطلق قريبًا',
+    soonHeadline: 'مدونتنا',
+    soonHeadlineGold: 'تنطلق قريبًا',
     soonFirst: 'أولى المقالات',
     soonVisit: 'زوروا موقعنا',
     soonPlace: 'نيو لوك 1973 · أم الشيف، دبي',
   },
 } as const;
+
+/** The brand mark on the "Coming soon" page. It stays in English in both languages. */
+export const crest = { top: 'New Look', year: '1973', bottom: 'Gents Salon · Dubai' };
 
 export const phrases = [
   ['Low fade, number 2 on the sides', 'تدريج منخفض، ورقم 2 على الجوانب'],
