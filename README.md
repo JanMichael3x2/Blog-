@@ -28,8 +28,16 @@ Write the post here.
 - The file name becomes the address: `/textured-crop/` and `/ar/textured-crop/`.
 - `cover` is optional. Put the photo in the same folder as the post. Without one, the post gets a drawing.
 - Add `draft: true` to keep a post off the site until it is ready.
+- `art` picks the drawing when there is no photo: `fades`, `guards`, `growth`, `faces`, `taper`, `products`, `beard`, `types`, or `plain` (used when `art` is left out). The drawings are made by `npm run art`.
+- Each post ends with "Say it at the chair": the request in both languages, written as a quote.
 
 Save to the `main` branch and the site rebuilds by itself once hosting is connected.
+
+## Week 1 drafts
+
+The seven posts for the first week of daily publishing are in the posts folders, dated 23 to 29 December 2026 and marked `draft: true`. To publish one, remove its `draft` line in both languages and set its real date.
+
+To see drafts in a private build, turn the "Coming soon" switch off for that build only and run `PREVIEW_DRAFTS=1 npm run build`.
 
 ## "Coming soon" switch
 
@@ -42,7 +50,7 @@ Change the word, save to `main`, and the site rebuilds. The page itself is `src/
 
 ## Change the fixed words
 
-Headlines, buttons and the English/Arabic phrase list are all in `src/site.ts`. Colours are at the top of `src/styles/global.css`.
+Headlines, buttons and the English/Arabic phrase list are all in `src/site.ts`. Colours are at the top of `src/styles/global.css`. The blog pages use the same black and gold as the "Coming soon" page.
 
 ## Run it on a computer
 

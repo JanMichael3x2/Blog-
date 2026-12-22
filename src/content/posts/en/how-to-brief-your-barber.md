@@ -1,0 +1,38 @@
+---
+title: How to tell your barber exactly what you want
+description: '"Short on the sides, a bit off the top" can mean a dozen haircuts. Five details turn it into one.'
+date: 2026-12-29
+draft: true
+---
+
+"Short on the sides and a little off the top" describes a dozen different haircuts. Your barber is not guessing badly. He has been given too little to work with. Five details turn a vague request into one clear haircut.
+
+## 1. Bring a photo
+
+A picture settles most questions at once. Choose one of somebody whose hair is like yours in thickness and curl, and bring a side view if you can.
+
+## 2. Give lengths as numbers
+
+For clipper work, say the guard number: a 2 leaves 6 mm. For scissor work, show the length with your fingers, or say how many centimetres to take off. [What clipper numbers really mean](/clipper-guard-numbers/) has the full scale.
+
+## 3. Describe the sides and back
+
+Say whether you want a taper or a fade, and how high it should go. Two posts explain the choices: [Taper or fade](/taper-vs-fade/) and [Low, mid or high fade?](/low-mid-high-fade/).
+
+## 4. Choose the neckline
+
+At the back, the hairline can be tapered, rounded or squared. A tapered neckline follows the natural hairline and grows out softly. A squared one looks sharp on the day, but it is the first place to show regrowth.
+
+## 5. Say how you live with it
+
+Tell him how you style your hair on a normal morning, which products you use and when you last had it cut. That tells him how much to leave, and where.
+
+## Before he starts
+
+Repeat the plan back in one sentence and ask whether it will work with your hair. If he suggests a change, listen. He can see the back of your head, and you cannot.
+
+## Say it at the chair
+
+> "Number 2 on the sides with a low taper, two centimetres off the top, and leave the neckline natural."
+>
+> <span lang="ar" dir="rtl">«رقم 2 على الجوانب مع تيبر منخفض، وقصّ سنتيمترين من الأعلى، واترك حدّ الرقبة طبيعيًا.»</span>

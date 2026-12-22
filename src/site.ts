@@ -28,6 +28,11 @@ export const text = {
     lostText: 'The link may be old or mistyped. All the posts are on the home page.',
     fades: ['Low', 'Mid', 'High'],
     growth: ['Fresh cut', '2 weeks', '4 weeks', '6 weeks'],
+    faces: ['Oval', 'Round', 'Square', 'Oblong', 'Heart', 'Diamond', 'Triangle'],
+    taper: ['Taper', 'Fade'],
+    beard: ['Hard line', 'Blended'],
+    types: ['Straight', 'Wavy', 'Curly', 'Coily'],
+    products: [['Clay', 'Matte'], ['Wax', 'Low shine'], ['Pomade', 'Shine'], ['Gel', 'Wet look']],
     soonTitle: 'Blog coming soon | New Look 1973',
     soonChip: 'Blog',
     soonHeadline: 'Our blog is',
@@ -57,6 +62,11 @@ export const text = {
     lostText: 'قد يكون الرابط قديمًا أو مكتوبًا بشكل خاطئ. تجد كل المقالات في الصفحة الرئيسية.',
     fades: ['منخفض', 'متوسط', 'عالٍ'],
     growth: ['بعد القص', 'أسبوعان', '4 أسابيع', '6 أسابيع'],
+    faces: ['بيضاوي', 'دائري', 'مربّع', 'مستطيل', 'قلب', 'ماسي', 'مثلّث'],
+    taper: ['تيبر', 'فيد'],
+    beard: ['خط حادّ', 'دمج متدرّج'],
+    types: ['أملس', 'مموّج', 'مجعّد', 'شديد التجعيد'],
+    products: [['كلاي', 'مطفي'], ['واكس', 'لمعة خفيفة'], ['بوميد', 'لامع'], ['جل', 'مظهر مبلول']],
     soonTitle: 'المدونة قريبًا | نيو لوك 1973',
     soonChip: 'المدونة',
     soonHeadline: 'مدونتنا',
@@ -89,9 +99,12 @@ export const slugOf = (post: Post) => post.id.split('/')[1];
 export const langOf = (post: Post) => post.id.split('/')[0] as Lang;
 export const urlOf = (post: Post) => home(langOf(post)) + slugOf(post) + '/';
 
+// Posts marked `draft: true` stay off the site. A private preview build includes them: PREVIEW_DRAFTS=1 npm run build
+const withDrafts = process.env.PREVIEW_DRAFTS === '1';
+
 /** Every finished post in one language, newest first. */
 export async function allPosts(lang: Lang): Promise<Post[]> {
-  const all = await getCollection('posts', (p) => p.id.startsWith(lang + '/') && !p.data.draft);
+  const all = await getCollection('posts', (p) => p.id.startsWith(lang + '/') && (withDrafts || !p.data.draft));
   return all.sort((a, b) => +b.data.date - +a.data.date || a.id.localeCompare(b.id));
 }
 

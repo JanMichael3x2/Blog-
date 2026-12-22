@@ -13,7 +13,7 @@ const posts = defineCollection({
       cover: image().optional(),
       coverAlt: z.string().default(''),
       // Built-in drawing used when there is no photo
-      art: z.enum(['fades', 'guards', 'growth', 'plain']).default('plain'),
+      art: z.enum(['fades', 'guards', 'growth', 'faces', 'taper', 'products', 'beard', 'types', 'plain']).default('plain'),
       draft: z.boolean().default(false),
     }),
 });

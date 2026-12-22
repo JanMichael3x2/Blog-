@@ -25,3 +25,9 @@ const growthMm = [6, 11, 16, 21];
 {labelled && !cover && art === 'growth' && (
   <ul class="labels">{t.growth.map((name, i) => <li><b>{growthMm[i]} {t.mm}</b>{name}</li>)}</ul>
 )}
+{labelled && !cover && (art === 'faces' || art === 'taper' || art === 'beard' || art === 'types') && (
+  <ul class:list={['labels', art === 'faces' && 'words']}>{t[art].map((name) => <li><b>{name}</b></li>)}</ul>
+)}
+{labelled && !cover && art === 'products' && (
+  <ul class="labels">{t.products.map(([name, finish]) => <li><b>{name}</b>{finish}</li>)}</ul>
+)}
