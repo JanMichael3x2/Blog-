@@ -38,13 +38,13 @@ Write the post here.
 - The file name becomes the address: `/textured-crop/`, `/ar/textured-crop/`, `/hi/textured-crop/`.
 - `section` is one of `face`, `cut`, `styling`, `life`, `beard`, `care`, `chair`.
 - `art` picks the drawing: `fades`, `guards`, `growth`, `faces`, `taper`, `products`, `beard`, `types`, or `plain`. The drawings are made by `npm run art`.
-- `photo` names an entry in `src/data/photos.json`: `{ "file": "/photos/name.jpg", "thumb": "/photos/name-640.jpg", "width": 1600, "height": 900 }`, with the files in `public/photos/`. While an entry is `null` the drawing is the cover. For a stock photo add `"by"`, `"source"` and `"url"`, and the credit line shows under the picture.
-- The ten covers now in `public/photos/` are illustrations drawn by `tools/paint.py` (no photographs, no outside files). To draw a cover for a new post, add a scene to `scene()` in that file and run `pip install cairocffi opencv-python-headless numpy`, then `python3 tools/paint.py public/photos <name>`. It writes `<name>.jpg` (1600×900) and `<name>-640.jpg`.
-- `draft: true` keeps a post off the site until it is ready. Remove it, and set the real date, to publish.
+- `photo` names an entry in `src/data/photos.json`: `{ "file": "/photos/name.jpg", "mid": "/photos/name-960.jpg", "thumb": "/photos/name-640.jpg", "width": 1600, "height": 900 }`, with the three files in `public/photos/`. While an entry is `null` the drawing is the cover.
+- Covers are illustrations drawn by `tools/paint.py` (no photographs, no outside files). For a new post: `pip install cairocffi opencv-python-headless numpy pillow`, then `python3 tools/paint.py public/photos <post-name> --like <scene> --seed 7`. It redraws one of the ten scenes (`fade`, `taper`, `beard`, `hair-type`, `face-shape`, `confidence`, `briefing`, `how-often`, `clippers`, `products`) with other lights, skin, hair colour and fade height, and writes the three sizes. Look at the picture before using it; change the seed if it looks wrong. Never add hands or close-up faces.
+- `"draft": true` keeps a post off the site until its day. `python3 tools/publish_next.py` publishes the next waiting post.
 - Links to other posts are written with the language in front, for example `/hi/taper-vs-fade/` (English: `/taper-vs-fade/`).
 - Each post ends with "Say it at the chair": the request in the post's language and, under it, in English (Arabic on the English pages).
 
-Save to the `main` branch and the site rebuilds by itself once hosting is connected.
+Save to the `main` branch and the site rebuilds by itself.
 
 ## Search engines
 
@@ -54,11 +54,30 @@ Every page carries its own search title and description, a link to the same page
 - Use the other `keywords` in the section headings where they fit naturally.
 - `coverAlt` describes the photo in the page's language.
 
-## Drafts
+## Waiting posts
 
-The blog opened on 23 December 2026 with post No. 1. Posts 2 to 10 are written and wait in `src/data/posts.json` with `"draft": true` and the date each one is due, one a day from 24 December 2026. To publish one, remove its `draft` mark (and correct its date if the day has moved), then push to `main`: the deploy workflow rebuilds the site.
+The blog opened on 23 December 2026 with post No. 1. Written posts wait in `src/data/posts.json` with `"draft": true`, in the order they will go out. `PLAN.md` lists what to write after them.
 
-To see drafts in a private build, turn the "Coming soon" switch off for that build only and run `PREVIEW_DRAFTS=1 npm run build`.
+To see waiting posts in a private build, run `PREVIEW_DRAFTS=1 npm run build`.
+
+## Daily run
+
+The scheduled task "Daily blog post" follows these steps twice a day, at 7:46 and 11:46 Dubai time. The second run is a safety net: it changes nothing when the first one has published. Nobody is asked anything.
+
+1. **See where things stand:** `python3 tools/publish_next.py --check`
+   - "already out today": do the health check below, log it, and stop.
+   - "no post is waiting": write one first (step 5), then go on.
+2. **Publish:** `python3 tools/publish_next.py`. It dates the next waiting post today, removes its draft mark, and prints the post's name on the last line.
+3. **Build and check:** `npm ci && npm run build && python3 tools/seo_check.py dist src/content/posts`. The check must say `PROBLEMS: none`. If it does not, fix the cause in the post's own files when it is simple. If it is not, undo with `git checkout .`, log the failure and stop: never push a broken site.
+4. **Put it online:** commit as `Publish No. N: <English headline>` and `git push origin main`. GitHub then rebuilds the site (workflow "Publish the blog") and serves it within about three minutes.
+5. **Keep three posts waiting:** when fewer than three are waiting, write new ones from the queue in `PLAN.md`, as "Write a new post" above describes: 12 language files, a line in `src/data/posts.json` with `"draft": true` after the other waiting posts, and a cover with its line in `src/data/photos.json`. Build and check again, then commit as `Add waiting post: <name>` and push.
+6. **Confirm:** wait three minutes, then run `gh api "repos/JanMichael3x2/Blog-/actions/runs?per_page=4" --jq '.workflow_runs[] | [.name, .head_branch, .status, .conclusion] | @tsv'`. The newest "Publish the blog" (main) and "pages build and deployment" (gh-pages) must both say `completed success`. If one is still running, wait two minutes and look again, three times at most. The blog's own address cannot be opened from the run's tools, so this is the proof.
+7. **Log:** `python3 tools/runlog.py "OK published No. N <name>; waiting W"`. The log is the file `runs.md` on the `run-log` branch.
+8. **Tell Kai** in two or three plain sentences what went live, with the link `https://blog.newlookbusinessae.com/<name>/`.
+
+**Health check** (for a run that finds today's post already out): `npm ci && npm run build && python3 tools/seo_check.py dist src/content/posts && git push --dry-run origin main`, then `python3 tools/runlog.py "OK already out today; build, check and push access fine; waiting W"`.
+
+**When something fails:** log a line that starts with `FAILED` and says what failed, and tell Kai in plain words what failed and what he can do.
 
 ## "Coming soon" switch
 
@@ -83,11 +102,11 @@ npm run dev      # preview at http://localhost:4321
 npm run build    # final site in dist/
 ```
 
-## Put it online (GitHub Pages)
+## How it is online (GitHub Pages)
 
-Already in place:
-
-- `.github/workflows/deploy.yml` builds the site and publishes it every time `main` changes.
+- `.github/workflows/deploy.yml` builds the site every time `main` changes and puts the result on the `gh-pages` branch.
+- In this repository's **Settings > Pages**, the source is **Deploy from a branch: gh-pages / (root)**, the custom domain is `blog.newlookbusinessae.com` (read from `public/CNAME`), and **Enforce HTTPS** is on. `public/.nojekyll` keeps the `_astro` folder in the published site.
+- The repository is public, because GitHub's free plan publishes sites from public repositories only.
 - In IONOS, the DNS settings for `newlookbusinessae.com` have this record:
 
 | Type | Host name | Points to |
@@ -95,12 +114,3 @@ Already in place:
 | CNAME | `blog` | `janmichael3x2.github.io` |
 
 Leave every other record and the name servers alone: the main site and email use them.
-
-Still to do once, in this repository's **Settings** on GitHub:
-
-1. GitHub Pages on the free plan works only for a public repository. Either make this repository public (**General**, at the bottom) or move the account to a paid plan.
-2. **Pages**: under "Build and deployment", set Source to **GitHub Actions**.
-3. **Pages**: under "Custom domain", type `blog.newlookbusinessae.com` and save. The `public/CNAME` file does not do this by itself.
-4. When GitHub has issued the certificate, tick **Enforce HTTPS**.
-
-Then run the "Deploy blog to GitHub Pages" workflow again from the **Actions** tab, or save any change to `main`.

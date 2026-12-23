@@ -1,5 +1,6 @@
 """Lifelike cover pictures for the blog, drawn in code (no photos, no people copied).
-usage: python3 tools/paint.py public/photos [scene ...]   -> <scene>.jpg (1600x900), <scene>-960.jpg and <scene>-640.jpg"""
+usage: python3 tools/paint.py public/photos [scene ...]   -> <scene>.jpg (1600x900), <scene>-960.jpg and <scene>-640.jpg
+       python3 tools/paint.py public/photos NEW-NAME --like SCENE --seed 7   -> a new cover: SCENE with other lights, skin, hair and fade height"""
 import math, random, sys, pathlib
 import cairocffi as cairo, numpy as np, cv2
 
@@ -45,7 +46,10 @@ def noise(seed, scale):  # soft 0..1 noise
 
 
 # ---------------------------------------------------------------- backdrop
+V = None   # set by --like: the variation in use
+
 def backdrop(seed, lights=16, mirror=None, glow=(0.98, 0.78, 0.42), soft=26, floor=None):
+    if V: seed = seed * 31 + V['k']
     rng = random.Random(seed)
     s, c = new()
     g = cairo.LinearGradient(0, 0, 0, H)
@@ -175,6 +179,7 @@ def rim(layer, r, side=1, col=(1.0, 0.8, 0.5), strength=0.5):
 
 def head_back(cx, cy, r, skin, hair, seed, ft=-0.45, fh=0.85, top=0.7, curl=0.0, strip=True, cape_col=(0.07, 0.07, 0.08), beard=False, n=30000):
     """ft: where full-length hair starts (in r below the head centre); fh: height of the fade down to skin."""
+    if V: skin, hair, seed, ft, fh, top = V['skin'], V['hair'], seed + V['k'], ft + V['ft'], fh * V['fh'], min(1.0, top * V['top'])
     s, c = new()
     for sg in (-1, 1):  # ears
         c.save(); c.translate(cx + sg * 1.03 * r, cy + 0.14 * r); c.rotate(sg * 0.12); c.scale(0.14 * r, 0.28 * r)
@@ -238,6 +243,7 @@ BEARD_SIDE = [('M', -0.18, 0.34), ('C', -0.45, 0.52, -0.8, 0.5, -1.02, 0.4), ('L
 
 def head_side(cx, cy, r, skin, hair, seed, taper=0.32, fade=None, top=0.7, beard=False, cape_col=(0.07, 0.07, 0.08)):
     """taper: height of the taper at sideburn and nape; fade=(level, height) adds a fade line across the side."""
+    if V: skin, hair, seed, taper = V['skin'], V['hair'], seed + V['k'], taper * V['fh']
     s, c = new()
     # cape and neck strip
     c.move_to(cx - 0.75 * r, cy + 1.55 * r); c.curve_to(cx - 1.6 * r, cy + 1.7 * r, cx - 2.4 * r, cy + 2.2 * r, cx - 2.6 * r, cy + 3.4 * r)
@@ -346,6 +352,7 @@ def comb(c, x, y, ang, s=1.0):
 
 def wood(top, seed, tone=(0.36, 0.23, 0.12)):
     """A sharp wooden surface from y = top down, as a premultiplied layer."""
+    if V: seed = seed + V['k']
     rng = random.Random(seed)
     s, c = new()
     g = cairo.LinearGradient(0, top, 0, H)
@@ -392,9 +399,11 @@ def shadow_of(layer, dx=14, dy=18, sigma=16, strength=0.55):
 
 TAN, BROWN, OLIVE, DEEP = (0.78, 0.59, 0.44), (0.6, 0.42, 0.3), (0.84, 0.67, 0.53), (0.42, 0.29, 0.21)
 BLACK, DARKBROWN = (0.075, 0.062, 0.055), (0.16, 0.1, 0.065)
+SKINS, HAIRS = [TAN, BROWN, OLIVE, DEEP], [BLACK, DARKBROWN, (0.11, 0.085, 0.07)]
 
 def face_front(c, cx, cy, r, skin, hair):
     """A man facing us in soft shapes only: always shown out of focus, as a reflection in the mirror."""
+    if V: skin, hair = V['skin'], V['hair']
     c.rectangle(cx - 0.45 * r, cy + 0.6 * r, 0.9 * r, 1.0 * r); c.set_source_rgb(*[v * 0.76 for v in skin]); c.fill()
     cape(c, cx, cy + 0.1 * r, r * 0.9, strip=False)
     for sg in (-1, 1):
@@ -487,10 +496,16 @@ def scene(name):
 ALL = ['how-often', 'clippers', 'fade', 'face-shape', 'taper', 'products', 'confidence', 'beard', 'hair-type', 'briefing']
 
 if __name__ == '__main__':
-    out = pathlib.Path(sys.argv[1]); out.mkdir(parents=True, exist_ok=True)
-    for i, name in enumerate(sys.argv[2:] or ALL):
-        img = finish(scene(name), 100 + i)
+    argv = sys.argv[1:]; like = seed = None
+    if '--like' in argv: i = argv.index('--like'); like = argv[i + 1]; del argv[i:i + 2]
+    if '--seed' in argv: i = argv.index('--seed'); seed = int(argv[i + 1]); del argv[i:i + 2]
+    out = pathlib.Path(argv[0]); out.mkdir(parents=True, exist_ok=True)
+    for i, name in enumerate(argv[1:] or ALL):
+        if like:   # a new cover made from an existing scene
+            rng = random.Random(f'{name}-{seed}')
+            V = dict(k=rng.randrange(1, 9999), skin=rng.choice(SKINS), hair=rng.choice(HAIRS), ft=rng.uniform(-0.18, 0.18), fh=rng.uniform(0.85, 1.15), top=rng.uniform(0.85, 1.1))
+        img = finish(scene(like or name), 100 + i)
         cv2.imwrite(str(out / f'{name}.jpg'), img, [cv2.IMWRITE_JPEG_QUALITY, 88])
         cv2.imwrite(str(out / f'{name}-960.jpg'), cv2.resize(img, (960, 540), interpolation=cv2.INTER_AREA), [cv2.IMWRITE_JPEG_QUALITY, 84])
         cv2.imwrite(str(out / f'{name}-640.jpg'), cv2.resize(img[:, 125:1475], (640, 427), interpolation=cv2.INTER_AREA), [cv2.IMWRITE_JPEG_QUALITY, 84])
-        print('painted', name)
+        print('painted', name, '(like ' + like + ')' if like else '')

@@ -3,7 +3,18 @@ usage: seo_check.py DIST CONTENT_DIR [--json OUT]
 Reads the built HTML only; nothing is fetched."""
 import sys, re, json, pathlib, collections
 from html.parser import HTMLParser
-import yaml
+try:
+    import yaml
+    front = lambda text: yaml.safe_load(text.split('---')[1])
+except ImportError:   # no PyYAML here: read the keywords list by hand
+    def front(text):
+        head = text.split('---')[1]; kws = []
+        m = re.search(r'^keywords:\s*\[(.*?)\]', head, re.M | re.S)
+        if m: kws = [k.strip().strip('"\'') for k in m.group(1).split(',') if k.strip()]
+        else:
+            m = re.search(r'^keywords:\s*\n((?:\s+-\s.*\n?)+)', head, re.M)
+            if m: kws = [l.split('-', 1)[1].strip().strip('"\'') for l in m.group(1).splitlines() if l.strip()]
+        return {'keywords': kws}
 
 DIST, CONTENT = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
 SITE = 'https://blog.newlookbusinessae.com'
@@ -152,9 +163,13 @@ for d, us in seen_desc.items():
 
 place = collections.Counter(); misses = []
 norm = lambda s: ' '.join(re.sub(r'[\u064b-\u0652\u0640]', '', s).lower().replace('\u2019', "'").split())
+import os
+data = CONTENT.parent.parent / 'data' / 'posts.json'
+hidden = set() if os.environ.get('PREVIEW_DRAFTS') == '1' or not data.exists() else {s for s, m in json.loads(data.read_text(encoding='utf-8')).items() if m.get('draft')}
 for md in sorted(CONTENT.glob('*/*.md')):
     lang, slug = md.parent.name, md.stem
-    fm = yaml.safe_load(md.read_text(encoding='utf-8').split('---')[1])
+    if slug in hidden: continue   # waiting posts are not on the site
+    fm = front(md.read_text(encoding='utf-8'))
     kws = fm.get('keywords') or []
     if not kws: bad('no keywords', f'/{lang}/{slug}'); continue
     url = f'{SITE}/{slug}/' if lang == 'en' else f'{SITE}/{lang}/{slug}/'
@@ -193,3 +208,4 @@ print('\nENGLISH AND ARABIC: main keyword, and where it is missing')
 for lang, slug, kws, miss in misses: print(f'  {lang} {slug}: {kws} -> missing in {miss or "nothing"}')
 if '--json' in sys.argv:
     pathlib.Path(sys.argv[sys.argv.index('--json') + 1]).write_text(json.dumps(dict(rows=rows, problems={k: v for k, v in problems.items()}), ensure_ascii=False, indent=1))
+sys.exit(1 if problems else 0)
