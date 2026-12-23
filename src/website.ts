@@ -32,6 +32,7 @@ export const footer = {
     { name: 'Partnership', href: page('/partnership') },
     { name: 'Patron', href: page('/clients') },
     { name: 'Team', href: page('/team') },
+    { name: 'Blog', href: '' }, // the blog's own home page, in the reader's language
     { name: 'Acknowledgements', href: page('/testimonials') },
   ],
   services: ['On-Camera Grooming', 'Continuity Styling', 'Executive Styling', 'Event & Live Coverage Support', 'Emergency Response'],

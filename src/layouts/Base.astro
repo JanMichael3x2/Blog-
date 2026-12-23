@@ -16,6 +16,7 @@ import '../styles/global.css';
 // The fonts each language shows at the top of the page, fetched early so the page does not jump when they arrive.
 import playfair from '@fontsource-variable/playfair-display/files/playfair-display-latin-wght-normal.woff2?url';
 import inter from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url';
+import playfairCyrillic from '@fontsource-variable/playfair-display/files/playfair-display-cyrillic-wght-normal.woff2?url';
 import interCyrillic from '@fontsource-variable/inter/files/inter-cyrillic-wght-normal.woff2?url';
 import tajawal from '@fontsource/tajawal/files/tajawal-arabic-400-normal.woff2?url';
 import tajawalBold from '@fontsource/tajawal/files/tajawal-arabic-700-normal.woff2?url';
@@ -53,7 +54,7 @@ const others = codes.filter((code) => twins[code]);
 // Every page shows the brand name (Playfair Display) and the English menu (Inter, where the device has no Helvetica Neue).
 const early: Record<Lang, string[]> = {
   en: [playfair, inter], tl: [playfair, inter], zh: [playfair, inter],
-  ru: [playfair, inter, interCyrillic],
+  ru: [playfair, playfairCyrillic, inter, interCyrillic],
   ar: [playfair, inter, tajawalBold, tajawal], fa: [playfair, inter, vazirmatn], ur: [playfair, inter, nastaliq],
   hi: [playfair, inter, devanagari], ne: [playfair, inter, devanagari], bn: [playfair, inter, bengali], ml: [playfair, inter, malayalam], ta: [playfair, inter, tamil],
 };
@@ -131,8 +132,7 @@ const early: Record<Lang, string[]> = {
         <div>
           <h3>Quick Links</h3>
           <ul>
-            {footer.quickLinks.map((item) => <li><a href={item.href}>{item.name}</a></li>)}
-            <li><a href={home(lang)}>Blog</a></li>
+            {footer.quickLinks.map((item) => <li><a href={item.href || home(lang)}>{item.name}</a></li>)}
           </ul>
         </div>
         <div>
