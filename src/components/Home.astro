@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import PostCard from './PostCard.astro';
-import { coverStory, fill, home, langInfo, metaOf, minutesOf, numberOf, openLangs, photoOf, postsIn, preview, salon, slugOf, blogName, text, urlOf, type Lang } from '../site';
+import { coverStory, fill, home, langInfo, metaOf, minutesOf, numberOf, openLangs, photoOf, postsIn, preview, salon, searchName, slugOf, blogName, text, urlOf, type Lang } from '../site';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = text[lang];
@@ -25,8 +25,8 @@ const schema = [
     blogPost: posts.slice(0, 10).map((p) => ({ '@type': 'BlogPosting', headline: p.data.title, url: new URL(urlOf(p), Astro.site).href, datePublished: metaOf(p).date })),
   },
   // The name search results show for the whole blog. It belongs on the front page of the site only.
-  ...(lang === 'en' ? [{ '@context': 'https://schema.org', '@type': 'WebSite', '@id': site + '#website', url: site, name: blogName,
-    alternateName: ['New Look Business Blog', 'New Look 1973 Gents Salon'], publisher: { '@id': site + '#salon' } }] : []),
+  ...(lang === 'en' ? [{ '@context': 'https://schema.org', '@type': 'WebSite', '@id': site + '#website', url: site, name: searchName,
+    alternateName: [blogName, 'New Look 1973 Gents Salon'], publisher: { '@id': site + '#salon' } }] : []),
 ];
 ---
 <Base lang={lang} title={t.siteTitle} description={t.intro} twins={twins} schema={schema} front>
