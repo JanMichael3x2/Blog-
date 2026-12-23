@@ -287,17 +287,7 @@ def head_side(cx, cy, r, skin, hair, seed, taper=0.32, fade=None, top=0.7, beard
 
 
 # ---------------------------------------------------------------- objects
-def glove(c):
-    """A black-gloved hand and sleeve gripping something that lies along the x axis (fingers at x = 190..320)."""
-    for i, (fx, fl) in enumerate(((196, 86), (236, 92), (276, 88), (314, 78))):
-        c.save(); c.translate(fx, -8); c.rotate(0.1 * (i - 1.5))
-        c.move_to(-17, -fl * 0.55); c.curve_to(-17, -fl * 0.9, 17, -fl * 0.9, 17, -fl * 0.55); c.line_to(17, fl * 0.5); c.curve_to(17, fl * 0.85, -17, fl * 0.85, -17, fl * 0.5); c.close_path()
-        g = cairo.LinearGradient(-17, 0, 17, 0); g.add_color_stop_rgb(0, 0.26, 0.26, 0.28); g.add_color_stop_rgb(0.5, 0.1, 0.1, 0.11); g.add_color_stop_rgb(1, 0.03, 0.03, 0.035)
-        c.set_source(g); c.fill(); c.restore()
-    c.move_to(330, -60); c.curve_to(460, -100, 620, -60, 760, -10); c.line_to(1400, 80); c.line_to(1400, 360); c.line_to(780, 200); c.curve_to(600, 150, 430, 110, 330, 66); c.close_path()
-    g = cairo.LinearGradient(330, -80, 520, 160); g.add_color_stop_rgb(0, 0.24, 0.24, 0.26); g.add_color_stop_rgb(1, 0.035, 0.035, 0.04); c.set_source(g); c.fill()
-
-def clipper(c, x, y, ang, s=1.0, held=False):
+def clipper(c, x, y, ang, s=1.0):
     """A hair clipper, blade tip at (x, y), body running along `ang`."""
     c.save(); c.translate(x, y); c.rotate(ang); c.scale(s, s)
     c.move_to(0, -34); c.line_to(22, -37); c.line_to(22, 37); c.line_to(0, 34); c.close_path()   # blade
@@ -313,7 +303,6 @@ def clipper(c, x, y, ang, s=1.0, held=False):
     c.set_source(g); c.fill()
     c.move_to(110, -30); c.curve_to(200, -36, 300, -30, 356, -18); c.set_source_rgba(1, 1, 1, 0.22); c.set_line_width(5); c.set_line_cap(cairo.LINE_CAP_ROUND); c.stroke()
     c.rectangle(150, -12, 46, 24); c.set_source_rgba(0.84, 0.7, 0.43, 0.9); c.fill()   # switch
-    if held: glove(c)
     c.restore()
 
 def guard(c, x, y, ang, s, label):
@@ -387,6 +376,11 @@ def flat(bg, *layers):
     for l in layers: out = over(out, l)
     return out[:, :, :3]
 
+def inside(layer, rect, feather=5):
+    x, y, w, h = rect
+    m = np.zeros((H, W), np.float32); m[y:y + h, x:x + w] = 1
+    return layer * cv2.GaussianBlur(m, (0, 0), feather)[:, :, None]
+
 def obj(draw):
     s, c = new(); draw(c); return arr(s)
 
@@ -425,7 +419,7 @@ def scene(name):
     if name == 'how-often':     # the neckline being tidied with clippers
         bg = backdrop(8, lights=12)
         head = soft(head_back(700, 250, 360, BROWN, BLACK, 21, ft=0.15, fh=0.62, top=0.5, n=34000))
-        tool = obj(lambda c: clipper(c, 890, 590, 0.42, 1.25, held=True))
+        tool = obj(lambda c: clipper(c, 850, 600, 0.5, 2.1))   # runs out of the frame: no hand in the picture
         return flat(bg, head, shadow_of(tool, 10, 14, 10, 0.4) * (head[:, :, 3:4] / 255), soft(tool, 0.7))
     if name == 'taper':         # side close-up: taper at the sideburn and the nape
         bg = backdrop(5, mirror=(1130, 80, 380, 600))
@@ -433,7 +427,7 @@ def scene(name):
     if name == 'beard':         # a beard being shaped with a trimmer
         bg = backdrop(14, lights=13)
         head = soft(head_side(560, 330, 430, TAN, BLACK, 41, taper=0.3, fade=(-0.25, 0.6), top=0.6, beard=True))
-        tool = obj(lambda c: clipper(c, 420, 505, math.pi - 0.35, 1.05, held=True))
+        tool = obj(lambda c: clipper(c, 430, 500, math.pi - 0.33, 1.6))
         return flat(bg, head, shadow_of(tool, -8, 14, 10, 0.4) * (head[:, :, 3:4] / 255), soft(tool, 0.7))
     if name == 'hair-type':     # close-up of curly hair
         bg = backdrop(9, lights=18)
@@ -442,7 +436,7 @@ def scene(name):
         mirror = (470, 50, 680, 520)
         bg = backdrop(12, lights=6, mirror=mirror, soft=9)
         lamps = obj(lambda c: bulbs(c, *mirror))
-        refl = blur(obj(lambda c: face_front(c, 960, 330, 100, OLIVE, DARKBROWN)), 10) * 0.75
+        refl = inside(blur(obj(lambda c: face_front(c, 960, 330, 100, OLIVE, DARKBROWN)), 10) * 0.75, mirror)
         head = soft(head_back(640, 400, 165, OLIVE, DARKBROWN, 62, ft=0.35, fh=0.5, top=0.9))
         def chair(c):
             x, y, w, h = 350, 700, 580, 320
@@ -457,24 +451,25 @@ def scene(name):
     if name == 'face-shape':    # checking the cut in the mirror
         mirror = (640, 60, 760, 640)
         bg = backdrop(17, lights=5, mirror=mirror, soft=8)
-        refl = blur(obj(lambda c: face_front(c, 1010, 350, 150, TAN, BLACK)), 13) * 0.85
+        refl = inside(blur(obj(lambda c: face_front(c, 1010, 350, 150, TAN, BLACK)), 13) * 0.85, mirror)
         lamps = obj(lambda c: bulbs(c, *mirror, n=8))
         head = soft(head_back(420, 520, 300, TAN, BLACK, 71, ft=-0.2, fh=0.8, top=0.8), 1.6)
         return flat(bg, refl, lamps, head)
-    if name == 'briefing':      # barber and customer before the cut
-        bg = backdrop(21, mirror=(60, 90, 420, 540))
-        head = soft(head_back(620, 470, 215, BROWN, BLACK, 81, ft=0.45, fh=0.45, top=1.0))
-        def torso(c):  # the barber beside the chair, out of focus
-            c.move_to(1100, -20); c.curve_to(1050, 200, 1060, 520, 1110, 920); c.line_to(1620, 920); c.line_to(1620, -20); c.close_path()
-            g = cairo.LinearGradient(1050, 0, 1600, 0); g.add_color_stop_rgb(0, 0.2, 0.2, 0.22); g.add_color_stop_rgb(0.4, 0.1, 0.1, 0.11); g.add_color_stop_rgb(1, 0.04, 0.04, 0.045); c.set_source(g); c.fill()
-            c.move_to(1200, 240); c.line_to(1560, 240); c.line_to(1600, 920); c.line_to(1170, 920); c.close_path()
-            g = cairo.LinearGradient(1170, 0, 1600, 0); g.add_color_stop_rgb(0, 0.5, 0.36, 0.2); g.add_color_stop_rgb(1, 0.2, 0.13, 0.07); c.set_source(g); c.fill()
-            c.set_source_rgba(0.1, 0.06, 0.03, 0.8); c.set_line_width(9); c.move_to(1260, 240); c.line_to(1300, -20); c.move_to(1500, 240); c.line_to(1470, -20); c.stroke()
-        def hand(c):   # his gloved hand, comb resting on the hair
-            c.save(); c.translate(545, 285); c.rotate(0.15); c.scale(0.95, 0.95)
-            comb(c, 0, 0, 0); glove(c); c.restore()
-        tool = obj(hand)
-        return flat(bg, blur(obj(torso), 10), head, shadow_of(tool, 8, 12, 9, 0.4) * (head[:, :, 3:4] / 255), soft(tool, 0.8))
+    if name == 'briefing':      # barber and customer talk it through at the mirror before the cut
+        mirror = (130, 50, 760, 620)
+        bg = backdrop(21, lights=5, mirror=mirror, soft=8)
+        def pair(c):   # their reflection: the barber standing behind the seated customer
+            bx, by, br = 370, 235, 92
+            face_front(c, bx, by, br, OLIVE, BLACK)            # the barber, in a black shirt
+            c.move_to(bx - 70, by + 150); c.line_to(bx + 70, by + 150); c.line_to(bx + 112, by + 520); c.line_to(bx - 112, by + 520); c.close_path()   # his apron
+            g = cairo.LinearGradient(bx - 110, 0, bx + 110, 0); g.add_color_stop_rgb(0, 0.58, 0.42, 0.23); g.add_color_stop_rgb(1, 0.27, 0.18, 0.09); c.set_source(g); c.fill()
+            c.set_source_rgba(0.5, 0.36, 0.2, 0.9); c.set_line_width(10)
+            c.move_to(bx - 62, by + 150); c.line_to(bx - 40, by + 96); c.move_to(bx + 62, by + 150); c.line_to(bx + 40, by + 96); c.stroke()
+            face_front(c, 610, 405, 112, BROWN, BLACK)         # the customer, caped, in front of him
+        refl = inside(blur(obj(pair), 12) * 0.85, mirror)
+        lamps = obj(lambda c: bulbs(c, *mirror, n=8))
+        head = soft(head_back(1090, 520, 290, BROWN, BLACK, 81, ft=0.45, fh=0.45, top=1.0), 1.2)
+        return flat(bg, refl, lamps, head)
     if name == 'clippers':      # clipper and guards on the station
         bg = backdrop(25, lights=14)
         table = wood(430, 3)
