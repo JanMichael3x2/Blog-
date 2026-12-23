@@ -76,7 +76,7 @@ p { margin: 0; }
 .bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 24px; padding-block: 10px; border-block-end: 1px solid var(--rule); color: var(--ink); }
 .bar .daily { color: var(--gold); }
 .mast { text-align: center; padding-block: clamp(18px, 3vw, 28px) 18px; border-block-end: 4px double var(--rule); }
-.mast a { display: block; font-family: var(--serif); font-weight: 900; font-size: clamp(46px, 9.4vw, 128px); line-height: 0.95; letter-spacing: -0.02em; color: var(--ink); }
+.mast a { display: block; font-family: var(--serif); font-weight: 900; font-size: clamp(33px, 7.6vw, 104px); line-height: 1; letter-spacing: -0.02em; color: var(--ink); white-space: nowrap; }
 .mast a span, .mast-s span { color: var(--gold); }
 .mast a:hover, .mast-s:hover { color: var(--ink); }
 .mast h1 { margin-block-start: 12px; font-weight: 500; font-style: var(--deck-style); font-size: calc(clamp(17px, 1.9vw, 21px) * var(--bump)); line-height: 1.5; letter-spacing: 0; color: var(--text); }
@@ -86,7 +86,7 @@ p { margin: 0; }
 .slim { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 20px; padding-block: 12px; border-block-end: 4px double var(--rule); }
 .slim > .label { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); }
 .slim > .label:hover { color: var(--gold); }
-.mast-s { font-family: var(--serif); font-weight: 900; font-size: clamp(24px, 3vw, 34px); line-height: 1; letter-spacing: -0.02em; color: var(--ink); }
+.mast-s { font-family: var(--serif); font-weight: 900; font-size: clamp(20px, 3vw, 32px); line-height: 1; letter-spacing: -0.02em; color: var(--ink); white-space: nowrap; }
 
 /* Cover story */
 .cover { padding-block-start: clamp(20px, 3vw, 34px); }

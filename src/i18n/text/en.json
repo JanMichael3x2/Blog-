@@ -1,7 +1,7 @@
 {
   "dir": "ltr",
   "name": "New Look 1973",
-  "siteTitle": "Men's haircut and barbering blog | New Look 1973, Dubai",
+  "siteTitle": "Men's haircut and barbering blog | New Look Business, Dubai",
   "tagline": "The barber's journal: men's haircuts, hairstyles and the craft behind them",
   "intro": "Men's haircuts, fades, beards and hair care in plain words from New Look 1973, a gents salon in Dubai. Find the cut that suits you. A new story every morning.",
   "place": "New Look 1973 Gents Salon · Umm Al Sheif, Dubai",
@@ -43,13 +43,58 @@
   "guard": "Guard",
   "mm": "mm",
   "guardUnit": "Guard number, and hair length in millimetres",
-  "fades": ["Low", "Mid", "High"],
-  "growth": ["Fresh cut", "2 weeks", "4 weeks", "6 weeks"],
-  "faces": ["Oval", "Round", "Square", "Oblong", "Heart", "Diamond", "Triangle"],
-  "taper": ["Taper", "Fade"],
-  "beard": ["Hard line", "Blended"],
-  "types": ["Straight", "Wavy", "Curly", "Coily"],
-  "products": [["Clay", "Matte"], ["Wax", "Low shine"], ["Pomade", "Shine"], ["Gel", "Wet look"]],
+  "fades": [
+    "Low",
+    "Mid",
+    "High"
+  ],
+  "growth": [
+    "Fresh cut",
+    "2 weeks",
+    "4 weeks",
+    "6 weeks"
+  ],
+  "faces": [
+    "Oval",
+    "Round",
+    "Square",
+    "Oblong",
+    "Heart",
+    "Diamond",
+    "Triangle"
+  ],
+  "taper": [
+    "Taper",
+    "Fade"
+  ],
+  "beard": [
+    "Hard line",
+    "Blended"
+  ],
+  "types": [
+    "Straight",
+    "Wavy",
+    "Curly",
+    "Coily"
+  ],
+  "products": [
+    [
+      "Clay",
+      "Matte"
+    ],
+    [
+      "Wax",
+      "Low shine"
+    ],
+    [
+      "Pomade",
+      "Shine"
+    ],
+    [
+      "Gel",
+      "Wet look"
+    ]
+  ],
   "lost": "This page isn’t here",
   "lostText": "The link may be old or mistyped. All the stories are on the home page.",
   "other": "العربية",

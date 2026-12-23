@@ -1,9 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
-import { home, openLangs, text } from '../site';
+import { blogName, home, openLangs, text } from '../site';
 const twins = Object.fromEntries(openLangs.map((code) => [code, home(code)]));
 ---
-<Base lang="en" title={`${text.en.lost} | ${text.en.name}`} description={text.en.lostText} twins={twins} noindex>
+<Base lang="en" title={`${text.en.lost} | ${blogName}`} description={text.en.lostText} twins={twins} noindex>
   <div class="wrap lost">
     <h1>{text.en.lost}</h1>
     <p>{text.en.lostText} <a href="/">{text.en.all}</a></p>

@@ -3,7 +3,7 @@ import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Art from './Art.astro';
 import PostCard from './PostCard.astro';
-import { dateOf, fill, home, langInfo, langOf, metaOf, minutesOf, numberOf, photoOf, postsIn, preview, salonSite, showDate, slugOf, text, twinsOf, urlOf, type Post } from '../site';
+import { blogName, dateOf, fill, home, langInfo, langOf, metaOf, minutesOf, numberOf, photoOf, postsIn, preview, salonSite, showDate, slugOf, text, twinsOf, urlOf, type Post } from '../site';
 interface Props { post: Post }
 const { post } = Astro.props;
 const lang = langOf(post);
@@ -22,7 +22,7 @@ const more = mine.filter((p) => p.id !== post.id && p.id !== next?.id).slice(0, 
 const full = (path: string) => new URL(path, Astro.site).href;
 const here = full(urlOf(post));
 const image = photo?.file ?? '/og.png';
-const searchTitle = `${post.data.seoTitle ?? post.data.title} | ${t.name}`;
+const searchTitle = `${post.data.seoTitle ?? post.data.title} | ${blogName}`;
 const schema = [
   {
     '@context': 'https://schema.org', '@type': 'BlogPosting', '@id': here + '#post', mainEntityOfPage: here, url: here,
@@ -51,14 +51,14 @@ const schema = [
       <p class="facts label">
         <span>{fill(t.minRead, { n: minutes })}</span>
         <time datetime={m.date}>{showDate(date, lang)}</time>
-        <span lang="en" dir="ltr">New Look 1973</span>
+        <span lang="en" dir="ltr">{blogName}</span>
       </p>
     </header>
     {photo ? (
       <Fragment>
         <figure class="wrap photo">
           <img src={photo.file} alt={post.data.coverAlt} width={photo.width} height={photo.height} fetchpriority="high" />
-          <figcaption><a href={photo.url} rel="noopener">{fill(t.photoBy, { name: photo.by, source: photo.source })}</a></figcaption>
+          {photo.by && <figcaption><a href={photo.url} rel="noopener">{fill(t.photoBy, { name: photo.by, source: photo.source ?? '' })}</a></figcaption>}
         </figure>
         {m.art !== 'plain' && <div class="wrap"><div class="figure inset"><Art post={post} labelled /></div></div>}
       </Fragment>

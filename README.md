@@ -1,4 +1,6 @@
-# New Look 1973 blog
+# New Look Business blog
+
+The blog of New Look 1973 Gents Salon, Dubai. Its name on the page is **New Look Business** (`blogName` in `src/site.ts`, `siteTitle` in `src/i18n/text/*.json`).
 
 A blog about men's haircuts, hairstyles and barbering in 12 languages.
 Built with [Astro](https://astro.build). Every page is plain HTML, so it is fast and has no server or database to maintain.
@@ -36,7 +38,8 @@ Write the post here.
 - The file name becomes the address: `/textured-crop/`, `/ar/textured-crop/`, `/hi/textured-crop/`.
 - `section` is one of `face`, `cut`, `styling`, `life`, `beard`, `care`, `chair`.
 - `art` picks the drawing: `fades`, `guards`, `growth`, `faces`, `taper`, `products`, `beard`, `types`, or `plain`. The drawings are made by `npm run art`.
-- `photo` names an entry in `src/data/photos.json`. While that entry is `null` the drawing is the cover. A photo entry looks like `{ "file": "/photos/name.jpg", "thumb": "/photos/name-640.jpg", "width": 1600, "height": 1000, "by": "Photographer", "source": "Pexels", "url": "https://..." }`, with the files in `public/photos/`.
+- `photo` names an entry in `src/data/photos.json`: `{ "file": "/photos/name.jpg", "thumb": "/photos/name-640.jpg", "width": 1600, "height": 900 }`, with the files in `public/photos/`. While an entry is `null` the drawing is the cover. For a stock photo add `"by"`, `"source"` and `"url"`, and the credit line shows under the picture.
+- The ten covers now in `public/photos/` are illustrations drawn by `tools/paint.py` (no photographs, no outside files). To draw a cover for a new post, add a scene to `scene()` in that file and run `pip install cairocffi opencv-python-headless numpy`, then `python3 tools/paint.py public/photos <name>`. It writes `<name>.jpg` (1600×900) and `<name>-640.jpg`.
 - `draft: true` keeps a post off the site until it is ready. Remove it, and set the real date, to publish.
 - Links to other posts are written with the language in front, for example `/hi/taper-vs-fade/` (English: `/taper-vs-fade/`).
 - Each post ends with "Say it at the chair": the request in the post's language and, under it, in English (Arabic on the English pages).

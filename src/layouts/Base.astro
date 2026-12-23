@@ -17,7 +17,7 @@ import '@fontsource-variable/noto-sans-malayalam';
 import '@fontsource-variable/noto-sans-tamil';
 import '../styles/global.css';
 import LangMenu from '../components/LangMenu.astro';
-import { codes, home, langInfo, langs, salonSite, text, type Lang } from '../site';
+import { blogName, codes, home, langInfo, langs, salonSite, text, type Lang } from '../site';
 
 interface Props {
   lang: Lang;
@@ -58,7 +58,7 @@ const others = codes.filter((code) => twins[code]);
     <link rel="alternate" type="application/rss+xml" title={t.siteTitle} href={`${home(lang)}rss.xml`} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta name="theme-color" content="#0b0a09" />
-    <meta property="og:site_name" content="New Look 1973" />
+    <meta property="og:site_name" content={blogName} />
     <meta property="og:type" content={type} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
@@ -79,7 +79,7 @@ const others = codes.filter((code) => twins[code]);
           <LangMenu lang={lang} twins={twins} />
         </div>
         <div class="mast">
-          <a href={home(lang)} lang="en" dir="ltr">New Look <span>1973</span></a>
+          <a href={home(lang)} lang="en" dir="ltr">New Look <span>Business</span></a>
           <h1>{t.tagline}</h1>
         </div>
         <ul class="sections label">
@@ -89,7 +89,7 @@ const others = codes.filter((code) => twins[code]);
     ) : (
       <header class="wrap slim">
         <a class="label" href={home(lang)}>{t.all}</a>
-        <a class="mast-s" href={home(lang)} lang="en" dir="ltr">New Look <span>1973</span></a>
+        <a class="mast-s" href={home(lang)} lang="en" dir="ltr">New Look <span>Business</span></a>
         <LangMenu lang={lang} twins={twins} />
       </header>
     )}

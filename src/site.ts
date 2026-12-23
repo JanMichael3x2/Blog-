@@ -19,7 +19,10 @@ export const text = Object.fromEntries(
   codes.map((code) => [code, { ...english, ...(files[`./i18n/text/${code}.json`]?.default ?? {}) }]),
 ) as Record<Lang, Words>;
 
-/** The brand mark. It stays in English in every language. */
+/** The blog's own name: the masthead, the browser tab and search results. It stays in English in every language. */
+export const blogName = 'New Look Business';
+
+/** The salon's brand mark on the "Coming soon" page. It stays in English in every language. */
 export const crest = { top: 'New Look', year: '1973', bottom: 'Gents Salon · Dubai' };
 export const salonSite = 'https://newlookbusinessae.com';
 
@@ -36,7 +39,7 @@ export interface Meta { date: string; art: Art; section: Section; photo?: string
 export const meta = postData as Record<string, Meta>;
 
 /** A stock or salon photo. Edit in src/data/photos.json; null = no photo yet, the drawing is used. */
-export interface Photo { file: string; thumb?: string; width: number; height: number; by: string; source: string; url: string }
+export interface Photo { file: string; thumb?: string; width: number; height: number; by?: string; source?: string; url?: string }
 const photos = photoData as Record<string, Photo | null>;
 
 export const home = (lang: Lang) => (lang === 'en' ? '/' : `/${lang}/`);

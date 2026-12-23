@@ -1,6 +1,6 @@
 {
   "dir": "ltr",
-  "siteTitle": "Blog sa gupit at barbering ng lalaki | New Look 1973, Dubai",
+  "siteTitle": "Blog sa gupit at barbering ng lalaki | New Look Business, Dubai",
   "tagline": "Ang talaarawan ng barbero: mga gupit at hairstyle ng lalaki, at ang husay sa likod nito",
   "intro": "Mga gupit ng lalaki, fade, balbas at pag-aalaga ng buhok sa simpleng salita, mula sa New Look 1973, isang gents salon sa Dubai. Alamin ang gupit na bagay sa iyo. Bagong kuwento tuwing umaga.",
   "daily": "Bagong kuwento tuwing umaga",
@@ -9,10 +9,24 @@
   "issue": "Sa isyung ito",
   "no": "Blg. {n}",
   "minRead": "{n} minutong basahin",
-  "sections": { "face": "Hugis ng mukha", "cut": "Gupit ng linggo", "styling": "Pag-aayos sa bahay", "life": "Porma at buhay", "beard": "Balbas", "care": "Alaga sa buhok", "chair": "Sa upuan ng barbero" },
+  "sections": {
+    "face": "Hugis ng mukha",
+    "cut": "Gupit ng linggo",
+    "styling": "Pag-aayos sa bahay",
+    "life": "Porma at buhay",
+    "beard": "Balbas",
+    "care": "Alaga sa buhok",
+    "chair": "Sa upuan ng barbero"
+  },
   "chairTitle": "Sabihin ito sa upuan",
   "chairIntro": "Iisang hiling sa dalawang wika, para walang malito sa pagitan mo at ng barbero mo.",
-  "phrases": ["Low fade, number 2 sa gilid", "Trim lang, huwag bawasan ang haba sa ibabaw", "Gunting lang, huwag clipper", "Natural lang ang batok, huwag kuwadrado", "Paikliin pa nang kaunti, pakiusap"],
+  "phrases": [
+    "Low fade, number 2 sa gilid",
+    "Trim lang, huwag bawasan ang haba sa ibabaw",
+    "Gunting lang, huwag clipper",
+    "Natural lang ang batok, huwag kuwadrado",
+    "Paikliin pa nang kaunti, pakiusap"
+  ],
   "next": "Susunod na kuwento",
   "more": "Basahin pa",
   "all": "Lahat ng kuwento",
@@ -23,9 +37,47 @@
   "photoBy": "Larawan: {name} sa {source}",
   "photoSoon": "Paparating ang larawan",
   "guardUnit": "Numero ng guard, at haba ng buhok sa milimetro",
-  "growth": ["Bagong gupit", "2 linggo", "4 na linggo", "6 na linggo"],
-  "faces": ["Oval", "Bilog", "Kuwadrado", "Pahaba", "Puso", "Diamond", "Tatsulok"],
-  "beard": ["Matigas na linya", "Blended"],
-  "types": ["Tuwid", "Maalon", "Kulot", "Kulot na kulot"],
-  "products": [["Clay", "Matte"], ["Wax", "Kaunting kintab"], ["Pomade", "Makintab"], ["Gel", "Wet look"]]
+  "growth": [
+    "Bagong gupit",
+    "2 linggo",
+    "4 na linggo",
+    "6 na linggo"
+  ],
+  "faces": [
+    "Oval",
+    "Bilog",
+    "Kuwadrado",
+    "Pahaba",
+    "Puso",
+    "Diamond",
+    "Tatsulok"
+  ],
+  "beard": [
+    "Matigas na linya",
+    "Blended"
+  ],
+  "types": [
+    "Tuwid",
+    "Maalon",
+    "Kulot",
+    "Kulot na kulot"
+  ],
+  "products": [
+    [
+      "Clay",
+      "Matte"
+    ],
+    [
+      "Wax",
+      "Kaunting kintab"
+    ],
+    [
+      "Pomade",
+      "Makintab"
+    ],
+    [
+      "Gel",
+      "Wet look"
+    ]
+  ]
 }
