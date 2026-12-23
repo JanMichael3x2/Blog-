@@ -26,6 +26,35 @@ export const blogName = 'New Look Business';
 export const crest = { top: 'New Look', year: '1973', bottom: 'Gents Salon · Dubai' };
 export const salonSite = 'https://newlookbusinessae.com';
 
+/** The salon as search engines should know it: the same name the main website uses. */
+export const salon = {
+  '@type': 'HairSalon', name: 'New Look Business', legalName: 'New Look 1973 Gents Salon LLC', alternateName: 'New Look 1973 Gents Salon',
+  url: salonSite, address: { '@type': 'PostalAddress', addressLocality: 'Dubai', addressCountry: 'AE' },
+};
+
+/** About how wide a search title draws on a results page, in pixels (20px type). Measured per script in Chrome. */
+export function titleWidth(text: string): number {
+  let w = 0;
+  for (const ch of text) {
+    const o = ch.codePointAt(0)!;
+    if (/[\p{Mn}\p{Cf}]/u.test(ch)) w += 1.2;
+    else if (o >= 0x0400 && o <= 0x04ff) w += 10.1;                                     // Cyrillic
+    else if ((o >= 0x0600 && o <= 0x06ff) || (o >= 0xfb50 && o <= 0xfeff)) w += 8.3;    // Arabic script
+    else if (o >= 0x0900 && o <= 0x097f) w += 8.6;                                      // Devanagari
+    else if (o >= 0x0980 && o <= 0x09ff) w += 9.4;                                      // Bengali
+    else if (o >= 0x0b80 && o <= 0x0d7f) w += 14.5;                                     // Tamil, Malayalam
+    else if (o >= 0x2e80) w += 19.9;                                                    // Chinese
+    else if (ch === ' ') w += 10.7;
+    else if (/[A-Z0-9]/.test(ch)) w += 11.4;
+    else if ("ilj.,:;|!'\"()[]".includes(ch)) w += 7.4;
+    else if (ch === 'm' || ch === 'w') w += 12.2;
+    else w += 8.8;
+  }
+  return w;
+}
+/** Results pages cut a title at about 580px. The blog name goes on the end only when the line still fits. */
+export const withBlogName = (title: string) => (titleWidth(`${title} | ${blogName}`) <= 560 ? `${title} | ${blogName}` : title);
+
 /** Guard number and the hair length it leaves, in millimetres. */
 export const guards: [string, number][] = [
   ['0.5', 1.5], ['1', 3], ['1.5', 4.5], ['2', 6], ['3', 10],
@@ -39,7 +68,7 @@ export interface Meta { date: string; art: Art; section: Section; photo?: string
 export const meta = postData as Record<string, Meta>;
 
 /** A stock or salon photo. Edit in src/data/photos.json; null = no photo yet, the drawing is used. */
-export interface Photo { file: string; thumb?: string; width: number; height: number; by?: string; source?: string; url?: string }
+export interface Photo { file: string; mid?: string; thumb?: string; width: number; height: number; by?: string; source?: string; url?: string }
 const photos = photoData as Record<string, Photo | null>;
 
 export const home = (lang: Lang) => (lang === 'en' ? '/' : `/${lang}/`);

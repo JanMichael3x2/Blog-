@@ -3,60 +3,70 @@
     "file": "/photos/how-often.jpg",
     "thumb": "/photos/how-often-640.jpg",
     "width": 1600,
-    "height": 900
+    "height": 900,
+    "mid": "/photos/how-often-960.jpg"
   },
   "clippers": {
     "file": "/photos/clippers.jpg",
     "thumb": "/photos/clippers-640.jpg",
     "width": 1600,
-    "height": 900
+    "height": 900,
+    "mid": "/photos/clippers-960.jpg"
   },
   "fade": {
     "file": "/photos/fade.jpg",
     "thumb": "/photos/fade-640.jpg",
     "width": 1600,
-    "height": 900
+    "height": 900,
+    "mid": "/photos/fade-960.jpg"
   },
   "face-shape": {
     "file": "/photos/face-shape.jpg",
     "thumb": "/photos/face-shape-640.jpg",
     "width": 1600,
-    "height": 900
+    "height": 900,
+    "mid": "/photos/face-shape-960.jpg"
   },
   "taper": {
     "file": "/photos/taper.jpg",
     "thumb": "/photos/taper-640.jpg",
     "width": 1600,
-    "height": 900
+    "height": 900,
+    "mid": "/photos/taper-960.jpg"
   },
   "products": {
     "file": "/photos/products.jpg",
     "thumb": "/photos/products-640.jpg",
     "width": 1600,
-    "height": 900
+    "height": 900,
+    "mid": "/photos/products-960.jpg"
   },
   "confidence": {
     "file": "/photos/confidence.jpg",
     "thumb": "/photos/confidence-640.jpg",
     "width": 1600,
-    "height": 900
+    "height": 900,
+    "mid": "/photos/confidence-960.jpg"
   },
   "beard": {
     "file": "/photos/beard.jpg",
     "thumb": "/photos/beard-640.jpg",
     "width": 1600,
-    "height": 900
+    "height": 900,
+    "mid": "/photos/beard-960.jpg"
   },
   "hair-type": {
     "file": "/photos/hair-type.jpg",
     "thumb": "/photos/hair-type-640.jpg",
     "width": 1600,
-    "height": 900
+    "height": 900,
+    "mid": "/photos/hair-type-960.jpg"
   },
   "briefing": {
     "file": "/photos/briefing.jpg",
     "thumb": "/photos/briefing-640.jpg",
     "width": 1600,
-    "height": 900
+    "height": 900,
+    "mid": "/photos/briefing-960.jpg"
   }
 }

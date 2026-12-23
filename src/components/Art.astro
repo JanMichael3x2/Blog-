@@ -1,13 +1,13 @@
 ---
 // One of the built-in hair drawings, with its labels in the post's language when `labelled`.
 import { text, guards, langOf, metaOf, type Post } from '../site';
-interface Props { post: Post; labelled?: boolean }
-const { post, labelled = false } = Astro.props;
+interface Props { post: Post; labelled?: boolean; lazy?: boolean }
+const { post, labelled = false, lazy = !labelled } = Astro.props;
 const { art } = metaOf(post);
 const t = text[langOf(post)];
 const growthMm = [6, 11, 16, 21];
 ---
-<img class="art" src={`/art/${art}.svg`} alt="" width="1200" height={art === 'faces' ? 430 : 800} loading={labelled ? 'eager' : 'lazy'} />
+<img class="art" src={`/art/${art}.svg`} alt="" width="1200" height={art === 'faces' ? 430 : 800} loading={lazy ? 'lazy' : 'eager'} decoding="async" />
 {labelled && art === 'fades' && (
   <ul class="labels">{t.fades.map((name) => <li><b>{name}</b></li>)}</ul>
 )}

@@ -1,5 +1,5 @@
 """Lifelike cover pictures for the blog, drawn in code (no photos, no people copied).
-usage: python3 tools/paint.py public/photos [scene ...]   -> <scene>.jpg (1600x900) and <scene>-640.jpg"""
+usage: python3 tools/paint.py public/photos [scene ...]   -> <scene>.jpg (1600x900), <scene>-960.jpg and <scene>-640.jpg"""
 import math, random, sys, pathlib
 import cairocffi as cairo, numpy as np, cv2
 
@@ -491,5 +491,6 @@ if __name__ == '__main__':
     for i, name in enumerate(sys.argv[2:] or ALL):
         img = finish(scene(name), 100 + i)
         cv2.imwrite(str(out / f'{name}.jpg'), img, [cv2.IMWRITE_JPEG_QUALITY, 88])
+        cv2.imwrite(str(out / f'{name}-960.jpg'), cv2.resize(img, (960, 540), interpolation=cv2.INTER_AREA), [cv2.IMWRITE_JPEG_QUALITY, 84])
         cv2.imwrite(str(out / f'{name}-640.jpg'), cv2.resize(img[:, 125:1475], (640, 427), interpolation=cv2.INTER_AREA), [cv2.IMWRITE_JPEG_QUALITY, 84])
         print('painted', name)

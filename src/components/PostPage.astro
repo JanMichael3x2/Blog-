@@ -3,7 +3,7 @@ import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Art from './Art.astro';
 import PostCard from './PostCard.astro';
-import { blogName, dateOf, fill, home, langInfo, langOf, metaOf, minutesOf, numberOf, photoOf, postsIn, preview, salonSite, showDate, slugOf, text, twinsOf, urlOf, type Post } from '../site';
+import { blogName, salon, withBlogName, dateOf, fill, home, langInfo, langOf, metaOf, minutesOf, numberOf, photoOf, postsIn, preview, salonSite, showDate, slugOf, text, twinsOf, urlOf, type Post } from '../site';
 interface Props { post: Post }
 const { post } = Astro.props;
 const lang = langOf(post);
@@ -22,16 +22,16 @@ const more = mine.filter((p) => p.id !== post.id && p.id !== next?.id).slice(0, 
 const full = (path: string) => new URL(path, Astro.site).href;
 const here = full(urlOf(post));
 const image = photo?.file ?? '/og.png';
-const searchTitle = `${post.data.seoTitle ?? post.data.title} | ${blogName}`;
+const searchTitle = withBlogName(post.data.seoTitle ?? post.data.title);
 const schema = [
   {
     '@context': 'https://schema.org', '@type': 'BlogPosting', '@id': here + '#post', mainEntityOfPage: here, url: here,
     headline: post.data.title, alternativeHeadline: post.data.seoTitle, description: post.data.description,
     image: full(image), datePublished: m.date, dateModified: m.date, inLanguage: info.tag,
     articleSection: t.sections[m.section], keywords: post.data.keywords.join(', ') || undefined,
-    author: { '@type': 'Organization', name: 'New Look 1973 Gents Salon', url: salonSite },
-    publisher: { '@type': 'HairSalon', '@id': full('/') + '#salon', name: 'New Look 1973 Gents Salon', url: salonSite,
-      address: { '@type': 'PostalAddress', addressLocality: 'Dubai', addressCountry: 'AE' } },
+    author: { '@type': 'Organization', name: salon.name, url: salonSite },
+    publisher: { ...salon, '@id': full('/') + '#salon' },
+    isPartOf: { '@id': full('/') + '#website' },
   },
   {
     '@context': 'https://schema.org', '@type': 'BreadcrumbList',
@@ -46,7 +46,8 @@ const schema = [
   <article>
     <header class="wrap lead">
       <p class="label gold">{t.sections[m.section]} · <span dir="ltr">{fill(t.no, { n: numberOf(post) })}</span></p>
-      <h1>{post.data.title}</h1>
+      {/* The big line is the headline; the small line under it is the search phrase, so the h1 carries both. */}
+      <h1>{post.data.title}{post.data.seoTitle && post.data.seoTitle !== post.data.title && <Fragment>{' '}<span class="strap">{post.data.seoTitle}</span></Fragment>}</h1>
       <p class="deck">{post.data.description}</p>
       <p class="facts label">
         <span>{fill(t.minRead, { n: minutes })}</span>
@@ -57,10 +58,10 @@ const schema = [
     {photo ? (
       <Fragment>
         <figure class="wrap photo">
-          <img src={photo.file} alt={post.data.coverAlt} width={photo.width} height={photo.height} fetchpriority="high" />
+          <img src={photo.file} srcset={photo.mid ? `${photo.mid} 960w, ${photo.file} 1600w` : undefined} sizes={photo.mid ? '(max-width: 1180px) 100vw, 1116px' : undefined} alt={post.data.coverAlt} width={photo.width} height={photo.height} fetchpriority="high" />
           {photo.by && <figcaption><a href={photo.url} rel="noopener">{fill(t.photoBy, { name: photo.by, source: photo.source ?? '' })}</a></figcaption>}
         </figure>
-        {m.art !== 'plain' && <div class="wrap"><div class="figure inset"><Art post={post} labelled /></div></div>}
+        {m.art !== 'plain' && <div class="wrap"><div class="figure inset"><Art post={post} labelled lazy /></div></div>}
       </Fragment>
     ) : (
       <div class="wrap">

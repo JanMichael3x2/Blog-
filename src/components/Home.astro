@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import PostCard from './PostCard.astro';
-import { fill, home, langInfo, metaOf, minutesOf, numberOf, openLangs, photoOf, postsIn, preview, salonSite, text, urlOf, type Lang } from '../site';
+import { fill, home, langInfo, metaOf, minutesOf, numberOf, openLangs, photoOf, postsIn, preview, salon, blogName, text, urlOf, type Lang } from '../site';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = text[lang];
@@ -18,10 +18,13 @@ const schema = [
   {
     '@context': 'https://schema.org', '@type': 'Blog', '@id': here + '#blog', url: here, name: t.siteTitle, description: t.intro,
     inLanguage: info.tag,
-    publisher: { '@type': 'HairSalon', '@id': site + '#salon', name: 'New Look 1973 Gents Salon', url: salonSite,
-      address: { '@type': 'PostalAddress', addressLocality: 'Dubai', addressCountry: 'AE' } },
+    publisher: { ...salon, '@id': site + '#salon' },
+    isPartOf: { '@id': site + '#website' },
     blogPost: posts.slice(0, 10).map((p) => ({ '@type': 'BlogPosting', headline: p.data.title, url: new URL(urlOf(p), Astro.site).href, datePublished: metaOf(p).date })),
   },
+  // The name search results show for the whole blog. It belongs on the front page of the site only.
+  ...(lang === 'en' ? [{ '@context': 'https://schema.org', '@type': 'WebSite', '@id': site + '#website', url: site, name: blogName,
+    alternateName: ['New Look Business Blog', 'New Look 1973 Gents Salon'], publisher: { '@id': site + '#salon' } }] : []),
 ];
 ---
 <Base lang={lang} title={t.siteTitle} description={t.intro} twins={twins} schema={schema} front>
@@ -29,7 +32,7 @@ const schema = [
     <section class="wrap cover">
       <a class="cover-media" href={urlOf(lead)} tabindex="-1" aria-hidden="true">
         {photo
-          ? <img src={photo.file} alt="" width={photo.width} height={photo.height} fetchpriority="high" />
+          ? <img src={photo.file} srcset={photo.mid ? `${photo.mid} 960w, ${photo.file} 1600w` : undefined} sizes={photo.mid ? '(max-width: 1180px) 100vw, 1116px' : undefined} alt="" width={photo.width} height={photo.height} fetchpriority="high" />
           : <img class="art" src="/art/hero.svg" alt="" width="2600" height="900" fetchpriority="high" />}
         <span class="tag label">{t.cover}</span>
         {preview && !photo && <span class="soon label">{t.photoSoon}</span>}

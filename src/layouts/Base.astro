@@ -16,6 +16,21 @@ import '@fontsource-variable/noto-sans-bengali';
 import '@fontsource-variable/noto-sans-malayalam';
 import '@fontsource-variable/noto-sans-tamil';
 import '../styles/global.css';
+// The fonts each language shows at the top of the page, fetched early so the page does not jump when they arrive.
+import fraunces from '@fontsource-variable/fraunces/files/fraunces-latin-wght-normal.woff2?url';
+import frauncesItalic from '@fontsource-variable/fraunces/files/fraunces-latin-wght-italic.woff2?url';
+import inter from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url';
+import interCyrillic from '@fontsource-variable/inter/files/inter-cyrillic-wght-normal.woff2?url';
+import playfairCyrillic from '@fontsource-variable/playfair-display/files/playfair-display-cyrillic-wght-normal.woff2?url';
+import amiri from '@fontsource/amiri/files/amiri-arabic-700-normal.woff2?url';
+import tajawal from '@fontsource/tajawal/files/tajawal-arabic-400-normal.woff2?url';
+import tajawalBold from '@fontsource/tajawal/files/tajawal-arabic-700-normal.woff2?url';
+import vazirmatn from '@fontsource-variable/vazirmatn/files/vazirmatn-arabic-wght-normal.woff2?url';
+import nastaliq from '@fontsource-variable/noto-nastaliq-urdu/files/noto-nastaliq-urdu-arabic-wght-normal.woff2?url';
+import devanagari from '@fontsource-variable/noto-sans-devanagari/files/noto-sans-devanagari-devanagari-wght-normal.woff2?url';
+import bengali from '@fontsource-variable/noto-sans-bengali/files/noto-sans-bengali-bengali-wght-normal.woff2?url';
+import malayalam from '@fontsource-variable/noto-sans-malayalam/files/noto-sans-malayalam-malayalam-wght-normal.woff2?url';
+import tamil from '@fontsource-variable/noto-sans-tamil/files/noto-sans-tamil-tamil-wght-normal.woff2?url';
 import LangMenu from '../components/LangMenu.astro';
 import { blogName, codes, home, langInfo, langs, salonSite, text, type Lang } from '../site';
 
@@ -40,6 +55,12 @@ const info = langInfo(lang);
 const full = (path: string) => new URL(path, Astro.site).href;
 const here = full(Astro.url.pathname);
 const others = codes.filter((code) => twins[code]);
+const early: Record<Lang, string[]> = {
+  en: [fraunces, inter, frauncesItalic], tl: [fraunces, inter, frauncesItalic], zh: [fraunces, inter],
+  ru: [fraunces, playfairCyrillic, interCyrillic],
+  ar: [fraunces, tajawalBold, tajawal, amiri], fa: [fraunces, vazirmatn], ur: [fraunces, nastaliq],
+  hi: [fraunces, devanagari], ne: [fraunces, devanagari], bn: [fraunces, bengali], ml: [fraunces, malayalam], ta: [fraunces, tamil],
+};
 ---
 <!doctype html>
 <html lang={info.tag} dir={info.dir}>
@@ -47,6 +68,7 @@ const others = codes.filter((code) => twins[code]);
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
+    {early[lang].map((href) => <link rel="preload" as="font" type="font/woff2" href={href} crossorigin />)}
     <meta name="description" content={description} />
     {noindex ? <meta name="robots" content="noindex" /> : (
       <Fragment>
