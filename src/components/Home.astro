@@ -18,7 +18,7 @@ const schema = [
   {
     '@context': 'https://schema.org', '@type': 'Blog', '@id': here + '#blog', url: here, name: t.siteTitle, description: t.intro,
     inLanguage: info.tag,
-    publisher: { ...salon, '@id': site + '#salon' },
+    publisher: { ...salon, '@id': site + '#salon', logo: site + 'logo.png' },
     isPartOf: { '@id': site + '#website' },
     blogPost: posts.slice(0, 10).map((p) => ({ '@type': 'BlogPosting', headline: p.data.title, url: new URL(urlOf(p), Astro.site).href, datePublished: metaOf(p).date })),
   },

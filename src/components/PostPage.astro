@@ -30,7 +30,7 @@ const schema = [
     image: full(image), datePublished: m.date, dateModified: m.date, inLanguage: info.tag,
     articleSection: t.sections[m.section], keywords: post.data.keywords.join(', ') || undefined,
     author: { '@type': 'Organization', name: salon.name, url: salonSite },
-    publisher: { ...salon, '@id': full('/') + '#salon' },
+    publisher: { ...salon, '@id': full('/') + '#salon', logo: full('/logo.png') },
     isPartOf: { '@id': full('/') + '#website' },
   },
   {
