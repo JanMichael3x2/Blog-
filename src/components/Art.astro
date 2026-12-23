@@ -1,33 +1,28 @@
 ---
-// A post's picture: its photo if it has one, otherwise one of the hair drawings.
-import { Image } from 'astro:assets';
-import { text, guards, langOf, type Post } from '../site';
+// One of the built-in hair drawings, with its labels in the post's language when `labelled`.
+import { text, guards, langOf, metaOf, type Post } from '../site';
 interface Props { post: Post; labelled?: boolean }
 const { post, labelled = false } = Astro.props;
-const { art, cover, coverAlt } = post.data;
+const { art } = metaOf(post);
 const t = text[langOf(post)];
 const growthMm = [6, 11, 16, 21];
 ---
-{cover ? (
-  <Image src={cover} alt={labelled ? coverAlt : ''} widths={[480, 960, 1600]} sizes="(max-width: 700px) 100vw, 960px" loading={labelled ? 'eager' : 'lazy'} />
-) : (
-  <img class="art" src={`/art/${art}.svg`} alt="" width="1200" height="800" loading={labelled ? 'eager' : 'lazy'} />
-)}
-{labelled && !cover && art === 'fades' && (
+<img class="art" src={`/art/${art}.svg`} alt="" width="1200" height={art === 'faces' ? 430 : 800} loading={labelled ? 'eager' : 'lazy'} />
+{labelled && art === 'fades' && (
   <ul class="labels">{t.fades.map((name) => <li><b>{name}</b></li>)}</ul>
 )}
-{labelled && !cover && art === 'guards' && (
+{labelled && art === 'guards' && (
   <Fragment>
-    <ul class="labels many">{guards.map(([n, mm]) => <li><b>{n}</b>{mm}</li>)}</ul>
-    <p class="unit">{t.guard === 'Guard' ? 'Guard number, and hair length in millimetres' : 'رقم المشط، وطول الشعر بالملّيمتر'}</p>
+    <ul class="labels many" dir="ltr">{guards.map(([n, mm]) => <li><b>{n}</b>{mm}</li>)}</ul>
+    <p class="unit">{t.guardUnit}</p>
   </Fragment>
 )}
-{labelled && !cover && art === 'growth' && (
-  <ul class="labels">{t.growth.map((name, i) => <li><b>{growthMm[i]} {t.mm}</b>{name}</li>)}</ul>
+{labelled && art === 'growth' && (
+  <ul class="labels">{t.growth.map((name, i) => <li><b dir="ltr">{growthMm[i]} {t.mm}</b>{name}</li>)}</ul>
 )}
-{labelled && !cover && (art === 'faces' || art === 'taper' || art === 'beard' || art === 'types') && (
+{labelled && (art === 'faces' || art === 'taper' || art === 'beard' || art === 'types') && (
   <ul class:list={['labels', art === 'faces' && 'words']}>{t[art].map((name) => <li><b>{name}</b></li>)}</ul>
 )}
-{labelled && !cover && art === 'products' && (
+{labelled && art === 'products' && (
   <ul class="labels">{t.products.map(([name, finish]) => <li><b>{name}</b>{finish}</li>)}</ul>
 )}

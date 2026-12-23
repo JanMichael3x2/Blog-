@@ -1,8 +1,15 @@
 ---
-title: Low, mid or high fade?
-description: The three names only tell you where the fade starts. Here is how to pick the height that suits your head and your week.
-date: 2026-12-22
-art: fades
+title: "Low, mid or high fade? Pick your height."
+seoTitle: "Low fade vs mid fade vs high fade"
+description: "Low, mid and high only tell you where the fade starts. Here is how to pick the fade height that suits your head, your job and your week."
+keywords:
+  - "low fade vs mid fade vs high fade"
+  - "low fade"
+  - "mid fade"
+  - "high fade"
+  - "skin fade"
+  - "fade haircut"
+coverAlt: "Back view of a man's fresh fade haircut"
 ---
 
 A fade takes the hair from longer to very short without a visible line. The words low, mid and high describe one thing: how far up the head the short part climbs.

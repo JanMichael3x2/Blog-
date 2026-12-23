@@ -2,30 +2,91 @@
 import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Art from './Art.astro';
-import PostList from './PostList.astro';
-import { home, langOf, postsIn, showDate, slugOf, text, urlOf, type Post } from '../site';
+import PostCard from './PostCard.astro';
+import { dateOf, fill, home, langInfo, langOf, metaOf, minutesOf, numberOf, photoOf, postsIn, preview, salonSite, showDate, slugOf, text, twinsOf, urlOf, type Post } from '../site';
 interface Props { post: Post }
 const { post } = Astro.props;
 const lang = langOf(post);
-const other = lang === 'en' ? 'ar' : 'en';
+const info = langInfo(lang);
 const t = text[lang];
+const m = metaOf(post);
+const date = dateOf(post);
+const photo = photoOf(post);
+const minutes = await minutesOf(post);
 const { Content } = await render(post);
-// Same file name in the other language = the translation of this post.
-const twin = (await postsIn(other)).find((p) => slugOf(p) === slugOf(post));
-const more = (await postsIn(lang)).filter((p) => p.id !== post.id).slice(0, 2);
+const mine = await postsIn(lang); // newest first
+const at = mine.findIndex((p) => p.id === post.id);
+// The story published after this one; on the newest story, the one before it.
+const next = mine[at - 1] ?? mine[at + 1];
+const more = mine.filter((p) => p.id !== post.id && p.id !== next?.id).slice(0, 3);
+const full = (path: string) => new URL(path, Astro.site).href;
+const here = full(urlOf(post));
+const image = photo?.file ?? '/og.png';
+const searchTitle = `${post.data.seoTitle ?? post.data.title} | ${t.name}`;
+const schema = [
+  {
+    '@context': 'https://schema.org', '@type': 'BlogPosting', '@id': here + '#post', mainEntityOfPage: here, url: here,
+    headline: post.data.title, alternativeHeadline: post.data.seoTitle, description: post.data.description,
+    image: full(image), datePublished: m.date, dateModified: m.date, inLanguage: info.tag,
+    articleSection: t.sections[m.section], keywords: post.data.keywords.join(', ') || undefined,
+    author: { '@type': 'Organization', name: 'New Look 1973 Gents Salon', url: salonSite },
+    publisher: { '@type': 'HairSalon', '@id': full('/') + '#salon', name: 'New Look 1973 Gents Salon', url: salonSite,
+      address: { '@type': 'PostalAddress', addressLocality: 'Dubai', addressCountry: 'AE' } },
+  },
+  {
+    '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: t.crumb, item: full(home(lang)) },
+      { '@type': 'ListItem', position: 2, name: post.data.title, item: here },
+    ],
+  },
+];
 ---
-<Base lang={lang} title={`${post.data.title} | ${t.name}`} description={post.data.description}
-  otherUrl={twin ? urlOf(twin) : home(other)} image={post.data.cover?.src} type="article">
+<Base lang={lang} title={searchTitle} description={post.data.description} twins={await twinsOf(slugOf(post))} image={image} type="article" schema={schema}>
   <article>
-    <header class="lead">
-      <div class="wrap">
-        <h1>{post.data.title}</h1>
-        <p>{post.data.description}</p>
-        <time datetime={post.data.date.toISOString().slice(0, 10)}>{showDate(post.data.date, lang)}</time>
-      </div>
+    <header class="wrap lead">
+      <p class="label gold">{t.sections[m.section]} · <span dir="ltr">{fill(t.no, { n: numberOf(post) })}</span></p>
+      <h1>{post.data.title}</h1>
+      <p class="deck">{post.data.description}</p>
+      <p class="facts label">
+        <span>{fill(t.minRead, { n: minutes })}</span>
+        <time datetime={m.date}>{showDate(date, lang)}</time>
+        <span lang="en" dir="ltr">New Look 1973</span>
+      </p>
     </header>
-    <div class="wrap"><div class="figure"><Art post={post} labelled /></div></div>
+    {photo ? (
+      <Fragment>
+        <figure class="wrap photo">
+          <img src={photo.file} alt={post.data.coverAlt} width={photo.width} height={photo.height} fetchpriority="high" />
+          <figcaption><a href={photo.url} rel="noopener">{fill(t.photoBy, { name: photo.by, source: photo.source })}</a></figcaption>
+        </figure>
+        {m.art !== 'plain' && <div class="wrap"><div class="figure inset"><Art post={post} labelled /></div></div>}
+      </Fragment>
+    ) : (
+      <div class="wrap">
+        <div class="figure">
+          <Art post={post} labelled />
+          {preview && <span class="soon label">{t.photoSoon}</span>}
+        </div>
+      </div>
+    )}
     <div class="prose"><Content /></div>
   </article>
-  {more.length > 0 && <PostList posts={more} lang={lang} title={t.more} class="more" />}
+  {next && (
+    <a class="next" href={urlOf(next)}>
+      <span class="wrap">
+        <span>
+          <span class="label">{t.next} · <span dir="ltr">{fill(t.no, { n: numberOf(next) })}</span> · {t.sections[metaOf(next).section]}</span>
+          <strong>{next.data.title}</strong>
+        </span>
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="M13 6l6 6-6 6" /></svg>
+      </span>
+    </a>
+  )}
+  {more.length > 0 && (
+    <section class="wrap issue more">
+      <div class="issue-head"><h2>{t.more}</h2></div>
+      <div class="grid">{more.map((p) => <PostCard post={p} />)}</div>
+    </section>
+  )}
 </Base>

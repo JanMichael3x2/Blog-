@@ -1,28 +1,67 @@
 ---
 import Base from '../layouts/Base.astro';
-import PostList from './PostList.astro';
-import { home, phrases, postsIn, text, type Lang } from '../site';
+import PostCard from './PostCard.astro';
+import { fill, home, langInfo, metaOf, minutesOf, numberOf, openLangs, photoOf, postsIn, preview, salonSite, text, urlOf, type Lang } from '../site';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = text[lang];
+const info = langInfo(lang);
 const posts = await postsIn(lang);
+const [lead, ...rest] = posts;
+const photo = lead && photoOf(lead);
+// The second language of "Say it at the chair": Arabic on the English page, English everywhere else.
+const second: Lang = lang === 'en' ? 'ar' : 'en';
+const twins = Object.fromEntries(openLangs.map((code) => [code, home(code)]));
+const site = new URL('/', Astro.site).href;
+const here = new URL(home(lang), Astro.site).href;
+const schema = [
+  {
+    '@context': 'https://schema.org', '@type': 'Blog', '@id': here + '#blog', url: here, name: t.siteTitle, description: t.intro,
+    inLanguage: info.tag,
+    publisher: { '@type': 'HairSalon', '@id': site + '#salon', name: 'New Look 1973 Gents Salon', url: salonSite,
+      address: { '@type': 'PostalAddress', addressLocality: 'Dubai', addressCountry: 'AE' } },
+    blogPost: posts.slice(0, 10).map((p) => ({ '@type': 'BlogPosting', headline: p.data.title, url: new URL(urlOf(p), Astro.site).href, datePublished: metaOf(p).date })),
+  },
+];
 ---
-<Base lang={lang} title={t.siteTitle} description={t.intro} otherUrl={home(lang === 'en' ? 'ar' : 'en')}>
-  <section class="hero">
-    <img class="art" src="/art/hero.svg" alt="" fetchpriority="high" />
+<Base lang={lang} title={t.siteTitle} description={t.intro} twins={twins} schema={schema} front>
+  {lead && (
+    <section class="wrap cover">
+      <a class="cover-media" href={urlOf(lead)} tabindex="-1" aria-hidden="true">
+        {photo
+          ? <img src={photo.file} alt="" width={photo.width} height={photo.height} fetchpriority="high" />
+          : <img class="art" src="/art/hero.svg" alt="" width="2600" height="900" fetchpriority="high" />}
+        <span class="tag label">{t.cover}</span>
+        {preview && !photo && <span class="soon label">{t.photoSoon}</span>}
+      </a>
+      <div class="cover-text">
+        <h2><a href={urlOf(lead)}>{lead.data.title}</a></h2>
+        <div>
+          <p class="label gold">{t.sections[metaOf(lead).section]} · <span dir="ltr">{fill(t.no, { n: numberOf(lead) })}</span> · {fill(t.minRead, { n: await minutesOf(lead) })}</p>
+          <p class="deck">{lead.data.description}</p>
+          <a class="btn" href={urlOf(lead)}>{t.read}
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="M13 6l6 6-6 6" /></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  )}
+  {rest.length > 0 && (
+    <section class="wrap issue">
+      <div class="issue-head">
+        <h2>{t.issue}</h2>
+        <span>{t.daily}</span>
+      </div>
+      <div class="grid">{rest.map((post) => <PostCard post={post} />)}</div>
+    </section>
+  )}
+  <section class="chair">
     <div class="wrap">
-      <h1>{t.headline}</h1>
-      <p>{t.intro}</p>
-    </div>
-  </section>
-  <PostList posts={posts} lang={lang} title={t.posts} />
-  <section class="phrases">
-    <div class="wrap">
-      <h2>{t.phrasesTitle}</h2>
-      <p>{t.phrasesIntro}</p>
+      <h2 class="label">{t.chairTitle}</h2>
+      <p class="intro">{t.chairIntro}</p>
       <dl>
-        {phrases.map(([en, ar]) => (
-          <div><dt lang="en" dir="ltr">{en}</dt><dd lang="ar" dir="rtl">{ar}</dd></div>
+        {t.phrases.map((phrase, i) => (
+          <div><dt>{phrase}</dt><dd lang={langInfo(second).tag} dir={langInfo(second).dir}>{text[second].phrases[i]}</dd></div>
         ))}
       </dl>
     </div>

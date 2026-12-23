@@ -1,41 +1,59 @@
 # New Look 1973 blog
 
-A bilingual (English and Arabic) blog about haircuts, hairstyles and barbering.
+A blog about men's haircuts, hairstyles and barbering in 12 languages.
 Built with [Astro](https://astro.build). Every page is plain HTML, so it is fast and has no server or database to maintain.
 
-- English: `/`
-- Arabic: `/ar/`
+- English: `/`. Every other language: `/<code>/`
+- Languages: `en` English, `ar` Arabic, `hi` Hindi, `ur` Urdu, `ml` Malayalam, `bn` Bengali, `tl` Filipino, `fa` Persian, `ta` Tamil, `ne` Nepali, `ru` Russian, `zh` Chinese. The list is in `src/i18n/langs.ts`.
 - Address: `https://blog.newlookbusinessae.com` (set in `astro.config.mjs`)
+- Look: a magazine layout on black, with white type and gold accents (`src/styles/global.css`).
 
 ## Write a new post
 
-1. Add a file in `src/content/posts/en/`, for example `textured-crop.md`.
-2. Add the Arabic version in `src/content/posts/ar/` **with the same file name**. The language button then links the two.
-3. Start each file like this:
+1. Add one line for the post in `src/data/posts.json`. This is what every language shares:
+
+```json
+"textured-crop": { "date": "2027-01-05", "art": "plain", "section": "cut", "photo": "textured-crop", "draft": true }
+```
+
+2. Add a file with the same name in each language folder: `src/content/posts/en/textured-crop.md`, `src/content/posts/ar/textured-crop.md`, and so on. A language shows the post once its file is there.
+3. Start each file like this, written in that file's language:
 
 ```md
 ---
-title: The textured crop
-description: One or two sentences shown on the home page and in Google.
-date: 2027-01-05
-cover: ./textured-crop.jpg
-coverAlt: What the photo shows
+title: "The headline readers see"
+seoTitle: "The title Google shows, led by the main search phrase"
+description: "One or two sentences under the headline and in Google, with the main search phrase in them."
+keywords:
+  - "main search phrase"
+  - "second search phrase"
+coverAlt: "What the cover photo shows"
 ---
 
 Write the post here.
 ```
 
-- The file name becomes the address: `/textured-crop/` and `/ar/textured-crop/`.
-- `cover` is optional. Put the photo in the same folder as the post. Without one, the post gets a drawing.
-- Add `draft: true` to keep a post off the site until it is ready.
-- `art` picks the drawing when there is no photo: `fades`, `guards`, `growth`, `faces`, `taper`, `products`, `beard`, `types`, or `plain` (used when `art` is left out). The drawings are made by `npm run art`.
-- Each post ends with "Say it at the chair": the request in both languages, written as a quote.
+- The file name becomes the address: `/textured-crop/`, `/ar/textured-crop/`, `/hi/textured-crop/`.
+- `section` is one of `face`, `cut`, `styling`, `life`, `beard`, `care`, `chair`.
+- `art` picks the drawing: `fades`, `guards`, `growth`, `faces`, `taper`, `products`, `beard`, `types`, or `plain`. The drawings are made by `npm run art`.
+- `photo` names an entry in `src/data/photos.json`. While that entry is `null` the drawing is the cover. A photo entry looks like `{ "file": "/photos/name.jpg", "thumb": "/photos/name-640.jpg", "width": 1600, "height": 1000, "by": "Photographer", "source": "Pexels", "url": "https://..." }`, with the files in `public/photos/`.
+- `draft: true` keeps a post off the site until it is ready. Remove it, and set the real date, to publish.
+- Links to other posts are written with the language in front, for example `/hi/taper-vs-fade/` (English: `/taper-vs-fade/`).
+- Each post ends with "Say it at the chair": the request in the post's language and, under it, in English (Arabic on the English pages).
 
 Save to the `main` branch and the site rebuilds by itself once hosting is connected.
 
-## Week 1 drafts
+## Search engines
 
-The seven posts for the first week of daily publishing are in the posts folders, dated 23 to 29 December 2026 and marked `draft: true`. To publish one, remove its `draft` line in both languages and set its real date.
+Every page carries its own search title and description, a link to the same page in each other language (`hreflang`), article data for Google (`BlogPosting` and breadcrumbs), share-preview tags, and a place in the sitemap. They are built from the post's header lines, so writing those lines well is the whole job:
+
+- Put the main search phrase first in `seoTitle`, and once in `description` and in the opening lines of the post.
+- Use the other `keywords` in the section headings where they fit naturally.
+- `coverAlt` describes the photo in the page's language.
+
+## Drafts
+
+The seven posts for the first week of daily publishing are marked `"draft": true` in `src/data/posts.json`, dated 23 to 29 December 2026. To publish one, remove its `draft` mark and set its real date.
 
 To see drafts in a private build, turn the "Coming soon" switch off for that build only and run `PREVIEW_DRAFTS=1 npm run build`.
 
@@ -43,14 +61,14 @@ To see drafts in a private build, turn the "Coming soon" switch off for that bui
 
 `site.config.mjs` holds one line: `export const comingSoon = true;`
 
-- `true`: visitors see only the "Coming soon" page at `/` and `/ar/`. The posts are not published, the RSS feeds are empty, and search engines are told not to list the page.
+- `true`: visitors see only the "Coming soon" page at `/` and `/ar/` (it exists in English and Arabic only). The posts are not published, the RSS feeds are empty, and search engines are told not to list the page.
 - `false`: the blog is open, with the home page, every post and the RSS feeds.
 
-Change the word, save to `main`, and the site rebuilds. The page itself is `src/components/ComingSoon.astro`. Its colours are at the top of that file's style block, and its words are the `soon…` lines and `crest` in `src/site.ts`.
+Change the word, save to `main`, and the site rebuilds. The page itself is `src/components/ComingSoon.astro`. Its colours are at the top of that file's style block, and its words are the `soon…` lines in `src/i18n/text/en.json` and `ar.json`, and `crest` in `src/site.ts`.
 
 ## Change the fixed words
 
-Headlines, buttons and the English/Arabic phrase list are all in `src/site.ts`. Colours are at the top of `src/styles/global.css`. The blog pages use the same black and gold as the "Coming soon" page.
+Headlines, buttons, section names, drawing labels and the phrase list are in `src/i18n/text/`, one file per language. A word missing from a language's file is shown in English. Colours and each script's fonts are at the top of `src/styles/global.css`.
 
 ## Run it on a computer
 

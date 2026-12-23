@@ -2,20 +2,22 @@ import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
+// One folder per language. The same file name in every folder = the same post.
+// Dates, drawings, sections and photos are shared by all languages: see src/data/posts.json.
 const posts = defineCollection({
-  loader: glob({ pattern: '{en,ar}/*.md', base: './src/content/posts' }),
-  schema: ({ image }) =>
-    z.object({
-      title: z.string(),
-      description: z.string(),
-      date: z.coerce.date(),
-      // Optional photo, stored next to the post, e.g. ./my-photo.jpg
-      cover: image().optional(),
-      coverAlt: z.string().default(''),
-      // Built-in drawing used when there is no photo
-      art: z.enum(['fades', 'guards', 'growth', 'faces', 'taper', 'products', 'beard', 'types', 'plain']).default('plain'),
-      draft: z.boolean().default(false),
-    }),
+  loader: glob({ pattern: '*/*.md', base: './src/content/posts' }),
+  schema: z.object({
+    // The headline readers see
+    title: z.string(),
+    // The title search engines show; falls back to the headline
+    seoTitle: z.string().optional(),
+    // The line under the headline, also shown by search engines
+    description: z.string(),
+    // Search phrases this post is written for, most important first
+    keywords: z.array(z.string()).default([]),
+    // What the cover photo shows, for screen readers and image search
+    coverAlt: z.string().default(''),
+  }),
 });
 
 export const collections = { posts };

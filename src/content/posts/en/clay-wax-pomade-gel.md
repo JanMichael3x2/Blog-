@@ -1,12 +1,17 @@
 ---
-title: "Clay, wax, pomade or gel: which suits your hair?"
-description: Every styling product answers two questions, how firmly it holds and how much it shines. Pick on those two and the name on the tin stops mattering.
-date: 2026-12-25
-art: products
-draft: true
+title: "Stop buying the wrong hair product."
+seoTitle: "Hair clay vs wax vs pomade vs gel for men"
+description: "Clay, wax, pomade or gel? Every hair product answers two questions, how firmly it holds and how much it shines. Pick on those two."
+keywords:
+  - "clay vs pomade"
+  - "hair wax vs gel"
+  - "best hair product for men"
+  - "matte hair clay"
+  - "men's hair styling products"
+coverAlt: "Hair styling products on a barbershop shelf"
 ---
 
-Brands use these names loosely, so judge a product by two things printed on almost every tin: hold and finish. Hold is how firmly the hair stays where you put it. Finish runs from matte, with no shine, to a gloss that looks wet.
+Clay, wax, pomade, gel: brands use these names loosely, so judge a hair product by two things printed on almost every tin: hold and finish. Hold is how firmly the hair stays where you put it. Finish runs from matte, with no shine, to a gloss that looks wet.
 
 ## The four at a glance
 

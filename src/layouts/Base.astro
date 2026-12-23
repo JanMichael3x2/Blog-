@@ -1,32 +1,48 @@
 ---
-import '@fontsource-variable/plus-jakarta-sans';
+// Latin and Cyrillic
+import '@fontsource-variable/fraunces';
+import '@fontsource-variable/fraunces/wght-italic.css';
+import '@fontsource-variable/inter';
 import '@fontsource-variable/playfair-display';
+// Arabic, Persian, Urdu
 import '@fontsource/tajawal/400.css';
 import '@fontsource/tajawal/700.css';
 import '@fontsource/amiri/700.css';
+import '@fontsource-variable/vazirmatn';
+import '@fontsource-variable/noto-nastaliq-urdu';
+// Hindi and Nepali, Bengali, Malayalam, Tamil. Chinese uses the reader's own system font.
+import '@fontsource-variable/noto-sans-devanagari';
+import '@fontsource-variable/noto-sans-bengali';
+import '@fontsource-variable/noto-sans-malayalam';
+import '@fontsource-variable/noto-sans-tamil';
 import '../styles/global.css';
-import { text, home, type Lang } from '../site';
+import LangMenu from '../components/LangMenu.astro';
+import { codes, home, langInfo, langs, salonSite, text, type Lang } from '../site';
 
 interface Props {
   lang: Lang;
+  /** Shown in the browser tab and by search engines */
   title: string;
   description: string;
-  /** Address of this page in the other language */
-  otherUrl: string;
+  /** Address of this page in each language that has it */
+  twins: Partial<Record<Lang, string>>;
   image?: string;
   type?: 'website' | 'article';
   noindex?: boolean;
+  /** true = the big masthead of the home page, false = the slim bar of a post */
+  front?: boolean;
+  /** Structured data for search engines */
+  schema?: object[];
 }
-const { lang, title, description, otherUrl, image = '/og.png', type = 'website', noindex = false } = Astro.props;
+const { lang, title, description, twins, image = '/og.png', type = 'website', noindex = false, front = false, schema = [] } = Astro.props;
 const t = text[lang];
-const other: Lang = lang === 'en' ? 'ar' : 'en';
+const info = langInfo(lang);
 const full = (path: string) => new URL(path, Astro.site).href;
 const here = full(Astro.url.pathname);
-const en = lang === 'en' ? here : full(otherUrl);
-const ar = lang === 'ar' ? here : full(otherUrl);
+const others = codes.filter((code) => twins[code]);
 ---
 <!doctype html>
-<html lang={lang} dir={t.dir}>
+<html lang={info.tag} dir={info.dir}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -35,38 +51,61 @@ const ar = lang === 'ar' ? here : full(otherUrl);
     {noindex ? <meta name="robots" content="noindex" /> : (
       <Fragment>
         <link rel="canonical" href={here} />
-        <link rel="alternate" hreflang="en" href={en} />
-        <link rel="alternate" hreflang="ar" href={ar} />
-        <link rel="alternate" hreflang="x-default" href={en} />
+        {others.map((code) => <link rel="alternate" hreflang={langInfo(code).tag} href={full(twins[code]!)} />)}
+        {twins.en && <link rel="alternate" hreflang="x-default" href={full(twins.en)} />}
       </Fragment>
     )}
     <link rel="alternate" type="application/rss+xml" title={t.siteTitle} href={`${home(lang)}rss.xml`} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <meta name="theme-color" content="#0a0908" />
+    <meta name="theme-color" content="#0b0a09" />
+    <meta property="og:site_name" content="New Look 1973" />
     <meta property="og:type" content={type} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={here} />
     <meta property="og:image" content={full(image)} />
-    <meta property="og:locale" content={lang === 'ar' ? 'ar_AE' : 'en_GB'} />
+    <meta property="og:locale" content={info.og} />
+    {others.filter((code) => code !== lang).map((code) => <meta property="og:locale:alternate" content={langInfo(code).og} />)}
     <meta name="twitter:card" content="summary_large_image" />
+    {schema.map((item) => <script type="application/ld+json" set:html={JSON.stringify(item)} />)}
   </head>
   <body>
     <a class="skip" href="#content">{t.skip}</a>
-    <header class="top">
-      <div class="wrap">
-        <a class="brand" href={home(lang)}>{t.name}</a>
-        <a href={otherUrl} lang={other} hreflang={other}>{t.other}</a>
-      </div>
-    </header>
+    {front ? (
+      <header class="wrap front">
+        <div class="bar label">
+          <span>{t.place}</span>
+          <span class="daily">{t.daily}</span>
+          <LangMenu lang={lang} twins={twins} />
+        </div>
+        <div class="mast">
+          <a href={home(lang)} lang="en" dir="ltr">New Look <span>1973</span></a>
+          <h1>{t.tagline}</h1>
+        </div>
+        <ul class="sections label">
+          {Object.values(t.sections).map((name) => <li>{name}</li>)}
+        </ul>
+      </header>
+    ) : (
+      <header class="wrap slim">
+        <a class="label" href={home(lang)}>{t.all}</a>
+        <a class="mast-s" href={home(lang)} lang="en" dir="ltr">New Look <span>1973</span></a>
+        <LangMenu lang={lang} twins={twins} />
+      </header>
+    )}
     <main id="content"><slot /></main>
     <footer class="foot">
       <div class="wrap">
-        <p>{t.footer}</p>
-        <nav aria-label={t.name}>
-          <a href={home(lang)}>{t.all}</a>
-          <a href={`${home(lang)}rss.xml`}>{t.rss}</a>
+        <div>
+          <p>{t.footer}</p>
+          <p><a href={salonSite}>{t.place}</a></p>
+        </div>
+        <nav aria-label={t.language}>
+          {langs.filter((l) => twins[l.code]).map((l) => (
+            <a href={twins[l.code]} lang={l.tag} hreflang={l.tag} aria-current={l.code === lang ? 'page' : undefined}>{l.name}</a>
+          ))}
         </nav>
+        <p class="small"><a href={home(lang)}>{t.all}</a> · <a href={`${home(lang)}rss.xml`}>{t.rss}</a> · <a href={salonSite}>{t.visit}</a></p>
       </div>
     </footer>
   </body>

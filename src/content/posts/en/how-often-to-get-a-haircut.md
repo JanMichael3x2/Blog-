@@ -1,11 +1,17 @@
 ---
-title: How often should you get a haircut?
-description: Hair grows a little over a centimetre a month. That one fact tells you when your haircut will stop looking fresh.
-date: 2026-12-20
-art: growth
+title: "Your haircut has an expiry date. Here is yours."
+seoTitle: "How often should men get a haircut?"
+description: "Hair grows a little over a centimetre a month. That one fact tells you how often to get a haircut, and when a fade stops looking fresh."
+keywords:
+  - "how often should you get a haircut"
+  - "how often should men get a haircut"
+  - "how fast does hair grow"
+  - "how often to get a fade"
+  - "haircut frequency"
+coverAlt: "A barber tidies the neckline of a man's haircut with clippers"
 ---
 
-Scalp hair grows about half an inch a month on average, a little over one centimetre. That works out at roughly 5 mm every two weeks. It varies from person to person, but it's a good rule for planning your next visit.
+How often should you get a haircut? Start with how fast hair grows. Scalp hair grows about half an inch a month on average, a little over one centimetre. That works out at roughly 5 mm every two weeks. It varies from person to person, but it's a good rule for planning your next visit.
 
 ## Short hair shows it first
 

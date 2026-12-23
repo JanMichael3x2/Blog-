@@ -1,12 +1,17 @@
 ---
-title: "Taper or fade: what is the difference?"
-description: Both go from longer to shorter. The difference is where the short part sits and how short it gets.
-date: 2026-12-24
-art: taper
-draft: true
+title: "Taper or fade? One word changes the whole haircut."
+seoTitle: "Taper vs fade: what is the difference?"
+description: "Taper vs fade. Both go from longer to shorter. The difference is where the short part sits and how short it gets."
+keywords:
+  - "taper vs fade"
+  - "taper fade"
+  - "difference between taper and fade"
+  - "low taper"
+  - "taper haircut"
+coverAlt: "Side view of a man's tapered haircut"
 ---
 
-Both cuts take the hair from longer to shorter as it moves down the head. The two words get mixed up all the time, and the result is a haircut nobody asked for. Here is the difference in plain words.
+A taper and a fade both take the hair from longer to shorter as it moves down the head. The two words get mixed up all the time, and the result is a haircut nobody asked for. Here is the difference in plain words.
 
 ## Taper
 

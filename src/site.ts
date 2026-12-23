@@ -1,92 +1,27 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 // The "Coming soon" switch lives in site.config.mjs, at the top of the project.
 import { comingSoon } from '../site.config.mjs';
+import { codes, langInfo, type Lang } from './i18n/langs';
+import english from './i18n/text/en.json';
+import postData from './data/posts.json';
+import photoData from './data/photos.json';
 
-export type Lang = 'en' | 'ar';
+export { codes, langInfo, langs, type Lang } from './i18n/langs';
 export type Post = CollectionEntry<'posts'>;
+type Words = typeof english;
 
-/** All the fixed words on the site. Edit here, not in the pages. */
-export const text = {
-  en: {
-    dir: 'ltr',
-    name: 'New Look 1973',
-    siteTitle: 'New Look 1973 blog: haircuts, hairstyles and barbering',
-    headline: 'Know what to ask your barber for',
-    intro: 'Haircuts, hairstyles and barbering in plain words, in English and Arabic.',
-    guard: 'Guard',
-    mm: 'mm',
-    posts: 'Latest posts',
-    more: 'Keep reading',
-    all: 'All posts',
-    skip: 'Skip to content',
-    other: 'العربية',
-    phrasesTitle: 'Say it at the chair',
-    phrasesIntro: 'The same request in both languages, so nothing gets lost between you and your barber.',
-    footer: 'Haircuts, hairstyles and barbering from New Look 1973.',
-    rss: 'RSS feed',
-    lost: 'This page isn’t here',
-    lostText: 'The link may be old or mistyped. All the posts are on the home page.',
-    fades: ['Low', 'Mid', 'High'],
-    growth: ['Fresh cut', '2 weeks', '4 weeks', '6 weeks'],
-    faces: ['Oval', 'Round', 'Square', 'Oblong', 'Heart', 'Diamond', 'Triangle'],
-    taper: ['Taper', 'Fade'],
-    beard: ['Hard line', 'Blended'],
-    types: ['Straight', 'Wavy', 'Curly', 'Coily'],
-    products: [['Clay', 'Matte'], ['Wax', 'Low shine'], ['Pomade', 'Shine'], ['Gel', 'Wet look']],
-    soonTitle: 'Blog coming soon | New Look 1973',
-    soonChip: 'Blog',
-    soonHeadline: 'Our blog is',
-    soonHeadlineGold: 'coming soon',
-    soonFirst: 'First up',
-    soonVisit: 'Visit our website',
-    soonPlace: 'New Look 1973 Gents Salon · Umm Al Sheif, Dubai',
-  },
-  ar: {
-    dir: 'rtl',
-    name: 'نيو لوك 1973',
-    siteTitle: 'مدونة نيو لوك 1973: قصّات الشعر والتسريحات والحلاقة',
-    headline: 'اعرف ماذا تطلب من حلّاقك',
-    intro: 'قصّات الشعر والتسريحات وفنّ الحلاقة بكلام واضح، بالعربية والإنجليزية.',
-    guard: 'رقم',
-    mm: 'مم',
-    posts: 'أحدث المقالات',
-    more: 'اقرأ أيضًا',
-    all: 'كل المقالات',
-    skip: 'انتقل إلى المحتوى',
-    other: 'English',
-    phrasesTitle: 'قلها على كرسي الحلاقة',
-    phrasesIntro: 'الطلب نفسه باللغتين، حتى لا يضيع شيء بينك وبين حلّاقك.',
-    footer: 'قصّات الشعر والتسريحات والحلاقة من نيو لوك 1973.',
-    rss: 'خلاصة RSS',
-    lost: 'هذه الصفحة غير موجودة',
-    lostText: 'قد يكون الرابط قديمًا أو مكتوبًا بشكل خاطئ. تجد كل المقالات في الصفحة الرئيسية.',
-    fades: ['منخفض', 'متوسط', 'عالٍ'],
-    growth: ['بعد القص', 'أسبوعان', '4 أسابيع', '6 أسابيع'],
-    faces: ['بيضاوي', 'دائري', 'مربّع', 'مستطيل', 'قلب', 'ماسي', 'مثلّث'],
-    taper: ['تيبر', 'فيد'],
-    beard: ['خط حادّ', 'دمج متدرّج'],
-    types: ['أملس', 'مموّج', 'مجعّد', 'شديد التجعيد'],
-    products: [['كلاي', 'مطفي'], ['واكس', 'لمعة خفيفة'], ['بوميد', 'لامع'], ['جل', 'مظهر مبلول']],
-    soonTitle: 'المدونة قريبًا | نيو لوك 1973',
-    soonChip: 'المدونة',
-    soonHeadline: 'مدونتنا',
-    soonHeadlineGold: 'تنطلق قريبًا',
-    soonFirst: 'أولى المقالات',
-    soonVisit: 'زوروا موقعنا',
-    soonPlace: 'نيو لوك 1973 · أم الشيف، دبي',
-  },
-} as const;
+/**
+ * All the fixed words on the site, one file per language in src/i18n/text/.
+ * A word missing from a language's file is shown in English.
+ */
+const files = import.meta.glob<{ default: Partial<Words> }>('./i18n/text/*.json', { eager: true });
+export const text = Object.fromEntries(
+  codes.map((code) => [code, { ...english, ...(files[`./i18n/text/${code}.json`]?.default ?? {}) }]),
+) as Record<Lang, Words>;
 
-/** The brand mark on the "Coming soon" page. It stays in English in both languages. */
+/** The brand mark. It stays in English in every language. */
 export const crest = { top: 'New Look', year: '1973', bottom: 'Gents Salon · Dubai' };
-
-export const phrases = [
-  ['Low fade, number 2 on the sides', 'تدريج منخفض، ورقم 2 على الجوانب'],
-  ['Just a trim, keep the length on top', 'تشذيب خفيف فقط، واترك الطول من فوق'],
-  ['Scissors only, no clippers', 'بالمقص فقط، من دون ماكينة'],
-  ['Leave the back natural, not squared', 'اترك حدّ الرقبة طبيعيًا، لا مربّعًا'],
-  ['A little shorter, please', 'أقصر قليلًا، من فضلك'],
-];
+export const salonSite = 'https://newlookbusinessae.com';
 
 /** Guard number and the hair length it leaves, in millimetres. */
 export const guards: [string, number][] = [
@@ -94,18 +29,39 @@ export const guards: [string, number][] = [
   ['4', 13], ['5', 16], ['6', 19], ['7', 22], ['8', 25],
 ];
 
-export const home = (lang: Lang) => (lang === 'ar' ? '/ar/' : '/');
+export type Section = keyof Words['sections'];
+export type Art = 'fades' | 'guards' | 'growth' | 'faces' | 'taper' | 'products' | 'beard' | 'types' | 'plain';
+/** What every language of a post shares. Edit in src/data/posts.json. */
+export interface Meta { date: string; art: Art; section: Section; photo?: string; draft?: boolean }
+export const meta = postData as Record<string, Meta>;
+
+/** A stock or salon photo. Edit in src/data/photos.json; null = no photo yet, the drawing is used. */
+export interface Photo { file: string; thumb?: string; width: number; height: number; by: string; source: string; url: string }
+const photos = photoData as Record<string, Photo | null>;
+
+export const home = (lang: Lang) => (lang === 'en' ? '/' : `/${lang}/`);
 export const slugOf = (post: Post) => post.id.split('/')[1];
 export const langOf = (post: Post) => post.id.split('/')[0] as Lang;
 export const urlOf = (post: Post) => home(langOf(post)) + slugOf(post) + '/';
+export const metaOf = (post: Post) => meta[slugOf(post)];
+export const dateOf = (post: Post) => new Date(metaOf(post).date + 'T00:00:00Z');
+export const photoOf = (post: Post) => photos[metaOf(post).photo ?? ''] ?? null;
 
-// Posts marked `draft: true` stay off the site. A private preview build includes them: PREVIEW_DRAFTS=1 npm run build
-const withDrafts = process.env.PREVIEW_DRAFTS === '1';
+/** "No. 04": a post's place in the order of publication. */
+const order = Object.keys(meta).sort((a, b) => meta[a].date.localeCompare(meta[b].date) || a.localeCompare(b));
+export const numberOf = (post: Post) => String(order.indexOf(slugOf(post)) + 1).padStart(2, '0');
+
+// Posts marked `draft` in posts.json stay off the site. A private preview build includes them: PREVIEW_DRAFTS=1 npm run build
+export const preview = process.env.PREVIEW_DRAFTS === '1';
 
 /** Every finished post in one language, newest first. */
 export async function allPosts(lang: Lang): Promise<Post[]> {
-  const all = await getCollection('posts', (p) => p.id.startsWith(lang + '/') && (withDrafts || !p.data.draft));
-  return all.sort((a, b) => +b.data.date - +a.data.date || a.id.localeCompare(b.id));
+  const all = await getCollection('posts', (p) => {
+    const m = meta[p.id.split('/')[1]];
+    if (!m) throw new Error(`${p.id}: add this post to src/data/posts.json`);
+    return p.id.startsWith(lang + '/') && (preview || !m.draft);
+  });
+  return all.sort((a, b) => metaOf(b).date.localeCompare(metaOf(a).date) || a.id.localeCompare(b.id));
 }
 
 /** The posts visitors can open. None while the blog is "coming soon". */
@@ -113,7 +69,31 @@ export async function postsIn(lang: Lang): Promise<Post[]> {
   return comingSoon ? [] : allPosts(lang);
 }
 
+/**
+ * The languages that have pages right now: every language that has at least one post file.
+ * The "Coming soon" page exists in English and Arabic only.
+ */
+const written = new Set(Object.keys(import.meta.glob('./content/posts/*/*.md')).map((file) => file.split('/')[3]));
+export const openLangs: Lang[] = comingSoon ? ['en', 'ar'] : codes.filter((code) => written.has(code));
+
+/** The address of one post in every language that has it. */
+export async function twinsOf(slug: string): Promise<Partial<Record<Lang, string>>> {
+  const out: Partial<Record<Lang, string>> = {};
+  for (const code of codes) {
+    const twin = (await postsIn(code)).find((p) => slugOf(p) === slug);
+    if (twin) out[code] = urlOf(twin);
+  }
+  return out;
+}
+
+/** Minutes to read a post, counted once on the English version so every language shows the same number. */
+export async function minutesOf(post: Post): Promise<number> {
+  const en = (await getCollection('posts', (p) => p.id === 'en/' + slugOf(post)))[0] ?? post;
+  return Math.max(1, Math.round((en.body ?? '').split(/\s+/).length / 200));
+}
+
 export const showDate = (date: Date, lang: Lang) =>
-  new Intl.DateTimeFormat(lang === 'ar' ? 'ar-AE-u-nu-latn' : 'en-GB', {
-    day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC',
-  }).format(date);
+  new Intl.DateTimeFormat(langInfo(lang).dates, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(date);
+
+export const fill = (template: string, values: Record<string, string | number>) =>
+  template.replace(/\{(\w+)\}/g, (_, key) => String(values[key] ?? ''));

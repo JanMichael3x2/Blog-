@@ -1,0 +1,20 @@
+---
+// Every page of the blog: the home page and the posts, in each language.
+// '~home' is the "Coming soon" page or the real blog home. The switch is in site.config.mjs.
+import Page from '~home';
+import PostPage from '../components/PostPage.astro';
+import { home, openLangs, postsIn, slugOf, type Lang, type Post } from '../site';
+
+export async function getStaticPaths() {
+  const pages = [];
+  for (const lang of openLangs) {
+    const base = home(lang).slice(1); // '' for English, 'ar/' for Arabic, and so on
+    pages.push({ params: { path: base.slice(0, -1) || undefined }, props: { lang } });
+    for (const post of await postsIn(lang)) pages.push({ params: { path: base + slugOf(post) }, props: { lang, post } });
+  }
+  return pages;
+}
+interface Props { lang: Lang; post?: Post }
+const { lang, post } = Astro.props;
+---
+{post ? <PostPage post={post} /> : <Page lang={lang} />}

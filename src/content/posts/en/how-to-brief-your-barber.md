@@ -1,8 +1,14 @@
 ---
-title: How to tell your barber exactly what you want
-description: '"Short on the sides, a bit off the top" can mean a dozen haircuts. Five details turn it into one.'
-date: 2026-12-29
-draft: true
+title: "Five details that get you the haircut you asked for."
+seoTitle: "How to tell your barber what you want"
+description: "\"Short on the sides, a bit off the top\" can mean a dozen haircuts. Five details tell your barber exactly what you want."
+keywords:
+  - "how to tell your barber what you want"
+  - "what to ask your barber"
+  - "how to ask for a haircut"
+  - "barber terms"
+  - "haircut terminology"
+coverAlt: "A barber and his customer talk before the haircut"
 ---
 
 "Short on the sides and a little off the top" describes a dozen different haircuts. Your barber is not guessing badly. He has been given too little to work with. Five details turn a vague request into one clear haircut.

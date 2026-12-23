@@ -1,12 +1,17 @@
 ---
-title: Find your face shape in two minutes
-description: Four measurements and a mirror are enough. Once you know your shape, choosing a haircut stops being guesswork.
-date: 2026-12-23
-art: faces
-draft: true
+title: "Your face has a shape. Your haircut should know it."
+seoTitle: "Face shape for men: find yours in 2 minutes"
+description: "Four measurements, one mirror, two minutes. Find your face shape, and choosing the best haircut for it stops being guesswork."
+keywords:
+  - "face shape men"
+  - "how to find your face shape"
+  - "best haircut for face shape"
+  - "what is my face shape"
+  - "haircut for round face men"
+coverAlt: "A man checks his haircut in a barbershop mirror"
 ---
 
-The best haircut for you depends on the face it frames. A cut adds height in one place and width in another, so the first step is to know what you are balancing. You need a mirror, a soft tape measure and two minutes.
+The best haircut for you depends on the face it frames. A cut adds height in one place and width in another, so the first step is to know your face shape and what you are balancing. You need a mirror, a soft tape measure and two minutes.
 
 ## Take four measurements
 

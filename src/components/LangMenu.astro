@@ -1,0 +1,19 @@
+---
+// The language menu. It opens without any script, and each link goes to this same page in that language.
+import { langInfo, langs, text, type Lang } from '../site';
+interface Props { lang: Lang; twins: Partial<Record<Lang, string>> }
+const { lang, twins } = Astro.props;
+const here = langInfo(lang);
+---
+<details class="langs">
+  <summary aria-label={text[lang].language}>
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18" /><path d="M12 3c2.8 3 2.8 15 0 18" /><path d="M12 3c-2.8 3-2.8 15 0 18" /></svg>
+    <span lang={here.tag}>{here.name}</span>
+    <svg class="caret" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
+  </summary>
+  <ul>
+    {langs.filter((l) => twins[l.code]).map((l) => (
+      <li><a href={twins[l.code]} lang={l.tag} dir={l.dir} hreflang={l.tag} aria-current={l.code === lang ? 'page' : undefined}>{l.name}</a></li>
+    ))}
+  </ul>
+</details>

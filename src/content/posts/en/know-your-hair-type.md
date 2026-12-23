@@ -1,9 +1,14 @@
 ---
-title: "Know your hair type: straight, wavy, curly or coily"
-description: Your hair type decides how a cut sits, how soon it looks oily and which products work. Here is how to tell which of the four you have.
-date: 2026-12-28
-art: types
-draft: true
+title: "Same cut, different result? Blame your hair type."
+seoTitle: "Men's hair types: straight, wavy, curly, coily"
+description: "Your hair type decides how a cut sits, how soon it looks oily and which products work. Here is how to tell which of the four you have."
+keywords:
+  - "men's hair types"
+  - "what is my hair type"
+  - "straight wavy curly coily hair"
+  - "hair type chart for men"
+  - "fine hair men"
+coverAlt: "Close-up of a man's curly hair"
 ---
 
 Two men can ask for the same haircut and leave with different results, because their hair behaves differently. Hair is usually sorted into four types by its curl pattern. Knowing yours explains most of what your hair does.

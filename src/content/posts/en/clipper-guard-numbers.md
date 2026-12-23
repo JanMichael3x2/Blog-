@@ -1,8 +1,14 @@
 ---
-title: What clipper numbers really mean
-description: A number 2 is not a style, it's 6 millimetres. The full guard scale, and how to use it when you order a haircut.
-date: 2026-12-21
-art: guards
+title: "A number 2 is not a style. It's 6 millimetres."
+seoTitle: "Clipper guard sizes: haircut numbers in mm"
+description: "Haircut numbers explained. Every clipper guard size from 0.5 to 8 in millimetres, and how to use the numbers when you order a haircut."
+keywords:
+  - "clipper guard sizes"
+  - "haircut numbers"
+  - "number 2 haircut"
+  - "clipper guard sizes in mm"
+  - "haircut number chart"
+coverAlt: "A hair clipper and its guard combs on a barber's station"
 ---
 
 When a barber asks "what number?", he means the plastic guard on the clipper. The guard holds the blade away from your skin, and its number tells you how much hair is left.
