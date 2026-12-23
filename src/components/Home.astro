@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import PostCard from './PostCard.astro';
-import { fill, home, langInfo, metaOf, minutesOf, numberOf, openLangs, photoOf, postsIn, preview, salon, blogName, text, urlOf, type Lang } from '../site';
+import { fill, home, langInfo, metaOf, minutesOf, numberOf, openLangs, photoOf, postsIn, preview, salon, salonSite, blogName, text, urlOf, type Lang } from '../site';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = text[lang];
@@ -28,23 +28,29 @@ const schema = [
 ];
 ---
 <Base lang={lang} title={t.siteTitle} description={t.intro} twins={twins} schema={schema} front>
+  {/* The opening, laid out like the website's first screen: one large line, one sentence, two buttons. */}
+  <section class="wrap hero">
+    <h1>{t.tagline}</h1>
+    <p>{t.intro}</p>
+    <div class="actions">
+      {lead && <a class="btn" href={urlOf(lead)}>{t.read}<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="M13 6l6 6-6 6" /></svg></a>}
+      <a class="btn ghost" href={salonSite}>{t.visit}</a>
+    </div>
+  </section>
   {lead && (
-    <section class="wrap cover">
-      <a class="cover-media" href={urlOf(lead)} tabindex="-1" aria-hidden="true">
-        {photo
-          ? <img src={photo.file} srcset={photo.mid ? `${photo.mid} 960w, ${photo.file} 1600w` : undefined} sizes={photo.mid ? '(max-width: 1180px) 100vw, 1116px' : undefined} alt="" width={photo.width} height={photo.height} fetchpriority="high" />
-          : <img class="art" src="/art/hero.svg" alt="" width="2600" height="900" fetchpriority="high" />}
-        <span class="tag label">{t.cover}</span>
-        {preview && !photo && <span class="soon label">{t.photoSoon}</span>}
-      </a>
-      <div class="cover-text">
-        <h2><a href={urlOf(lead)}>{lead.data.title}</a></h2>
-        <div>
-          <p class="label gold">{t.sections[metaOf(lead).section]} · <span dir="ltr">{fill(t.no, { n: numberOf(lead) })}</span> · {fill(t.minRead, { n: await minutesOf(lead) })}</p>
+    <section class="wrap">
+      <div class="cover">
+        <a class="cover-media" href={urlOf(lead)} tabindex="-1" aria-hidden="true">
+          {photo
+            ? <img src={photo.file} srcset={photo.mid ? `${photo.mid} 960w, ${photo.file} 1600w` : undefined} sizes={photo.mid ? '(max-width: 760px) 100vw, 680px' : undefined} alt="" width={photo.width} height={photo.height} fetchpriority="high" />
+            : <img class="art" src="/art/hero.svg" alt="" width="2600" height="900" fetchpriority="high" />}
+          <span class="tag">{t.cover}</span>
+          {preview && !photo && <span class="soon">{t.photoSoon}</span>}
+        </a>
+        <div class="cover-text">
+          <div class="pills"><span class="pill">{t.sections[metaOf(lead).section]}</span><span class="pill" dir="ltr">{fill(t.no, { n: numberOf(lead) })}</span><span class="pill">{fill(t.minRead, { n: await minutesOf(lead) })}</span></div>
+          <h2><a href={urlOf(lead)}>{lead.data.title}</a></h2>
           <p class="deck">{lead.data.description}</p>
-          <a class="btn" href={urlOf(lead)}>{t.read}
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="M13 6l6 6-6 6" /></svg>
-          </a>
         </div>
       </div>
     </section>
@@ -60,7 +66,7 @@ const schema = [
   )}
   <section class="chair">
     <div class="wrap">
-      <h2 class="label">{t.chairTitle}</h2>
+      <h2>{t.chairTitle}</h2>
       <p class="intro">{t.chairIntro}</p>
       <dl>
         {t.phrases.map((phrase, i) => (

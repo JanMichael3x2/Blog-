@@ -1,5 +1,5 @@
 ---
-// One story in a grid: picture, section and number, headline, one line.
+// One story in a grid, as one of the website's cards: picture, section and number, headline, one line.
 import { fill, langOf, metaOf, numberOf, photoOf, text, urlOf, type Post } from '../site';
 interface Props { post: Post }
 const { post } = Astro.props;
@@ -13,7 +13,9 @@ const photo = photoOf(post);
   ) : m.art !== 'plain' && (
     <img class="thumb art" src={`/art/${m.art}.svg`} alt="" width="640" height="427" loading="lazy" />
   )}
-  <span class="meta label"><span class="gold">{t.sections[m.section]}</span><span dir="ltr">{fill(t.no, { n: numberOf(post) })}</span></span>
-  <h3>{post.data.title}</h3>
-  <p>{post.data.description}</p>
+  <div class="body">
+    <div class="pills"><span class="pill">{t.sections[m.section]}</span><span class="pill" dir="ltr">{fill(t.no, { n: numberOf(post) })}</span></div>
+    <h3>{post.data.title}</h3>
+    <p>{post.data.description}</p>
+  </div>
 </a>

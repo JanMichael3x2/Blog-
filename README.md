@@ -8,7 +8,7 @@ Built with [Astro](https://astro.build). Every page is plain HTML, so it is fast
 - English: `/`. Every other language: `/<code>/`
 - Languages: `en` English, `ar` Arabic, `hi` Hindi, `ur` Urdu, `ml` Malayalam, `bn` Bengali, `tl` Filipino, `fa` Persian, `ta` Tamil, `ne` Nepali, `ru` Russian, `zh` Chinese. The list is in `src/i18n/langs.ts`.
 - Address: `https://blog.newlookbusinessae.com` (set in `astro.config.mjs`)
-- Look: a magazine layout on black, with white type and gold accents (`src/styles/global.css`).
+- Look: the look of the main website, newlookbusinessae.com: its header and menu, black and white colours, cards, buttons and footer (`src/styles/global.css`). The website's menu and footer texts are copied in `src/website.ts`; if the website's menu changes, change that file. The header shows the full menu from 1160px wide and a menu button below that. The earlier magazine look (black, white and gold) is kept on the branch `edit-2-live`.
 
 ## Write a new post
 

@@ -1,13 +1,10 @@
 ---
 // Latin and Cyrillic
-import '@fontsource-variable/fraunces';
-import '@fontsource-variable/fraunces/wght-italic.css';
 import '@fontsource-variable/inter';
 import '@fontsource-variable/playfair-display';
 // Arabic, Persian, Urdu
 import '@fontsource/tajawal/400.css';
 import '@fontsource/tajawal/700.css';
-import '@fontsource/amiri/700.css';
 import '@fontsource-variable/vazirmatn';
 import '@fontsource-variable/noto-nastaliq-urdu';
 // Hindi and Nepali, Bengali, Malayalam, Tamil. Chinese uses the reader's own system font.
@@ -17,12 +14,9 @@ import '@fontsource-variable/noto-sans-malayalam';
 import '@fontsource-variable/noto-sans-tamil';
 import '../styles/global.css';
 // The fonts each language shows at the top of the page, fetched early so the page does not jump when they arrive.
-import fraunces from '@fontsource-variable/fraunces/files/fraunces-latin-wght-normal.woff2?url';
-import frauncesItalic from '@fontsource-variable/fraunces/files/fraunces-latin-wght-italic.woff2?url';
+import playfair from '@fontsource-variable/playfair-display/files/playfair-display-latin-wght-normal.woff2?url';
 import inter from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url';
 import interCyrillic from '@fontsource-variable/inter/files/inter-cyrillic-wght-normal.woff2?url';
-import playfairCyrillic from '@fontsource-variable/playfair-display/files/playfair-display-cyrillic-wght-normal.woff2?url';
-import amiri from '@fontsource/amiri/files/amiri-arabic-700-normal.woff2?url';
 import tajawal from '@fontsource/tajawal/files/tajawal-arabic-400-normal.woff2?url';
 import tajawalBold from '@fontsource/tajawal/files/tajawal-arabic-700-normal.woff2?url';
 import vazirmatn from '@fontsource-variable/vazirmatn/files/vazirmatn-arabic-wght-normal.woff2?url';
@@ -33,6 +27,7 @@ import malayalam from '@fontsource-variable/noto-sans-malayalam/files/noto-sans-
 import tamil from '@fontsource-variable/noto-sans-tamil/files/noto-sans-tamil-tamil-wght-normal.woff2?url';
 import LangMenu from '../components/LangMenu.astro';
 import { blogName, codes, home, langInfo, langs, salonSite, text, type Lang } from '../site';
+import { footer, menu, phoneMenu } from '../website';
 
 interface Props {
   lang: Lang;
@@ -44,7 +39,7 @@ interface Props {
   image?: string;
   type?: 'website' | 'article';
   noindex?: boolean;
-  /** true = the big masthead of the home page, false = the slim bar of a post */
+  /** true = this is the blog's home page */
   front?: boolean;
   /** Structured data for search engines */
   schema?: object[];
@@ -55,11 +50,12 @@ const info = langInfo(lang);
 const full = (path: string) => new URL(path, Astro.site).href;
 const here = full(Astro.url.pathname);
 const others = codes.filter((code) => twins[code]);
+// Every page shows the brand name (Playfair Display) and the English menu (Inter, where the device has no Helvetica Neue).
 const early: Record<Lang, string[]> = {
-  en: [fraunces, inter, frauncesItalic], tl: [fraunces, inter, frauncesItalic], zh: [fraunces, inter],
-  ru: [fraunces, playfairCyrillic, interCyrillic],
-  ar: [fraunces, tajawalBold, tajawal, amiri], fa: [fraunces, vazirmatn], ur: [fraunces, nastaliq],
-  hi: [fraunces, devanagari], ne: [fraunces, devanagari], bn: [fraunces, bengali], ml: [fraunces, malayalam], ta: [fraunces, tamil],
+  en: [playfair, inter], tl: [playfair, inter], zh: [playfair, inter],
+  ru: [playfair, inter, interCyrillic],
+  ar: [playfair, inter, tajawalBold, tajawal], fa: [playfair, inter, vazirmatn], ur: [playfair, inter, nastaliq],
+  hi: [playfair, inter, devanagari], ne: [playfair, inter, devanagari], bn: [playfair, inter, bengali], ml: [playfair, inter, malayalam], ta: [playfair, inter, tamil],
 };
 ---
 <!doctype html>
@@ -82,7 +78,7 @@ const early: Record<Lang, string[]> = {
     <link rel="icon" href="/favicon-96.png?v=2" sizes="96x96" type="image/png" />
     <link rel="icon" href="/favicon-192.png?v=2" sizes="192x192" type="image/png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
-    <meta name="theme-color" content="#0b0a09" />
+    <meta name="theme-color" content="#000000" />
     <meta property="og:site_name" content={blogName} />
     <meta property="og:type" content={type} />
     <meta property="og:title" content={title} />
@@ -96,41 +92,86 @@ const early: Record<Lang, string[]> = {
   </head>
   <body>
     <a class="skip" href="#content">{t.skip}</a>
-    {front ? (
-      <header class="wrap front">
-        <div class="bar label">
-          <span>{t.place}</span>
-          <span class="daily">{t.daily}</span>
-          <LangMenu lang={lang} twins={twins} />
-        </div>
-        <div class="mast">
-          <a href={home(lang)} lang="en" dir="ltr">New Look <span>Business</span></a>
-          <h1>{t.tagline}</h1>
-        </div>
-        <ul class="sections label">
-          {Object.values(t.sections).map((name) => <li>{name}</li>)}
-        </ul>
-      </header>
-    ) : (
-      <header class="wrap slim">
-        <a class="label" href={home(lang)}>{t.all}</a>
-        <a class="mast-s" href={home(lang)} lang="en" dir="ltr">New Look <span>Business</span></a>
-        <LangMenu lang={lang} twins={twins} />
-      </header>
-    )}
-    <main id="content"><slot /></main>
-    <footer class="foot">
-      <div class="wrap">
-        <div>
-          <p>{t.footer}</p>
-          <p><a href={salonSite}>{t.place}</a></p>
-        </div>
-        <nav aria-label={t.language}>
-          {langs.filter((l) => twins[l.code]).map((l) => (
-            <a href={twins[l.code]} lang={l.tag} hreflang={l.tag} aria-current={l.code === lang ? 'page' : undefined}>{l.name}</a>
-          ))}
+    {/* The main website's header. The menu is in English because it leads to the website's English pages. */}
+    <header class="site-head" lang="en" dir="ltr">
+      <div class="head-row">
+        <a class="brand" href={salonSite}>
+          <img src="/favicon-96.png" alt="" width="48" height="48" />
+          <span><strong>New Look Business</strong><small>{footer.byline}</small></span>
+        </a>
+        <nav class="site-nav" aria-label="New Look Business">
+          {menu.map((item) => <a href={item.href}>{item.name}</a>)}
+          <a href={home(lang)} aria-current={front ? 'page' : 'true'}>Blog</a>
         </nav>
-        <p class="small"><a href={home(lang)}>{t.all}</a> · <a href={`${home(lang)}rss.xml`}>{t.rss}</a> · <a href={salonSite}>{t.visit}</a></p>
+        <div class="head-tools">
+          <LangMenu lang={lang} twins={twins} />
+          <details class="burger" name="head-menu">
+            <summary aria-label="Menu">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16" /><path d="M4 12h16" /><path d="M4 18h16" /></svg>
+            </summary>
+            <nav aria-label="Menu">
+              {phoneMenu.map((item) => <a href={item.href}>{item.name}</a>)}
+              <a href={home(lang)} aria-current={front ? 'page' : 'true'}>Blog</a>
+            </nav>
+          </details>
+        </div>
+      </div>
+    </header>
+    <main id="content"><slot /></main>
+    {/* The main website's footer, then the blog's languages. */}
+    <footer class="site-foot">
+      <div class="wrap foot-grid" lang="en" dir="ltr">
+        <div>
+          <a class="brand" href={salonSite}>
+            <img src="/favicon-96.png" alt="" width="40" height="40" loading="lazy" />
+            <span><strong>New Look Business</strong><small>{footer.byline}</small></span>
+          </a>
+          <div class="about">{footer.about.map((line) => <p>{line}</p>)}</div>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <ul>
+            {footer.quickLinks.map((item) => <li><a href={item.href}>{item.name}</a></li>)}
+            <li><a href={home(lang)}>Blog</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Services</h3>
+          <ul>{footer.services.map((name) => <li>{name}</li>)}</ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul class="contact">
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" /></svg>
+              <a href={`tel:${footer.phone.replace(/\s/g, '')}`}>{footer.phone}</a>
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2" /><path d="m22 7-10 6L2 7" /></svg>
+              <a href={`mailto:${footer.email}`}>{footer.email}</a>
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z" /><circle cx="12" cy="10" r="3" /></svg>
+              <span>{footer.place}</span>
+            </li>
+          </ul>
+          <h4>Industries</h4>
+          <div class="pills">{footer.industries.map((name) => <span class="pill">{name}</span>)}</div>
+        </div>
+      </div>
+      <nav class="wrap foot-langs" aria-label={t.language}>
+        {langs.filter((l) => twins[l.code]).map((l) => (
+          <a href={twins[l.code]} lang={l.tag} hreflang={l.tag} aria-current={l.code === lang ? 'page' : undefined}>{l.name}</a>
+        ))}
+        <span class="sep"></span>
+        <a href={home(lang)}>{t.all}</a>
+        <a href={`${home(lang)}rss.xml`}>{t.rss}</a>
+      </nav>
+      <div class="foot-bar" lang="en" dir="ltr">
+        <div class="wrap">
+          <p>© {new Date().getFullYear()} {footer.rights}</p>
+          <nav aria-label="New Look Business">{footer.small.map((item) => <a href={item.href}>{item.name}</a>)}</nav>
+        </div>
       </div>
     </footer>
   </body>
