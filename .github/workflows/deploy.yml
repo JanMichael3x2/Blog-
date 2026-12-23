@@ -26,6 +26,10 @@ jobs:
           node-version-file: .node-version
           cache: npm
       - run: npm ci
+      # The menu names, footer text, phone, email and address as the main website shows them today.
+      # It never fails: when the website cannot be read, the copy saved in src/data/website.json is used.
+      - name: Take the menu and footer from the main website
+        run: python3 tools/sync_website.py
       - run: npm run build
       - name: Put the built site on the gh-pages branch
         run: |
