@@ -23,6 +23,9 @@ export const text = Object.fromEntries(
 /** The blog's own name: the masthead, the browser tab and search results. It stays in English in every language. */
 export const blogName = 'New Look Business';
 
+/** The name people type when they look for the blog. Search results show it as the name of the whole blog. */
+export const searchName = 'New Look Business Blog';
+
 /** The salon's brand mark on the "Coming soon" page. It stays in English in every language. */
 export const crest = { top: 'New Look', year: '1973', bottom: 'Gents Salon · Dubai' };
 export const salonSite = 'https://newlookbusinessae.com';
