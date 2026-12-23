@@ -28,7 +28,7 @@ import malayalam from '@fontsource-variable/noto-sans-malayalam/files/noto-sans-
 import tamil from '@fontsource-variable/noto-sans-tamil/files/noto-sans-tamil-tamil-wght-normal.woff2?url';
 import LangMenu from '../components/LangMenu.astro';
 import { blogName, codes, home, langInfo, langs, salonSite, text, type Lang } from '../site';
-import { footer, menu, phoneMenu } from '../website';
+import { brand, footer, menu } from '../website';
 
 interface Props {
   lang: Lang;
@@ -98,7 +98,7 @@ const early: Record<Lang, string[]> = {
       <div class="head-row">
         <a class="brand" href={salonSite}>
           <img src="/favicon-96.png" alt="" width="48" height="48" />
-          <span><strong>New Look Business</strong><small>{footer.byline}</small></span>
+          <span><strong>{brand.name}</strong><small>{brand.line}</small></span>
         </a>
         <nav class="site-nav" aria-label="New Look Business">
           {menu.map((item) => <a href={item.href}>{item.name}</a>)}
@@ -111,7 +111,7 @@ const early: Record<Lang, string[]> = {
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16" /><path d="M4 12h16" /><path d="M4 18h16" /></svg>
             </summary>
             <nav aria-label="Menu">
-              {phoneMenu.map((item) => <a href={item.href}>{item.name}</a>)}
+              {menu.map((item) => <a href={item.href}>{item.name}</a>)}
               <a href={home(lang)} aria-current={front ? 'page' : 'true'}>Blog</a>
             </nav>
           </details>
@@ -125,26 +125,26 @@ const early: Record<Lang, string[]> = {
         <div>
           <a class="brand" href={salonSite}>
             <img src="/favicon-96.png" alt="" width="40" height="40" loading="lazy" />
-            <span><strong>New Look Business</strong><small>{footer.byline}</small></span>
+            <span><strong>{brand.name}</strong><small>{footer.byline}</small></span>
           </a>
           <div class="about">{footer.about.map((line) => <p>{line}</p>)}</div>
         </div>
         <div>
-          <h3>Quick Links</h3>
+          <h3>{footer.quickLinksTitle}</h3>
           <ul>
             {footer.quickLinks.map((item) => <li><a href={item.href || home(lang)}>{item.name}</a></li>)}
           </ul>
         </div>
         <div>
-          <h3>Services</h3>
+          <h3>{footer.servicesTitle}</h3>
           <ul>{footer.services.map((name) => <li>{name}</li>)}</ul>
         </div>
         <div>
-          <h3>Contact</h3>
+          <h3>{footer.contactTitle}</h3>
           <ul class="contact">
             <li>
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" /></svg>
-              <a href={`tel:${footer.phone.replace(/\s/g, '')}`}>{footer.phone}</a>
+              <a href={`tel:${footer.phone.replace(/[^\d+]/g, '')}`}>{footer.phone}</a>
             </li>
             <li>
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2" /><path d="m22 7-10 6L2 7" /></svg>

@@ -8,7 +8,7 @@ Built with [Astro](https://astro.build). Every page is plain HTML, so it is fast
 - English: `/`. Every other language: `/<code>/`
 - Languages: `en` English, `ar` Arabic, `hi` Hindi, `ur` Urdu, `ml` Malayalam, `bn` Bengali, `tl` Filipino, `fa` Persian, `ta` Tamil, `ne` Nepali, `ru` Russian, `zh` Chinese. The list is in `src/i18n/langs.ts`.
 - Address: `https://blog.newlookbusinessae.com` (set in `astro.config.mjs`)
-- Look: the look of the main website, newlookbusinessae.com: its header and menu, black and white colours, cards, buttons and footer (`src/styles/global.css`). The website's menu and footer texts are copied in `src/website.ts`; if the website's menu changes, change that file. The header shows the full menu from 1160px wide and a menu button below that. The earlier magazine look (black, white and gold) is kept on the branch `edit-2-live`.
+- Look: the look of the main website, newlookbusinessae.com: its header and menu, black and white colours, cards, buttons and footer (`src/styles/global.css`). The header and footer follow the website by themselves: see "The website's menu and footer" below. The header shows the full menu from 1160px wide and a menu button below that. The earlier magazine look (black, white and gold) is kept on the branch `edit-2-live`.
 
 ## Write a new post
 
@@ -81,6 +81,15 @@ The scheduled task "Daily blog post" follows these steps twice a day, at 7:46 an
 
 **When something fails:** log a line that starts with `FAILED` and says what failed, and tell Kai in plain words what failed and what he can do.
 
+## The website's menu and footer
+
+The blog's header and footer are the main website's. The website keeps part of them in its database and part in its code, so the blog follows them in two ways.
+
+- **By itself:** the names in the menu, the company text, the phone, email and address, and the switches that show or hide menu items. `tools/sync_website.py` reads them from the website, the same public values a visitor's browser reads, and saves them in `src/data/website.json`. The publish step on GitHub runs it before every build, so a change made on the website is on the blog at the next day's post at the latest. To have it sooner, run the workflow "Publish the blog" by hand on GitHub (Actions > Publish the blog > Run workflow).
+- **By hand:** which pages the menu and footer hold and in what order, the Services and Industries lists, and the small links at the bottom. These are written in the website's code and again in `src/website.ts`. When the two stop agreeing, the tool prints a line that starts with `NOTE:` and names the difference; then change `src/website.ts`.
+
+The tool never stops a build. When the website cannot be read, it says so and the saved copy in `src/data/website.json` is used. Run it on a computer with `python3 tools/sync_website.py` (add `--check` to see the differences without saving); commit `src/data/website.json` when it changes, so the saved copy stays close to the website. It needs no password: it uses only what the website already hands to every visitor.
+
 ## "Coming soon" switch
 
 `site.config.mjs` holds one line: `export const comingSoon = true;`
@@ -106,7 +115,7 @@ npm run build    # final site in dist/
 
 ## How it is online (GitHub Pages)
 
-- `.github/workflows/deploy.yml` builds the site every time `main` changes and puts the result on the `gh-pages` branch.
+- `.github/workflows/deploy.yml` builds the site every time `main` changes and puts the result on the `gh-pages` branch. Before it builds, it refreshes the website's menu and footer (`tools/sync_website.py`, see above).
 - In this repository's **Settings > Pages**, the source is **Deploy from a branch: gh-pages / (root)**, the custom domain is `blog.newlookbusinessae.com` (read from `public/CNAME`), and **Enforce HTTPS** is on. `public/.nojekyll` keeps the `_astro` folder in the published site.
 - The repository is public, because GitHub's free plan publishes sites from public repositories only.
 - In IONOS, the DNS settings for `newlookbusinessae.com` have this record:
