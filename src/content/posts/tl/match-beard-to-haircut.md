@@ -7,7 +7,7 @@ keywords:
   - "gupit na may balbas"
   - "beard fade"
   - "neckline ng balbas"
-  - "fade na may balbas"
+  - "fade with beard"
 coverAlt: "Hinuhugis ng barbero ang balbas ng isang lalaki gamit ang trimmer"
 ---
 
