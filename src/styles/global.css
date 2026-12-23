@@ -64,8 +64,6 @@ p { margin: 0; }
 /* Buttons, as on the website: white, turning black when pointed at */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 12px 32px; border: 1px solid var(--ink); border-radius: 6px; background: var(--ink); color: #000; font-weight: 500; font-size: 18px; line-height: 1.4; }
 .btn:hover { background: #000; color: var(--ink); }
-.btn.ghost { background: #000; color: var(--ink); border-color: var(--line); }
-.btn.ghost:hover { background: var(--ink); color: #000; border-color: var(--ink); }
 
 /* The website's header: logo and name on the left, the menu in the middle */
 .site-head { position: sticky; top: 0; z-index: 50; background: #000; border-block-end: 1px solid var(--head-line); font-family: var(--site-font); line-height: 1.4; }
@@ -141,7 +139,8 @@ p { margin: 0; }
 .deck { font-size: calc(clamp(17px, 1.6vw, 19px) * var(--bump)); color: var(--muted); }
 
 /* The grid of stories: the website's cards */
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 28px; margin-block-start: clamp(26px, 3.4vw, 44px); }
+/* Up to three cards in a row. A row that is not full sits in the middle, so one or two cards do not hang on one side. */
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 379px)); justify-content: center; gap: 28px; margin-block-start: clamp(26px, 3.4vw, 44px); }
 .card { display: flex; flex-direction: column; border-radius: 12px; background: var(--card); box-shadow: var(--tile); overflow: hidden; transition: box-shadow var(--ease), transform var(--ease); }
 .card:hover { box-shadow: var(--tile-hover); transform: translateY(-4px); }
 .card .thumb { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; background: var(--card); }

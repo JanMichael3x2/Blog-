@@ -1,13 +1,15 @@
 ---
 import Base from '../layouts/Base.astro';
 import PostCard from './PostCard.astro';
-import { fill, home, langInfo, metaOf, minutesOf, numberOf, openLangs, photoOf, postsIn, preview, salon, salonSite, blogName, text, urlOf, type Lang } from '../site';
+import { coverStory, fill, home, langInfo, metaOf, minutesOf, numberOf, openLangs, photoOf, postsIn, preview, salon, slugOf, blogName, text, urlOf, type Lang } from '../site';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = text[lang];
 const info = langInfo(lang);
 const posts = await postsIn(lang);
-const [lead, ...rest] = posts;
+// The cover story is the post named in site.config.mjs when visitors can open it; otherwise the newest post.
+const lead = posts.find((p) => slugOf(p) === coverStory) ?? posts[0];
+const rest = posts.filter((p) => p !== lead);
 const photo = lead && photoOf(lead);
 // The second language of "Say it at the chair": Arabic on the English page, English everywhere else.
 const second: Lang = lang === 'en' ? 'ar' : 'en';
@@ -28,13 +30,12 @@ const schema = [
 ];
 ---
 <Base lang={lang} title={t.siteTitle} description={t.intro} twins={twins} schema={schema} front>
-  {/* The opening, laid out like the website's first screen: one large line, one sentence, two buttons. */}
+  {/* The opening, laid out like the website's first screen: one large line, one sentence, one button. */}
   <section class="wrap hero">
     <h1>{t.tagline}</h1>
     <p>{t.intro}</p>
     <div class="actions">
       {lead && <a class="btn" href={urlOf(lead)}>{t.read}<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="M13 6l6 6-6 6" /></svg></a>}
-      <a class="btn ghost" href={salonSite}>{t.visit}</a>
     </div>
   </section>
   {lead && (

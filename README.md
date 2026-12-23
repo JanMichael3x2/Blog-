@@ -58,6 +58,8 @@ Every page carries its own search title and description, a link to the same page
 
 The blog opened on 23 December 2026 with post No. 1. Written posts wait in `src/data/posts.json` with `"draft": true`, in the order they will go out. `PLAN.md` lists what to write after them.
 
+**Cover story.** The home page's cover story is the post named by `coverStory` in `site.config.mjs` (now `find-your-face-shape`, which Kai chose on 23 December 2026 and which went out that day as No. 2). It stays at the top while each day's new post appears under it. The daily run does not change it. To make the newest post the cover story again, set `coverStory` to `''`.
+
 To see waiting posts in a private build, run `PREVIEW_DRAFTS=1 npm run build`.
 
 ## Daily run

@@ -24,7 +24,7 @@ What the daily run writes next. The blog opened on 23 December 2026 and publishe
 
 ## Already written (posts 1 to 10)
 
-how-often-to-get-a-haircut, clipper-guard-numbers, low-mid-high-fade, find-your-face-shape, taper-vs-fade, clay-wax-pomade-gel, why-a-good-haircut-matters, match-beard-to-haircut, know-your-hair-type, how-to-brief-your-barber.
+how-often-to-get-a-haircut, find-your-face-shape (the cover story), clipper-guard-numbers, low-mid-high-fade, taper-vs-fade, clay-wax-pomade-gel, why-a-good-haircut-matters, match-beard-to-haircut, know-your-hair-type, how-to-brief-your-barber.
 
 ## Queue: write these next, in this order
 

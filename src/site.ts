@@ -1,6 +1,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 // The "Coming soon" switch lives in site.config.mjs, at the top of the project.
-import { comingSoon } from '../site.config.mjs';
+import { comingSoon, coverStory } from '../site.config.mjs';
+export { coverStory };
 import { codes, langInfo, type Lang } from './i18n/langs';
 import english from './i18n/text/en.json';
 import postData from './data/posts.json';
@@ -79,8 +80,9 @@ export const metaOf = (post: Post) => meta[slugOf(post)];
 export const dateOf = (post: Post) => new Date(metaOf(post).date + 'T00:00:00Z');
 export const photoOf = (post: Post) => photos[metaOf(post).photo ?? ''] ?? null;
 
-/** "No. 04": a post's place in the order of publication. */
-const order = Object.keys(meta).sort((a, b) => meta[a].date.localeCompare(meta[b].date) || a.localeCompare(b));
+/** "No. 04": a post's place in the order of publication. Posts that went out on the same day keep the order they have in posts.json. */
+const listed = Object.keys(meta);
+const order = [...listed].sort((a, b) => meta[a].date.localeCompare(meta[b].date) || listed.indexOf(a) - listed.indexOf(b));
 export const numberOf = (post: Post) => String(order.indexOf(slugOf(post)) + 1).padStart(2, '0');
 
 // Posts marked `draft` in posts.json stay off the site. A private preview build includes them: PREVIEW_DRAFTS=1 npm run build
@@ -93,7 +95,7 @@ export async function allPosts(lang: Lang): Promise<Post[]> {
     if (!m) throw new Error(`${p.id}: add this post to src/data/posts.json`);
     return p.id.startsWith(lang + '/') && (preview || !m.draft);
   });
-  return all.sort((a, b) => metaOf(b).date.localeCompare(metaOf(a).date) || a.id.localeCompare(b.id));
+  return all.sort((a, b) => order.indexOf(slugOf(b)) - order.indexOf(slugOf(a)));
 }
 
 /** The posts visitors can open. None while the blog is "coming soon". */
