@@ -1,0 +1,39 @@
+{
+  "texts": {
+    "footer.company_description": "New Look Business is a premium barbershop and men's grooming salon in Umm Al Sheif, Dubai. Since 1973 we've built our name on precision haircuts, beard sculpting, colour and advanced hair solutions — including hair systems, hair units and scalp micropigmentation.\n\nAlongside our salon, we partner with companies across Dubai to keep their people looking sharp. From television anchors, journalists and media professionals to corporate teams, hospitality staff and client-facing employees, we deliver refined, camera-ready grooming with complete discretion — on screen, on stage, and in the boardroom.\n\nOpen daily, 11am–10pm. By appointment.",
+    "footer.contact_title": "Contact",
+    "footer.nav_about": "Us",
+    "footer.nav_clients": "Patron",
+    "footer.nav_partnership": "Partnership",
+    "footer.nav_team": "Team",
+    "footer.nav_testimonials": "Acknowledgements",
+    "footer.nav_workshops": "Masterclass",
+    "footer.quick_links_title": "Quick Links",
+    "footer.services_title": "Services",
+    "header.nav_about": "Us",
+    "header.nav_clients": "Patron",
+    "header.nav_contact": "Contact",
+    "header.nav_press": "Features",
+    "header.nav_projects": "Partners",
+    "header.nav_services": "Services",
+    "header.nav_team": "Team",
+    "header.nav_testimonials": "Acknowledgements",
+    "header.nav_workshops": "Masterclass",
+    "header.site_name": "New Look Business",
+    "header.tagline": "by New Look 1973 Gents Salon LLC"
+  },
+  "show": {
+    "about": true,
+    "workshops": true,
+    "projects": true,
+    "team": false,
+    "clients": true,
+    "testimonials": true,
+    "contact": true
+  },
+  "contact": {
+    "phone": "+971 58 680 7722",
+    "email": "info@newlookbusinessae.com",
+    "place": "Umm Al sheif, Shiekh Zayed Road -SKB Plaza properties Office No: 104 - Dubai"
+  }
+}
