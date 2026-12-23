@@ -56,7 +56,7 @@ Every page carries its own search title and description, a link to the same page
 
 ## Drafts
 
-The seven posts for the first week of daily publishing are marked `"draft": true` in `src/data/posts.json`, dated 23 to 29 December 2026. To publish one, remove its `draft` mark and set its real date.
+The blog opened on 23 December 2026 with post No. 1. Posts 2 to 10 are written and wait in `src/data/posts.json` with `"draft": true` and the date each one is due, one a day from 24 December 2026. To publish one, remove its `draft` mark (and correct its date if the day has moved), then push to `main`: the deploy workflow rebuilds the site.
 
 To see drafts in a private build, turn the "Coming soon" switch off for that build only and run `PREVIEW_DRAFTS=1 npm run build`.
 
