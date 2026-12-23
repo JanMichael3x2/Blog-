@@ -1,11 +1,11 @@
 ---
 title: "Limang detalye para makuha mo ang gupit na hiniling mo."
-seoTitle: "Paano sabihin sa barbero ang gusto mong gupit"
+seoTitle: "Paano magpagupit sa barbero: sabihin ang gusto mong gupit"
 description: "Ang \"maikli sa gilid, bawas nang kaunti sa ibabaw\" ay puwedeng isang dosenang gupit. Limang detalye ang magsasabi sa barbero mo ng eksaktong gusto mo."
 keywords:
-  - "paano sabihin sa barbero ang gusto mong gupit"
-  - "ano ang sasabihin sa barbero"
+  - "paano magpagupit sa barbero"
   - "paano magpagupit"
+  - "mga tawag sa gupit ng lalaki"
   - "mga tawag sa gupit"
   - "salita ng barbero"
 coverAlt: "Nag-uusap ang barbero at ang kostumer niya bago ang gupit"

@@ -5,9 +5,9 @@ description: "Clay, wax, pomade o gel? Dalawang tanong ang sinasagot ng bawat ha
 keywords:
   - "pomade o wax"
   - "hair clay vs pomade"
-  - "pinakamagandang hair product para sa lalaki"
+  - "pampatigas ng buhok"
   - "matte hair clay"
-  - "pang-ayos ng buhok ng lalaki"
+  - "pang ayos ng buhok"
 coverAlt: "Mga hair styling product sa estante ng barbershop"
 ---
 

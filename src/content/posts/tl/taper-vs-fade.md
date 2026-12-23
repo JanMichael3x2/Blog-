@@ -4,10 +4,10 @@ seoTitle: "Taper vs fade: ano ang pagkakaiba?"
 description: "Taper vs fade. Pareho silang mula mahaba papaikli. Ang pagkakaiba ay kung saan nakapuwesto ang maikling bahagi at kung gaano ito kaikli."
 keywords:
   - "taper vs fade"
-  - "pagkakaiba ng taper at fade"
+  - "gupit na taper"
   - "taper fade na gupit"
   - "low taper"
-  - "taper na gupit"
+  - "gupit na low taper"
 coverAlt: "Tanaw mula sa gilid ng taper na gupit ng isang lalaki"
 ---
 

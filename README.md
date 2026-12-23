@@ -1,6 +1,6 @@
 # New Look Business blog
 
-The blog of New Look 1973 Gents Salon, Dubai. Its name on the page is **New Look Business** (`blogName` in `src/site.ts`, `siteTitle` in `src/i18n/text/*.json`).
+The blog of New Look 1973 Gents Salon, Dubai. Its name on the page is **New Look Business** (`blogName` in `src/site.ts`, `siteTitle` in `src/i18n/text/*.json`). The name search results show for the whole blog is **New Look Business Blog** (`searchName` in `src/site.ts`); the English front page opens its title and its first sentence with it (`siteTitle` and `intro` in `src/i18n/text/en.json`), so a search for that name finds the blog.
 
 A blog about men's haircuts, hairstyles and barbering in 12 languages.
 Built with [Astro](https://astro.build). Every page is plain HTML, so it is fast and has no server or database to maintain.

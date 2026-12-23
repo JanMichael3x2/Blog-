@@ -3,11 +3,11 @@ title: "Taper 还是 Fade？一个词改变整个发型。"
 seoTitle: "Taper 和 Fade 的区别：收边渐变和渐变有什么不同"
 description: "Taper 和 Fade 都是从长到短。区别在于短的部分在哪里，以及短到什么程度。"
 keywords:
-  - "taper 和 fade 的区别"
+  - "taper和fade的区别"
   - "taper fade 发型"
   - "收边渐变"
-  - "低位 taper"
-  - "男士渐变发型"
+  - "low taper"
+  - "low taper fade"
 coverAlt: "一位男士 Taper 发型的侧面"
 ---
 

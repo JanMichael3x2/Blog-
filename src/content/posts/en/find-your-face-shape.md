@@ -3,7 +3,7 @@ title: "Your face has a shape. Your haircut should know it."
 seoTitle: "Face shape for men: find yours in 2 minutes"
 description: "Four measurements, one mirror, two minutes. Find your face shape, and choosing the best haircut for it stops being guesswork."
 keywords:
-  - "face shape men"
+  - "face shape for men"
   - "how to find your face shape"
   - "best haircut for face shape"
   - "what is my face shape"

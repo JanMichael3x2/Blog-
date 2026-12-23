@@ -3,6 +3,7 @@ title: "Stop buying the wrong hair product."
 seoTitle: "Hair clay vs wax vs pomade vs gel for men"
 description: "Clay, wax, pomade or gel? Every hair product answers two questions, how firmly it holds and how much it shines. Pick on those two."
 keywords:
+  - "hair clay vs wax vs pomade"
   - "clay vs pomade"
   - "hair wax vs gel"
   - "best hair product for men"

@@ -3,7 +3,7 @@ title: "Parehong gupit, ibang resulta? Uri ng buhok mo ang dahilan."
 seoTitle: "Mga uri ng buhok ng lalaki: tuwid, maalon, kulot"
 description: "Ang uri ng buhok mo ang nagpapasya kung paano uupo ang gupit, gaano kabilis ito magmukhang malangis at aling product ang gagana. Alamin kung alin sa apat ang sa iyo."
 keywords:
-  - "uri ng buhok ng lalaki"
+  - "mga uri ng buhok"
   - "ano ang uri ng buhok ko"
   - "kulot na buhok ng lalaki"
   - "maalon na buhok"

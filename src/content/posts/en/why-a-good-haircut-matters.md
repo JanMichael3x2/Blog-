@@ -1,17 +1,17 @@
 ---
 title: "The one thing you wear every single day."
-seoTitle: "Why a good haircut matters for men"
+seoTitle: "Why is a good haircut important for men?"
 description: "A haircut is the one thing you wear every day. When the cut suits you, you stop thinking about it, and that shows as confidence."
 keywords:
-  - "why a good haircut matters"
-  - "men's haircut and confidence"
+  - "why is a good haircut important"
+  - "does a good haircut make a difference"
+  - "haircut and confidence"
   - "haircut that suits you"
-  - "men's grooming"
   - "best haircut for men"
 coverAlt: "A man sits in a barber's chair after his haircut"
 ---
 
-You choose your clothes each morning. Your haircut is already chosen, and you wear it to every meeting, every wedding and every photo. That is why it deserves more thought than many men give it.
+You choose your clothes each morning. Your haircut is already chosen, and you wear it to every meeting, every wedding and every photo. That is why a good haircut is important, and why it deserves more thought than many men give it.
 
 ## It frames everything else
 
