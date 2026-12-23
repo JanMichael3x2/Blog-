@@ -1,8 +1,9 @@
 ---
 title: "Beard and haircut: make them one outline."
-seoTitle: "How to match your beard to your haircut"
-description: "Hair and beard make one outline. Three joins decide whether they match, the sideburns, the cheek line and the beard neckline."
+seoTitle: "How to blend your beard into your haircut"
+description: "Hair and beard make one outline. Three joins decide how well they blend: the sideburns, the cheek line and the beard neckline."
 keywords:
+  - "how to blend beard into haircut"
   - "beard and haircut"
   - "haircut with beard"
   - "beard fade"
@@ -11,7 +12,7 @@ keywords:
 coverAlt: "A barber shapes a man's beard with a trimmer"
 ---
 
-Your hair and your beard meet on the same face, so people see one outline. When the two are cut as separate jobs, the join shows. Three places decide whether they look like a pair.
+Your hair and your beard meet on the same face, so people see one outline. When the two are cut as separate jobs, the join shows. Three places decide how well your beard blends into your haircut.
 
 ## The sideburns
 
