@@ -3,3 +3,4 @@
 - 2026-12-23 12:29 | Run log started; blog went live with No. 1 how-often-to-get-a-haircut
 - 2026-12-23 13:12 | OK already out today; build, check and push access fine; waiting 9
 - 2026-12-23 13:56 | OK by hand, at Kai's request: the blog now wears the main website's look; find-your-face-shape went out as No. 2 and is the cover story (coverStory in site.config.mjs); live 2, waiting 8
+- 2026-12-24 07:50 | OK published No. 3 clipper-guard-numbers; waiting 7
