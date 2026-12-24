@@ -31,37 +31,39 @@ how-often-to-get-a-haircut, find-your-face-shape (the cover story), clipper-guar
 
 Take the first line that has no post yet. The titles are working titles: give the post a sharper headline, and start `seoTitle` with the search phrase (rule 6).
 
-The lines for the low taper fade, the new haircuts of 2027 and the burst fade were added on 24 December 2026 because they are the styles people type most that the blog had no post for. Line 15 lists the styles named most under "People looking for a style" in the week's search report (`git fetch origin search-data`, then `git show origin/search-data:report.md`) and describes each cut. Its only claim about fashion is that men in the UAE are searching for these styles.
+A line with a date under "Added" came from search data: a style or a question that people type into Google and that the blog had no post for. These lines stand first and are written oldest first; the weekly search check puts its new lines under them (README, "Weekly search check", step 3). The lines without a date are the standing plan, one theme after another.
 
-| No. | Theme | English working title | Search phrase | Arabic working title |
-|---|---|---|---|---|
-| 11 | cut | The buzz cut: who it suits and how to ask for it | `buzz cut` | قصّة الباز كت: لمن تناسب وكيف تطلبها |
-| 12 | styling | The slick back: what it needs and how to style it | `slick back hairstyle` | تسريحة الشعر إلى الخلف: ماذا تحتاج وكيف تصفّفها |
-| 13 | beard | How to grow a beard: what to do in the first weeks | `how to grow a beard` | كيف تربّي لحيتك: ماذا تفعل في الأسابيع الأولى |
-| 14 | cut | The low taper fade: what it is and how to ask for it | `low taper fade` | اللو تيبر فيد: ما هو وكيف تطلبه |
-| 15 | cut | New haircuts for men in 2027: the styles men are searching for | `new haircut for men 2027` | قصّات شعر رجالية جديدة في 2027: ما الذي يبحث عنه الرجال |
-| 16 | cut | The burst fade: what it is, who it suits and how to ask for it | `burst fade` | البيرست فيد: ما هو ولمن يناسب وكيف تطلبه |
-| 17 | face | The best haircuts for a round face | `haircut for round face men` | أفضل قصّات الشعر للوجه الدائري |
-| 18 | cut | The crew cut: who it suits and how to ask for it | `crew cut` | قصّة الكرو كت: لمن تناسب وكيف تطلبها |
-| 19 | styling | How to blow-dry your hair for volume | `how to blow dry men's hair for volume` | كيف تجفّف شعرك بالمجفّف ليبدو أكثف |
-| 20 | life | The right haircut for a job interview | `haircut for interview men` | القصّة المناسبة لمقابلة العمل |
-| 21 | beard | The right beard for each face shape | `beard styles for face shape` | اللحية المناسبة لكل شكل وجه |
-| 22 | care | How often should a man wash his hair? | `how often should men wash their hair` | كم مرة يغسل الرجل شعره في الأسبوع؟ |
-| 23 | chair | Barbershop terms every man should know | `barber terms` | مصطلحات الحلاقة التي يجب أن يعرفها كل رجل |
-| 24 | face | The best haircuts for a square face | `haircut for square face men` | أفضل قصّات الشعر للوجه المربّع |
-| 25 | cut | The side part: a classic that still works | `side part haircut men` | الفرق الجانبي: قصّة كلاسيكية لا تفقد أناقتها |
-| 26 | styling | A five-minute morning hair routine | `mens hair routine` | روتين صباحي للشعر في خمس دقائق |
-| 27 | life | The groom's guide: when to cut before the wedding | `groom haircut before wedding` | دليل العريس: متى تقصّ شعرك قبل الزفاف؟ |
-| 28 | beard | How to keep a sharp beard line between visits | `beard line up` | كيف تحافظ على تحديد لحيتك بين زيارة وأخرى |
-| 29 | care | Thinning hair: cuts that make it look fuller | `haircuts for thinning hair men` | الشعر الخفيف: قصّات تجعله يبدو أكثف |
-| 30 | chair | Square, rounded or tapered: choosing your neckline | `neckline haircut men` | مربّع أم دائري أم متدرّج: كيف تختار حدّ الرقبة؟ |
-| 31 | face | The best haircuts for an oval face | `haircut for oval face men` | أفضل قصّات الشعر للوجه البيضاوي |
-| 32 | cut | The textured crop: short, modern and easy to keep | `textured crop` | قصّة التكستشر كروب: قصيرة وعصرية وسهلة العناية |
-| 33 | styling | How to style curly hair without frizz | `how to style curly hair men` | كيف تصفّف الشعر المجعّد من دون هيشان |
-| 34 | life | First impressions: what your hair says before you speak | none found yet | الانطباع الأول: ماذا يقول شعرك قبل أن تتكلم؟ |
-| 35 | beard | Short beard, full beard or clean shave: how to choose | `beard or clean shave` | لحية خفيفة أم كاملة أم حلاقة ناعمة: كيف تختار؟ |
-| 36 | care | Looking after your scalp in a hot climate | `scalp care for men` | العناية بفروة الرأس في الأجواء الحارة |
-| 37 | chair | Before your appointment: how to prepare for a good cut | `before a haircut should i wash my hair` | قبل موعدك: كيف تستعدّ لقصّة ناجحة |
+The post "New haircuts for men in 2027" lists the styles named most under "People looking for a style" in the week's search report (`git fetch origin search-data`, then `git show origin/search-data:report.md`) and describes each cut. Its only claim about fashion is that men in the UAE are searching for these styles.
+
+| No. | Theme | English working title | Search phrase | Arabic working title | Added |
+|---|---|---|---|---|---|
+| 11 | cut | The low taper fade: what it is and how to ask for it | `low taper fade` | اللو تيبر فيد: ما هو وكيف تطلبه | 2026-12-24 |
+| 12 | cut | New haircuts for men in 2027: the styles men are searching for | `new haircut for men 2027` | قصّات شعر رجالية جديدة في 2027: ما الذي يبحث عنه الرجال | 2026-12-24 |
+| 13 | cut | The burst fade: what it is, who it suits and how to ask for it | `burst fade` | البيرست فيد: ما هو ولمن يناسب وكيف تطلبه | 2026-12-24 |
+| 14 | cut | The buzz cut: who it suits and how to ask for it | `buzz cut` | قصّة الباز كت: لمن تناسب وكيف تطلبها | 2026-12-24 |
+| 15 | styling | The slick back: what it needs and how to style it | `slick back hairstyle` | تسريحة الشعر إلى الخلف: ماذا تحتاج وكيف تصفّفها | 2026-12-24 |
+| 16 | beard | How to grow a beard: what to do in the first weeks | `how to grow a beard` | كيف تربّي لحيتك: ماذا تفعل في الأسابيع الأولى | 2026-12-24 |
+| 17 | face | The best haircuts for a round face | `haircut for round face men` | أفضل قصّات الشعر للوجه الدائري | |
+| 18 | cut | The crew cut: who it suits and how to ask for it | `crew cut` | قصّة الكرو كت: لمن تناسب وكيف تطلبها | |
+| 19 | styling | How to blow-dry your hair for volume | `how to blow dry men's hair for volume` | كيف تجفّف شعرك بالمجفّف ليبدو أكثف | |
+| 20 | life | The right haircut for a job interview | `haircut for interview men` | القصّة المناسبة لمقابلة العمل | |
+| 21 | beard | The right beard for each face shape | `beard styles for face shape` | اللحية المناسبة لكل شكل وجه | |
+| 22 | care | How often should a man wash his hair? | `how often should men wash their hair` | كم مرة يغسل الرجل شعره في الأسبوع؟ | |
+| 23 | chair | Barbershop terms every man should know | `barber terms` | مصطلحات الحلاقة التي يجب أن يعرفها كل رجل | |
+| 24 | face | The best haircuts for a square face | `haircut for square face men` | أفضل قصّات الشعر للوجه المربّع | |
+| 25 | cut | The side part: a classic that still works | `side part haircut men` | الفرق الجانبي: قصّة كلاسيكية لا تفقد أناقتها | |
+| 26 | styling | A five-minute morning hair routine | `mens hair routine` | روتين صباحي للشعر في خمس دقائق | |
+| 27 | life | The groom's guide: when to cut before the wedding | `groom haircut before wedding` | دليل العريس: متى تقصّ شعرك قبل الزفاف؟ | |
+| 28 | beard | How to keep a sharp beard line between visits | `beard line up` | كيف تحافظ على تحديد لحيتك بين زيارة وأخرى | |
+| 29 | care | Thinning hair: cuts that make it look fuller | `haircuts for thinning hair men` | الشعر الخفيف: قصّات تجعله يبدو أكثف | |
+| 30 | chair | Square, rounded or tapered: choosing your neckline | `neckline haircut men` | مربّع أم دائري أم متدرّج: كيف تختار حدّ الرقبة؟ | |
+| 31 | face | The best haircuts for an oval face | `haircut for oval face men` | أفضل قصّات الشعر للوجه البيضاوي | |
+| 32 | cut | The textured crop: short, modern and easy to keep | `textured crop` | قصّة التكستشر كروب: قصيرة وعصرية وسهلة العناية | |
+| 33 | styling | How to style curly hair without frizz | `how to style curly hair men` | كيف تصفّف الشعر المجعّد من دون هيشان | |
+| 34 | life | First impressions: what your hair says before you speak | none found yet | الانطباع الأول: ماذا يقول شعرك قبل أن تتكلم؟ | |
+| 35 | beard | Short beard, full beard or clean shave: how to choose | `beard or clean shave` | لحية خفيفة أم كاملة أم حلاقة ناعمة: كيف تختار؟ | |
+| 36 | care | Looking after your scalp in a hot climate | `scalp care for men` | العناية بفروة الرأس في الأجواء الحارة | |
+| 37 | chair | Before your appointment: how to prepare for a good cut | `before a haircut should i wash my hair` | قبل موعدك: كيف تستعدّ لقصّة ناجحة | |
 
 When the queue is used up, add seven new lines to it, one per theme in the same order, on topics not yet covered, each with a search phrase from the week's search report when it has one, and carry on.
 
