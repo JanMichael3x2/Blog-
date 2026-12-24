@@ -1,7 +1,7 @@
 {
   "how-often-to-get-a-haircut": { "date": "2026-12-23", "art": "growth", "section": "care", "photo": "how-often" },
   "find-your-face-shape": { "date": "2026-12-23", "art": "faces", "section": "face", "photo": "face-shape" },
-  "clipper-guard-numbers": { "date": "2026-12-24", "art": "guards", "section": "chair", "photo": "clippers", "draft": true },
+  "clipper-guard-numbers": { "date": "2026-12-24", "art": "guards", "section": "chair", "photo": "clippers" },
   "low-mid-high-fade": { "date": "2026-12-25", "art": "fades", "section": "cut", "photo": "fade", "draft": true },
   "taper-vs-fade": { "date": "2026-12-26", "art": "taper", "section": "cut", "photo": "taper", "draft": true },
   "clay-wax-pomade-gel": { "date": "2026-12-27", "art": "products", "section": "styling", "photo": "products", "draft": true },
