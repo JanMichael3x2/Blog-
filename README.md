@@ -81,6 +81,36 @@ The scheduled task "Daily blog post" follows these steps twice a day, at 7:46 an
 
 **When something fails:** log a line that starts with `FAILED` and says what failed, and tell Kai in plain words what failed and what he can do.
 
+## Weekly search check
+
+Two things run every Sunday, so that the blog follows what people really type into Google and a broken search set-up is noticed within a week.
+
+**1. The workflow "Search watch" on GitHub, at 05:17 Dubai time** (`.github/workflows/search-watch.yml`). It runs `python3 tools/search_watch.py` on GitHub's computers, which can read the open internet. The tool:
+
+- asks Google's search box what people in the UAE type after each line of `search/seeds.json`, in English and Arabic: new haircuts and hairstyles, fades, beards, the questions men ask, barbers in Dubai, and the name New Look. Google gives no numbers with these phrases, only an order: the first is the one typed most. To watch another style or question, add a line to `search/seeds.json`;
+- opens the main website and the blog as a visitor would and checks what they tell Google: the title, the description, the hidden business details, whether search engines are let in, and whether every published post is online.
+
+It saves the results on the branch `search-data` and never on `main`: `report.md` in plain words, `report.json` with the same facts, and `terms.json`, which remembers every phrase and the day it first appeared. It changes no site and needs no password. To run it by hand: Actions > Search watch > Run workflow. On a computer: `python3 tools/search_watch.py some-folder`.
+
+**2. The scheduled task "Weekly search check", at 14:16 Dubai time,** follows these steps. Nobody is asked anything.
+
+1. **Read the week's results:** `git fetch origin search-data`, then `git show origin/search-data:report.md`. If the branch is missing, or the date in the report's first line is more than 8 days old, the workflow did not run: log `FAILED weekly search check: no fresh search report`, tell Kai, and stop.
+2. **Deal with "Needs attention" and "Changed since the last run".**
+   - A problem with the blog that the files here can fix (a post missing from the site, a lost title, the "Coming soon" switch): fix it and save it as step 5 says. A post published less than an hour before the report was made is not a problem: the site was still rebuilding.
+   - Anything about the main website cannot be fixed from here. Put it first in the message to Kai: one plain sentence on what is wrong and what he should ask for.
+   - A change that was made on purpose is fine. Tell Kai only when the main website's title or hidden details lost the words that say what the business is: gents salon, barber, Dubai.
+3. **Steer the queue in `PLAN.md`.** Compare "People looking for a style" and "Questions men ask" in the report with the posts in `src/data/posts.json` and with the lines of the queue.
+   - Fill in the "Search phrase" of a queue line that has none, when the report has a phrase for that topic.
+   - Add at most three new lines a week, each for a style or a question that people type and that no post and no queue line covers yet. A phrase counts when Google offers it in the first three places after a line of `search/seeds.json`, or when it stands under "New this week". Give each new line a theme, an English and an Arabic working title, and the phrase.
+   - Leave out: names of celebrities and brands, other cities and countries, cuts for children and for women, medical questions, and anything whose facts cannot be checked (`PLAN.md`, rules 1 to 3).
+   - Put the new lines at the top of the queue, then number the "No." column again.
+4. **Tune at most two posts that are already out.** Only a post that has been out for 28 days or more and has not been tuned in the last 90 days. Only when Google's search box does not offer the phrase its English `seoTitle` starts with (the phrase is not in `terms.json` on the `search-data` branch) while it does offer another phrase for the same topic. Then change `seoTitle`, `description` and the first of the `keywords` in the English file, and in the Arabic file when the report has an Arabic phrase for the topic. Never change a post's file name: it is the post's address. Note the post and the date under "Tuned posts" at the end of `PLAN.md`.
+5. **Save:** `npm ci && npm run build && python3 tools/seo_check.py dist src/content/posts` must say `PROBLEMS: none`. If it does not and the fix is not simple, undo with `git checkout .`, log the failure and stop. Then `git pull --rebase origin main`, commit as `Weekly search check: <what changed>`, `git push origin main`, and confirm the two builds as in "Daily run" step 6. When nothing changed, push nothing.
+6. **Log:** `python3 tools/runlog.py "OK weekly search check: queue +N, tuned M, needs Kai P"`.
+7. **Tell Kai** in three or four short plain sentences: first anything he must do; then the two or three styles people typed most, or newly, this week; then what was added to the queue or tuned. When nothing needs him, say so.
+
+The weekly task never publishes a post (the daily run does that), and never changes the main website, the Google Maps listing or any setting.
+
 ## The website's menu and footer
 
 The blog's header and footer are the main website's. The website keeps part of them in its database and part in its code, so the blog follows them in two ways.
@@ -118,6 +148,7 @@ npm run build    # final site in dist/
 - `.github/workflows/deploy.yml` builds the site every time `main` changes and puts the result on the `gh-pages` branch. Before it builds, it refreshes the website's menu and footer (`tools/sync_website.py`, see above).
 - In this repository's **Settings > Pages**, the source is **Deploy from a branch: gh-pages / (root)**, the custom domain is `blog.newlookbusinessae.com` (read from `public/CNAME`), and **Enforce HTTPS** is on. `public/.nojekyll` keeps the `_astro` folder in the published site.
 - The repository is public, because GitHub's free plan publishes sites from public repositories only.
+- Three branches are written by machines and are not edited by hand: `gh-pages` (the built site), `run-log` (what each run did) and `search-data` (the weekly search report).
 - In IONOS, the DNS settings for `newlookbusinessae.com` have this record:
 
 | Type | Host name | Points to |
