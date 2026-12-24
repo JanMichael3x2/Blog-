@@ -68,7 +68,7 @@ export const guards: [string, number][] = [
 export type Section = keyof Words['sections'];
 export type Art = 'fades' | 'guards' | 'growth' | 'faces' | 'taper' | 'products' | 'beard' | 'types' | 'plain';
 /** What every language of a post shares. Edit in src/data/posts.json. */
-export interface Meta { date: string; art: Art; section: Section; photo?: string; draft?: boolean }
+export interface Meta { date: string; art: Art; section: Section; photo?: string; draft?: boolean; hold?: string }
 export const meta = postData as Record<string, Meta>;
 
 /** A stock or salon photo. Edit in src/data/photos.json; null = no photo yet, the drawing is used. */
@@ -89,6 +89,7 @@ const order = [...listed].sort((a, b) => meta[a].date.localeCompare(meta[b].date
 export const numberOf = (post: Post) => String(order.indexOf(slugOf(post)) + 1).padStart(2, '0');
 
 // Posts marked `draft` in posts.json stay off the site. A private preview build includes them: PREVIEW_DRAFTS=1 npm run build
+// A draft with a `hold` line was set aside (tools/publish_next.py --hold): it waits until someone releases it.
 export const preview = process.env.PREVIEW_DRAFTS === '1';
 
 /** Every finished post in one language, newest first. */
