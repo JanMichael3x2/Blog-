@@ -1,0 +1,38 @@
+name: Search watch
+
+# Every Sunday: ask Google's search box what people in the UAE type about men's hair, open the main
+# website and the blog as a visitor would, and save what was found on the search-data branch.
+# Nothing is saved to main and no site is changed. The scheduled task "Weekly search check" reads
+# the result later the same day (README, "Weekly search check").
+
+on:
+  schedule:
+    - cron: '17 1 * * 0'   # Sunday 01:17 UTC = 05:17 Dubai time
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: search-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get the results saved so far
+        run: |
+          git clone -q --depth 1 --branch search-data "https://github.com/${{ github.repository }}.git" out \
+            || { rm -rf out && git init -q -b search-data out; }
+      - name: Ask Google and read the pages
+        run: python3 tools/search_watch.py out
+      - name: Save the results on the search-data branch
+        run: |
+          cd out
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -q -m "Search watch $(date -u +%F)"
+          git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" search-data
