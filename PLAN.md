@@ -1,6 +1,6 @@
 # Editorial plan
 
-What the daily run writes next. The blog opened on 23 December 2026 and publishes one post a day.
+What the daily run writes next. The blog opened on 23 December 2026 and publishes one post a day. The task "Weekly search check" keeps the queue in step with what people type into Google (README, "Weekly search check").
 
 ## Rules for every post
 
@@ -9,6 +9,7 @@ What the daily run writes next. The blog opened on 23 December 2026 and publishe
 3. No photos of celebrities, nothing copied from Pinterest or other sites. Covers are drawn with `tools/paint.py`, with no hands and no close-up faces.
 4. No post repeats a topic already published. Check `src/data/posts.json` before writing.
 5. Every post is written in all 12 languages, in the same plain, practical voice as the posts already in `src/content/posts/en/`. Aim for 300 to 450 words in English.
+6. The queue's "Search phrase" is what people really type into Google, taken from the weekly search report. Start the English `seoTitle` with it, use it once in `description` and in the opening lines, and make it the first of the `keywords`. In the other languages, use the words a reader of that language would type, not a word-for-word translation.
 
 ## Themes
 
@@ -28,30 +29,41 @@ how-often-to-get-a-haircut, find-your-face-shape (the cover story), clipper-guar
 
 ## Queue: write these next, in this order
 
-Take the first line that has no post yet. The titles are working titles: give the post a sharper headline, and keep the search phrase for `seoTitle`.
+Take the first line that has no post yet. The titles are working titles: give the post a sharper headline, and start `seoTitle` with the search phrase (rule 6).
 
-| No. | Theme | English working title | Arabic working title |
-|---|---|---|---|
-| 11 | face | The best haircuts for a round face | أفضل قصّات الشعر للوجه الدائري |
-| 12 | cut | The crew cut: who it suits and how to ask for it | قصّة الكرو كت: لمن تناسب وكيف تطلبها |
-| 13 | styling | How to blow-dry your hair for volume | كيف تجفّف شعرك بالمجفّف ليبدو أكثف |
-| 14 | life | The right haircut for a job interview | القصّة المناسبة لمقابلة العمل |
-| 15 | beard | The right beard for each face shape | اللحية المناسبة لكل شكل وجه |
-| 16 | care | How often should a man wash his hair? | كم مرة يغسل الرجل شعره في الأسبوع؟ |
-| 17 | chair | Barbershop terms every man should know | مصطلحات الحلاقة التي يجب أن يعرفها كل رجل |
-| 18 | face | The best haircuts for a square face | أفضل قصّات الشعر للوجه المربّع |
-| 19 | cut | The side part: a classic that still works | الفرق الجانبي: قصّة كلاسيكية لا تفقد أناقتها |
-| 20 | styling | A five-minute morning hair routine | روتين صباحي للشعر في خمس دقائق |
-| 21 | life | The groom's guide: when to cut before the wedding | دليل العريس: متى تقصّ شعرك قبل الزفاف؟ |
-| 22 | beard | How to keep a sharp beard line between visits | كيف تحافظ على تحديد لحيتك بين زيارة وأخرى |
-| 23 | care | Thinning hair: cuts that make it look fuller | الشعر الخفيف: قصّات تجعله يبدو أكثف |
-| 24 | chair | Square, rounded or tapered: choosing your neckline | مربّع أم دائري أم متدرّج: كيف تختار حدّ الرقبة؟ |
-| 25 | face | The best haircuts for an oval face | أفضل قصّات الشعر للوجه البيضاوي |
-| 26 | cut | The textured crop: short, modern and easy to keep | قصّة التكستشر كروب: قصيرة وعصرية وسهلة العناية |
-| 27 | styling | How to style curly hair without frizz | كيف تصفّف الشعر المجعّد من دون هيشان |
-| 28 | life | First impressions: what your hair says before you speak | الانطباع الأول: ماذا يقول شعرك قبل أن تتكلم؟ |
-| 29 | beard | Short beard, full beard or clean shave: how to choose | لحية خفيفة أم كاملة أم حلاقة ناعمة: كيف تختار؟ |
-| 30 | care | Looking after your scalp in a hot climate | العناية بفروة الرأس في الأجواء الحارة |
-| 31 | chair | Before your appointment: how to prepare for a good cut | قبل موعدك: كيف تستعدّ لقصّة ناجحة |
+The first three lines were added on 24 December 2026 because they are the styles people type most that the blog had no post for. Line 12 lists the styles named most under "People looking for a style" in the week's search report (`git fetch origin search-data`, then `git show origin/search-data:report.md`) and describes each cut. Its only claim about fashion is that men in the UAE are searching for these styles.
 
-When the queue is used up, add seven new lines to it, one per theme in the same order, on topics not yet covered, and carry on.
+| No. | Theme | English working title | Search phrase | Arabic working title |
+|---|---|---|---|---|
+| 11 | cut | The low taper fade: what it is and how to ask for it | `low taper fade` | اللو تيبر فيد: ما هو وكيف تطلبه |
+| 12 | cut | New haircuts for men in 2027: the styles men are searching for | `new haircut for men 2027` | قصّات شعر رجالية جديدة في 2027: ما الذي يبحث عنه الرجال |
+| 13 | cut | The burst fade: what it is, who it suits and how to ask for it | `burst fade` | البيرست فيد: ما هو ولمن يناسب وكيف تطلبه |
+| 14 | face | The best haircuts for a round face | `haircut for round face men` | أفضل قصّات الشعر للوجه الدائري |
+| 15 | cut | The crew cut: who it suits and how to ask for it | `crew cut` | قصّة الكرو كت: لمن تناسب وكيف تطلبها |
+| 16 | styling | How to blow-dry your hair for volume | `how to blow dry men's hair for volume` | كيف تجفّف شعرك بالمجفّف ليبدو أكثف |
+| 17 | life | The right haircut for a job interview | `haircut for interview men` | القصّة المناسبة لمقابلة العمل |
+| 18 | beard | The right beard for each face shape | `beard styles for face shape` | اللحية المناسبة لكل شكل وجه |
+| 19 | care | How often should a man wash his hair? | `how often should men wash their hair` | كم مرة يغسل الرجل شعره في الأسبوع؟ |
+| 20 | chair | Barbershop terms every man should know | `barber terms` | مصطلحات الحلاقة التي يجب أن يعرفها كل رجل |
+| 21 | face | The best haircuts for a square face | `haircut for square face men` | أفضل قصّات الشعر للوجه المربّع |
+| 22 | cut | The side part: a classic that still works | `side part haircut men` | الفرق الجانبي: قصّة كلاسيكية لا تفقد أناقتها |
+| 23 | styling | A five-minute morning hair routine | `mens hair routine` | روتين صباحي للشعر في خمس دقائق |
+| 24 | life | The groom's guide: when to cut before the wedding | `groom haircut before wedding` | دليل العريس: متى تقصّ شعرك قبل الزفاف؟ |
+| 25 | beard | How to keep a sharp beard line between visits | `beard line up` | كيف تحافظ على تحديد لحيتك بين زيارة وأخرى |
+| 26 | care | Thinning hair: cuts that make it look fuller | `haircuts for thinning hair men` | الشعر الخفيف: قصّات تجعله يبدو أكثف |
+| 27 | chair | Square, rounded or tapered: choosing your neckline | `neckline haircut men` | مربّع أم دائري أم متدرّج: كيف تختار حدّ الرقبة؟ |
+| 28 | face | The best haircuts for an oval face | `haircut for oval face men` | أفضل قصّات الشعر للوجه البيضاوي |
+| 29 | cut | The textured crop: short, modern and easy to keep | `textured crop` | قصّة التكستشر كروب: قصيرة وعصرية وسهلة العناية |
+| 30 | styling | How to style curly hair without frizz | `how to style curly hair men` | كيف تصفّف الشعر المجعّد من دون هيشان |
+| 31 | life | First impressions: what your hair says before you speak | none found yet | الانطباع الأول: ماذا يقول شعرك قبل أن تتكلم؟ |
+| 32 | beard | Short beard, full beard or clean shave: how to choose | `beard or clean shave` | لحية خفيفة أم كاملة أم حلاقة ناعمة: كيف تختار؟ |
+| 33 | care | Looking after your scalp in a hot climate | `scalp care for men` | العناية بفروة الرأس في الأجواء الحارة |
+| 34 | chair | Before your appointment: how to prepare for a good cut | `before a haircut should i wash my hair` | قبل موعدك: كيف تستعدّ لقصّة ناجحة |
+
+When the queue is used up, add seven new lines to it, one per theme in the same order, on topics not yet covered, each with a search phrase from the week's search report when it has one, and carry on.
+
+## Tuned posts
+
+Posts whose search title the weekly search check has changed, with the date. A post is not tuned again within 90 days.
+
+None yet.

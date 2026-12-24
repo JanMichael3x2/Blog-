@@ -1,0 +1,103 @@
+{
+  "about": "What tools/search_watch.py asks Google's search box every week. Each line is the start of a search; Google answers with what people type after it. {year} becomes this year, and next year too from October on. Add or remove lines freely; a line needs no other change anywhere.",
+  "country": "ae",
+  "groups": {
+    "styles": {
+      "about": "People looking for a new style. These decide what the blog writes next.",
+      "ask": ["{q}", "{q} for", "{q} with", "{q} vs"],
+      "en": [
+        "new hairstyle for men",
+        "new haircut for men",
+        "mens haircut {year}",
+        "haircut for men",
+        "hairstyle for men",
+        "short haircut for men",
+        "fade haircut",
+        "low fade",
+        "mid fade",
+        "taper fade",
+        "low taper fade",
+        "burst fade",
+        "buzz cut",
+        "crew cut",
+        "textured crop",
+        "french crop",
+        "mullet haircut",
+        "slick back hair",
+        "side part haircut",
+        "curly hair men haircut",
+        "haircut for thin hair men",
+        "haircut for round face men",
+        "long hair men",
+        "beard styles",
+        "beard fade",
+        "hair color for men",
+        "hair styling products for men"
+      ],
+      "ar": [
+        "قصات شعر رجالي",
+        "قصات شعر رجالي جديدة",
+        "تسريحات شعر رجالي",
+        "حلاقة فيد",
+        "لو فيد",
+        "تدريج شعر رجالي",
+        "قصات شعر للوجه الدائري رجالي",
+        "تحديد لحية",
+        "ستايل لحية",
+        "حلاقة ذقن",
+        "صبغة شعر رجالي"
+      ]
+    },
+    "questions": {
+      "about": "Questions men ask before and after a haircut.",
+      "ask": ["{q}"],
+      "en": [
+        "how to ask for a haircut",
+        "how to tell barber what haircut",
+        "how often should men",
+        "what haircut suits",
+        "how to style hair men",
+        "how to grow a beard"
+      ],
+      "ar": []
+    },
+    "local": {
+      "about": "People looking for a barber or a gents salon in Dubai. These are for the wording of the main website and the Google Maps listing, not for blog posts.",
+      "ask": ["{q}"],
+      "en": [
+        "barber dubai",
+        "barber shop dubai",
+        "best barber in dubai",
+        "gents salon dubai",
+        "mens salon dubai",
+        "mens haircut dubai",
+        "beard trim dubai",
+        "hair system dubai",
+        "hair replacement dubai",
+        "barber sheikh zayed road",
+        "barber al barsha",
+        "barber near me"
+      ],
+      "ar": [
+        "حلاق دبي",
+        "صالون رجالي دبي",
+        "حلاق قريب"
+      ]
+    },
+    "name": {
+      "about": "What people add when they type the salon's name. New Look is also the name of a British clothing chain, so many of these are not about the salon.",
+      "ask": ["{q}", "{q} "],
+      "en": [
+        "new look business",
+        "new look salon",
+        "new look barber",
+        "new look gents salon",
+        "new look dubai"
+      ],
+      "ar": [
+        "صالون نيو لوك",
+        "حلاق نيو لوك"
+      ]
+    }
+  }
+}
