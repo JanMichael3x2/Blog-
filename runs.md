@@ -7,3 +7,4 @@
 - 2026-12-24 10:28 | OK weekly search check: queue +3, tuned 0, needs Kai 0
 - 2026-12-24 11:29 | OK approval introduced
 - 2026-12-24 11:46 | OK already out today; build, check and push access fine; waiting 7
+- 2026-12-25 07:07 | OK approval sent: low-mid-high-fade
