@@ -3,7 +3,7 @@
   "find-your-face-shape": { "date": "2026-12-23", "art": "faces", "section": "face", "photo": "face-shape" },
   "clipper-guard-numbers": { "date": "2026-12-24", "art": "guards", "section": "chair", "photo": "clippers" },
   "low-mid-high-fade": { "date": "2026-12-25", "art": "fades", "section": "cut", "photo": "fade" },
-  "taper-vs-fade": { "date": "2026-12-26", "art": "taper", "section": "cut", "photo": "taper", "draft": true },
+  "taper-vs-fade": { "date": "2026-12-26", "art": "taper", "section": "cut", "photo": "taper" },
   "clay-wax-pomade-gel": { "date": "2026-12-27", "art": "products", "section": "styling", "photo": "products", "draft": true },
   "why-a-good-haircut-matters": { "date": "2026-12-28", "art": "plain", "section": "life", "photo": "confidence", "draft": true },
   "match-beard-to-haircut": { "date": "2026-12-29", "art": "beard", "section": "beard", "photo": "beard", "draft": true },
