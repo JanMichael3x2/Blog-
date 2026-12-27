@@ -1,16 +1,18 @@
 {
- "made": "2026-12-24",
- "first_run": true,
+ "made": "2026-12-27",
+ "first_run": false,
  "search": {
   "asked": 172,
   "answered": 172
  },
  "problems": [],
- "changes": [],
+ "changes": [
+  "The main website's search description changed. Before: \"New Look 1973 Gents Salon in Umm Al Sheif, Dubai. Precision haircuts, beard sculpting, colour and hair systems. Open daily 11am to 10pm, by appointment.\". Now: \"New Look Business is a gents salon in Umm Al Sheif, Dubai. Precision haircuts, beard sculpting, colour and hair systems. Open daily 11am to 10pm, by appointment.\"."
+ ],
  "pages": {
   "website": {
    "title": "New Look Business | Gents Salon & Barber in Dubai since 1973",
-   "description": "New Look 1973 Gents Salon in Umm Al Sheif, Dubai. Precision haircuts, beard sculpting, colour and hair systems. Open daily 11am to 10pm, by appointment.",
+   "description": "New Look Business is a gents salon in Umm Al Sheif, Dubai. Precision haircuts, beard sculpting, colour and hair systems. Open daily 11am to 10pm, by appointment.",
    "keywords": "gents salon Dubai, barber shop Dubai, mens salon Dubai, mens haircut Dubai, mens grooming Dubai, beard trim Dubai, hair color for men Dubai, hair system Dubai, hair replacement Dubai, scalp micropigmentation Dubai, barber Sheikh Zayed Road",
    "robots": "index, follow",
    "canonical": "",
@@ -29,7 +31,7 @@
    "details_unreadable": 0,
    "details_mark": "a5e524cd78be",
    "answer": 200,
-   "sitemap": false
+   "sitemap": true
   },
   "blog": {
    "title": "New Look Business Blog | Men's haircuts and barbering, Dubai",
@@ -46,13 +48,140 @@
     "WebSite"
    ],
    "details_unreadable": 0,
-   "details_mark": "2be76f894257",
+   "details_mark": "d16d4ead25ad",
    "answer": 200,
-   "pages_listed": 48,
-   "posts_out": 3
+   "pages_listed": 84,
+   "posts_out": 6
   }
  },
- "new": [],
+ "new": [
+  {
+   "lang": "en",
+   "phrase": "barber near me within 5 mi",
+   "group": "local",
+   "seed": "barber near me",
+   "place": 9
+  },
+  {
+   "lang": "en",
+   "phrase": "barber near me open on sunday",
+   "group": "local",
+   "seed": "barber near me",
+   "place": 10
+  },
+  {
+   "lang": "en",
+   "phrase": "barbershop downtown dubai",
+   "group": "local",
+   "seed": "barber shop dubai",
+   "place": 9
+  },
+  {
+   "lang": "en",
+   "phrase": "barber shop dubai investment park",
+   "group": "local",
+   "seed": "barber shop dubai",
+   "place": 10
+  },
+  {
+   "lang": "en",
+   "phrase": "beard fade tutorial",
+   "group": "styles",
+   "seed": "beard fade",
+   "place": 9
+  },
+  {
+   "lang": "en",
+   "phrase": "beard fade bald head",
+   "group": "styles",
+   "seed": "beard fade",
+   "place": 10
+  },
+  {
+   "lang": "en",
+   "phrase": "crew cut low taper fade",
+   "group": "styles",
+   "seed": "crew cut",
+   "place": 9
+  },
+  {
+   "lang": "en",
+   "phrase": "haircut for thin hair men vs long hair",
+   "group": "styles",
+   "seed": "haircut for thin hair men",
+   "place": 4
+  },
+  {
+   "lang": "en",
+   "phrase": "haircut for thin hair men vs thin hair",
+   "group": "styles",
+   "seed": "haircut for thin hair men",
+   "place": 5
+  },
+  {
+   "lang": "en",
+   "phrase": "low taper fade vs mid taper fade vs high taper fade",
+   "group": "styles",
+   "seed": "low taper fade",
+   "place": 5
+  },
+  {
+   "lang": "en",
+   "phrase": "low taper fade vs regular fade",
+   "group": "styles",
+   "seed": "low taper fade",
+   "place": 10
+  },
+  {
+   "lang": "en",
+   "phrase": "mens haircut 2026 short sides",
+   "group": "styles",
+   "seed": "mens haircut 2026",
+   "place": 10
+  },
+  {
+   "lang": "en",
+   "phrase": "mens haircut 2027 format gbwhatsapp",
+   "group": "styles",
+   "seed": "mens haircut 2027",
+   "place": 9
+  },
+  {
+   "lang": "en",
+   "phrase": "slick back hair gel",
+   "group": "styles",
+   "seed": "slick back hair",
+   "place": 10
+  },
+  {
+   "lang": "ar",
+   "phrase": "حلاقة فيد للاطفال",
+   "group": "styles",
+   "seed": "حلاقة فيد",
+   "place": 9
+  },
+  {
+   "lang": "ar",
+   "phrase": "قصات شعر للوجه الدائري رجالي للنساء",
+   "group": "styles",
+   "seed": "قصات شعر للوجه الدائري رجالي",
+   "place": 5
+  },
+  {
+   "lang": "ar",
+   "phrase": "قصات شعر للوجه الدائري رجالي ٢٠٢٤",
+   "group": "styles",
+   "seed": "قصات شعر للوجه الدائري رجالي",
+   "place": 6
+  },
+  {
+   "lang": "ar",
+   "phrase": "قصات شعر للوجه الدائري رجالي 2023",
+   "group": "styles",
+   "seed": "قصات شعر للوجه الدائري رجالي",
+   "place": 7
+  }
+ ],
  "now": {
   "styles": {
    "new hairstyle for men": [
@@ -92,8 +221,8 @@
     "how to get a new hairstyle for guys",
     "what is the best haircut for guys",
     "new hairstyle for men vs women",
-    "new hairstyle for men vs woman",
-    "new hairstyle for men vs men"
+    "new hairstyle for men vs men",
+    "new hairstyle for men vs woman"
    ],
    "new haircut for men": [
     "new haircut for men",
@@ -140,7 +269,6 @@
    "mens haircut 2026": [
     "mens haircut 2026",
     "mens haircut 2026 short",
-    "mens haircut 2026 style",
     "mens haircut 2026 fade",
     "mens haircut 2026 straight hair",
     "mens haircut 2026 asian",
@@ -148,6 +276,7 @@
     "mens haircut 2026 curly",
     "mens haircut 2026 winter",
     "mens haircut 2026 medium",
+    "mens haircut 2026 short sides",
     "men haircut 2026 for round face",
     "men haircut 2026 for chubby face",
     "men haircut 2026 for straight hair",
@@ -166,9 +295,7 @@
    ],
    "mens haircut 2027": [
     "mens haircut 2027",
-    "mens haircuts 2027 short",
     "mens haircuts 2027 trends",
-    "mens hairstyles 2027",
     "mens haircut styles 2027",
     "best men haircut 2027",
     "asian men haircut 2027",
@@ -180,8 +307,8 @@
     "new haircut 2027 for men",
     "examples of men's haircuts",
     "what are popular mens haircuts",
+    "mens haircut 2027 format gbwhatsapp",
     "mens haircut 2027 for uaire2",
-    "mens haircut 2027 for uaire",
     "mens haircut 2027 with mahabhar"
    ],
    "haircut for men": [
@@ -501,12 +628,12 @@
     "low taper fade vs mid taper fade",
     "low taper fade vs high taper fade",
     "low taper fade vs skin fade",
+    "low taper fade vs mid taper fade vs high taper fade",
     "low taper fade vs burst fade",
     "low taper fade vs drop fade",
     "low taper fade vs blowout taper",
     "low taper fade vs mullet",
-    "low taper fade vs low fade haircut",
-    "low taper fade vs temp fade"
+    "low taper fade vs regular fade"
    ],
    "burst fade": [
     "burst fade",
@@ -595,9 +722,9 @@
     "crew cut hairstyle",
     "crew cut haircut",
     "crew cut for boys",
-    "crew cut for kids",
     "crew cut low fade",
-    "crew cut hair",
+    "crew cut for kids",
+    "crew cut low taper fade",
     "crew cut no fade",
     "crew cut for men",
     "crew cut for kids boys",
@@ -755,11 +882,11 @@
     "slick back hairstyle men",
     "slick back hair brush",
     "slick back hairstyle girl",
-    "slick back hair men",
     "slick back hairstyle women",
     "slick back haircut men",
     "slick back haircut",
     "slick back hair product",
+    "slick back hair gel",
     "slick back hair for men",
     "slick back hair for women",
     "slick back hair for boys",
@@ -853,13 +980,6 @@
     "curly hair barber for men near me",
     "curly hair haircuts for men short",
     "curly hair men haircut with beard",
-    "curly hair hairstyle men without beard",
-    "curly men hairstyles with beard",
-    "haircut for curly hair men with round face",
-    "haircut for curly hair men with oval face",
-    "what haircut to ask for curly hair",
-    "what haircut should i get for curly hair",
-    "what is the best hair cut for curly hair",
     "curly hair men haircut vs men",
     "curly hair men haircut vs straight",
     "curly hair men haircut vs straight hair",
@@ -895,8 +1015,10 @@
     "haircut for men with thin hair and oval face",
     "haircut for men with thin hair in front",
     "haircut for thin hair men vs women",
+    "haircut for thin hair men vs thin",
     "haircut for thin hair men vs thick hair",
-    "haircut for thin hair men vs thin"
+    "haircut for thin hair men vs long hair",
+    "haircut for thin hair men vs thin hair"
    ],
    "haircut for round face men": [
     "haircut for round face men",
@@ -999,13 +1121,13 @@
     "beard fade",
     "beard fade styles",
     "beard fade men",
-    "beard fade cut",
     "beard fade styles for men",
     "beard fade short",
-    "beard fade low",
     "beard fade black men",
     "beard fade haircut",
     "beard fade guide",
+    "beard fade tutorial",
+    "beard fade bald head",
     "beard fade for men",
     "beard fade for bald men",
     "beard fade for round face",
@@ -1158,21 +1280,21 @@
     "حلاقة فيدر",
     "حلاقة فيد اطفال",
     "حلاقة فيد تيبر",
-    "حلاقة فيد قصير",
-    "حلاقة feed"
+    "حلاقة فيد للاطفال",
+    "حلاقة فيد قصير"
    ],
    "لو فيد": [
     "لو فيد",
+    "لو فيد شعر قصير",
     "لو فيد حلاقه",
     "لو فيد شعر خشن",
     "لو فيد شعر طويل",
     "لو فيد شعر كيرلي",
     "لو فيد ويفي",
     "لو فيد كيرلي",
-    "لو فيد كلاسيك",
     "لو فيد سبعه",
-    "لو فيد شعر قصير كيرلي",
-    "لو فيد شعر قصير"
+    "لو فيد كلاسيك",
+    "لو فيد شعر قصير كيرلي"
    ],
    "تدريج شعر رجالي": [
     "تدريج شعر رجالي",
@@ -1191,10 +1313,9 @@
     "قصات شعر للوجة الدائري السمين رجالي",
     "قصات شعر قصير رجالي للوجه الدائري",
     "قصات شعر للوجه الدائري رجالي 2024",
-    "قصات شعر للوجه الدائري رجالي 2025",
-    "قصات شعر للوجه الدائري رجالي كيرلي",
-    "قصات شعر للوجه الدائري رجالي 2026",
-    "قصات شعر للوجه الدائري رجالي طويل"
+    "قصات شعر للوجه الدائري رجالي للنساء",
+    "قصات شعر للوجه الدائري رجالي ٢٠٢٤",
+    "قصات شعر للوجه الدائري رجالي 2023"
    ],
    "تحديد لحية": [
     "تحديد لحية",
@@ -1219,7 +1340,6 @@
     "ستايل لحية مدرج",
     "ستايل لحية 2026",
     "ستايل لحية خفيفة مع شنب",
-    "ستايل لحية ايطالية",
     "ستايل لحية تدريج",
     "ستايل لحية رجالي"
    ],
@@ -1337,14 +1457,14 @@
    "barber shop dubai": [
     "barber shop dubai",
     "barber shop dubai near me",
-    "barber shop dubai mall",
     "barber shop dubai hills mall",
+    "barber shop dubai mall",
     "barber shop dubai marina",
     "barber shop dubai south",
-    "barber shop dubai hills",
     "barber shop dubai creek harbour",
     "barber shop dubai airport",
-    "barber shop dubai marina mall"
+    "barbershop downtown dubai",
+    "barber shop dubai investment park"
    ],
    "best barber in dubai": [
     "best barber in dubai",
@@ -1448,15 +1568,15 @@
    ],
    "barber near me": [
     "barber near me",
-    "barber portland",
-    "barber seattle",
     "barber near me open now",
     "barber near me within 400m",
     "barber near me within 800m",
     "barber near me within 1.6 km",
     "barber near me cheap",
     "barber near me prices",
-    "barber near me open"
+    "barber near me open",
+    "barber near me within 5 mi",
+    "barber near me open on sunday"
    ],
    "حلاق دبي": [
     "حلاق دبي",
