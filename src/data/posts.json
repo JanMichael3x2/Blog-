@@ -4,7 +4,7 @@
   "clipper-guard-numbers": { "date": "2026-12-24", "art": "guards", "section": "chair", "photo": "clippers" },
   "low-mid-high-fade": { "date": "2026-12-25", "art": "fades", "section": "cut", "photo": "fade" },
   "taper-vs-fade": { "date": "2026-12-26", "art": "taper", "section": "cut", "photo": "taper" },
-  "clay-wax-pomade-gel": { "date": "2026-12-27", "art": "products", "section": "styling", "photo": "products", "draft": true },
+  "clay-wax-pomade-gel": { "date": "2026-12-27", "art": "products", "section": "styling", "photo": "products" },
   "why-a-good-haircut-matters": { "date": "2026-12-28", "art": "plain", "section": "life", "photo": "confidence", "draft": true },
   "match-beard-to-haircut": { "date": "2026-12-29", "art": "beard", "section": "beard", "photo": "beard", "draft": true },
   "know-your-hair-type": { "date": "2026-12-30", "art": "types", "section": "care", "photo": "hair-type", "draft": true },
