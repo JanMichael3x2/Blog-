@@ -1,7 +1,7 @@
 ---
 title: "Big nose, small nose or long nose: the haircut that balances it"
-seoTitle: "Haircut for a big nose, a small nose or a long nose: which cut balances each, and why"
-description: "A haircut for a big nose adds height on top. A small nose wants it short and neat. A long nose needs some hair over the forehead. Here is how to tell which one you have, what to ask for, and why it works."
+seoTitle: "Haircut for a big nose, small nose or long nose"
+description: "Big nose: height on top. Small nose: short and neat. Long nose: hair over the forehead. How to tell yours and what to ask for."
 keywords:
   - "haircut for big nose"
   - "hairstyle for big nose men"
