@@ -74,6 +74,10 @@ Heat and humidity flatten height by the afternoon. If your cut depends on volume
 
 **Does a beard help?** A little. A full beard adds weight to the lower face, so the nose is no longer the only strong feature in the middle. Keep the beard line clean; a messy beard pulls the eye down to the nose again.
 
+## Where this came from
+
+The five cases started as a 17-second reel by the barber AJ Explains Hair: [Big nose, small nose, big ears, small ears, thick eyebrows](https://www.instagram.com/reel/DhdhuXwtBIO/). His rules are the bones of this guide. The reason behind them, the 30-second check, the table, the note on Dubai's weather and the questions are ours, written for a reader who wants to understand the cut before he sits in the chair. The ears and the eyebrows get their own guides on this blog.
+
 ## Say it at the chair
 
 > "My nose is on the bigger side. Can we keep some height on top and the sides short?"
