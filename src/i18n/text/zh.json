@@ -8,6 +8,7 @@
   "cover": "封面故事",
   "read": "阅读全文",
   "issue": "本期内容",
+  "earlier": "往期文章",
   "no": "第 {n} 篇",
   "minRead": "阅读约 {n} 分钟",
   "sections": {

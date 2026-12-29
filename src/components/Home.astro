@@ -10,6 +10,12 @@ const posts = await postsIn(lang);
 // The cover story is the post named in site.config.mjs when visitors can open it; otherwise the newest post.
 const lead = posts.find((p) => slugOf(p) === coverStory) ?? posts[0];
 const rest = posts.filter((p) => p !== lead);
+// Six cards, then the rest as a short index by theme, so the page stays short however many posts there are.
+const latest = rest.slice(0, 6);
+const earlier = rest.slice(6);
+const themes = (Object.keys(t.sections) as (keyof typeof t.sections)[])
+  .map((section) => [section, earlier.filter((p) => metaOf(p).section === section)] as const)
+  .filter(([, list]) => list.length > 0);
 const photo = lead && photoOf(lead);
 // The second language of "Say it at the chair": Arabic on the English page, English everywhere else.
 const second: Lang = lang === 'en' ? 'ar' : 'en';
@@ -62,7 +68,20 @@ const schema = [
         <h2>{t.issue}</h2>
         <span>{t.daily}</span>
       </div>
-      <div class="grid">{rest.map((post) => <PostCard post={post} />)}</div>
+      <div class="grid">{latest.map((post) => <PostCard post={post} />)}</div>
+    </section>
+  )}
+  {earlier.length > 0 && (
+    <section class="wrap earlier">
+      <h2>{t.earlier}</h2>
+      <div class="themes">
+        {themes.map(([section, list]) => (
+          <div class="theme">
+            <h3>{t.sections[section]}</h3>
+            <ul>{list.map((post) => <li><a href={urlOf(post)}><span dir="ltr">{fill(t.no, { n: numberOf(post) })}</span>{post.data.title}</a></li>)}</ul>
+          </div>
+        ))}
+      </div>
     </section>
   )}
   <section class="chair">
