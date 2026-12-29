@@ -68,5 +68,12 @@
     "width": 1600,
     "height": 900,
     "mid": "/photos/briefing-960.jpg"
+  },
+  "low-taper-fade": {
+    "file": "/photos/low-taper-fade.jpg",
+    "thumb": "/photos/low-taper-fade-640.jpg",
+    "width": 1600,
+    "height": 900,
+    "mid": "/photos/low-taper-fade-960.jpg"
   }
 }
