@@ -104,5 +104,21 @@
   "soonHeadlineGold": "coming soon",
   "soonFirst": "First up",
   "soonVisit": "Visit our website",
-  "soonPlace": "New Look 1973 Gents Salon · Umm Al Sheif, Dubai"
+  "soonPlace": "New Look 1973 Gents Salon · Umm Al Sheif, Dubai",
+  "explain": {
+    "big-nose-small-nose": [
+      [
+        "Big nose",
+        "Ask for height on top. The eye goes up, not forward."
+      ],
+      [
+        "Small nose",
+        "Keep it short and neat. Big hair makes a small nose look smaller."
+      ],
+      [
+        "Long nose",
+        "Let some hair fall forward over the forehead."
+      ]
+    ]
+  }
 }

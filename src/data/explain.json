@@ -1,0 +1,10 @@
+{
+  "big-nose-small-nose": {
+    "view": "profile",
+    "scenes": [
+      { "head": { "nose": "big" }, "hair": { "top": 1 }, "cue": "up" },
+      { "head": { "nose": "small" }, "hair": { "top": 0.08, "sides": 0.3, "nape": 0 }, "cue": "tick" },
+      { "head": { "nose": "long" }, "hair": { "top": 0.3, "fringe": 1 }, "cue": "forward" }
+    ]
+  }
+}

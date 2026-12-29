@@ -1,0 +1,26 @@
+---
+// The animated explainer of a post: one drawn profile that changes with each rule, with the words in the post's language.
+// Scenes come from src/data/explain.json; the words from src/i18n/text/<lang>.json ("explain"), English when a language has none.
+import { explainerSvg, type Explainer } from '../explain';
+import { langInfo, langOf, slugOf, text, type Post } from '../site';
+import explainers from '../data/explain.json';
+interface Props { post: Post }
+const { post } = Astro.props;
+const lang = langOf(post), slug = slugOf(post);
+const one = (explainers as Record<string, Explainer>)[slug];
+type Lines = Record<string, [string, string][]>;
+const words = ((text[lang] as { explain?: Lines }).explain?.[slug] ?? (text.en as { explain?: Lines }).explain?.[slug] ?? [])
+  .map(([headline, advice]) => ({ headline, advice }));
+// About how many characters fit on a line of the headline and of the advice, by script.
+const fit: Record<string, [number, number]> = { en: [15, 28], tl: [15, 28], ru: [14, 26], ar: [18, 34], fa: [18, 34], ur: [16, 30], hi: [14, 26], ne: [14, 26], bn: [14, 26], ml: [12, 22], ta: [12, 22], zh: [9, 18] };
+const svg = one && words.length === one.scenes.length
+  ? explainerSvg({ scenes: one.scenes, words, dir: langInfo(lang).dir as 'ltr' | 'rtl', label: post.data.title, fit: fit[lang] })
+  : '';
+---
+{svg && <div class="explainer" set:html={svg} />}
+<script>
+  // Someone who asked their device for less motion gets one still picture of the first rule.
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    for (const svg of document.querySelectorAll<SVGSVGElement>('svg.explain')) { svg.pauseAnimations(); svg.setCurrentTime(2.6); }
+  }
+</script>

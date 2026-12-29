@@ -2,6 +2,8 @@
 import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Art from './Art.astro';
+import Explainer from './Explainer.astro';
+import explainers from '../data/explain.json';
 import PostCard from './PostCard.astro';
 import { blogName, salon, withBlogName, dateOf, fill, home, langInfo, langOf, metaOf, minutesOf, numberOf, photoOf, postsIn, preview, salonSite, showDate, slugOf, text, twinsOf, urlOf, type Post } from '../site';
 interface Props { post: Post }
@@ -12,6 +14,7 @@ const t = text[lang];
 const m = metaOf(post);
 const date = dateOf(post);
 const photo = photoOf(post);
+const explained = slugOf(post) in explainers;
 const minutes = await minutesOf(post);
 const { Content } = await render(post);
 const mine = await postsIn(lang); // newest first
@@ -62,7 +65,7 @@ const schema = [
           <img src={photo.file} srcset={photo.mid ? `${photo.mid} 960w, ${photo.file} 1600w` : undefined} sizes={photo.mid ? '(max-width: 1240px) 100vw, 1192px' : undefined} alt={post.data.coverAlt} width={photo.width} height={photo.height} fetchpriority="high" />
           {photo.by && <figcaption><a href={photo.url} rel="noopener">{fill(t.photoBy, { name: photo.by, source: photo.source ?? '' })}</a></figcaption>}
         </figure>
-        {m.art !== 'plain' && <div class="wrap"><div class="figure inset"><Art post={post} labelled lazy /></div></div>}
+        {explained ? <div class="wrap"><div class="figure explained"><Explainer post={post} /></div></div> : m.art !== 'plain' && <div class="wrap"><div class="figure inset"><Art post={post} labelled lazy /></div></div>}
       </Fragment>
     ) : (
       <div class="wrap">

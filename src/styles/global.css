@@ -183,6 +183,11 @@ p { margin: 0; }
 .labels.words b { font-size: calc(clamp(10px, 1.8vw, 18px) * (0.5 + var(--hs) / 2)); overflow-wrap: anywhere; }
 .unit { text-align: center; color: var(--muted); font-size: 15px; margin-block-start: 6px; }
 .figure .soon { bottom: auto; top: 12px; }
+/* The animated explainer: a drawn profile beside its words, in the page's own type */
+.figure.explained { max-width: 960px; margin-block-start: clamp(26px, 4vw, 44px); }
+.explainer svg { display: block; width: 100%; height: auto; border-radius: 12px; box-shadow: var(--tile); }
+.explain .head { font-family: var(--head); font-weight: var(--w-head); font-size: calc(64px * var(--hs)); fill: var(--ink); }
+.explain .say { font-size: calc(36px * var(--bump)); fill: var(--text); }
 
 /* A post: the text */
 .prose { max-width: calc(42em + 2 * clamp(18px, 4vw, 32px)); margin-inline: auto; padding: clamp(28px, 4vw, 48px) clamp(18px, 4vw, 32px) clamp(44px, 6vw, 80px); font-size: calc(18px * var(--bump)); }
