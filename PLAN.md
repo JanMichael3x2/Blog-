@@ -89,7 +89,19 @@ When the queue is used up, add seven new lines to it, one per theme in the same 
 
 ## Briefs for the lines dated 2026-12-29
 
-Each post keeps the pattern of the feature series: one feature, each case it can take, one plain instruction per case, and why it works (balance: a big feature is balanced with volume or coverage elsewhere, a small one gets a tighter, cleaner cut, a strong one is shown rather than hidden). Then "Say it at the chair". These are barbering conventions, not facts to prove; any study or number that comes up is checked first (rule 1) or left out.
+These posts explain; they do not just list rules. Each one keeps the pattern of the series (one feature, each case it can take, one plain instruction per case) and adds, every time:
+
+1. **Why it works**, in plain words: the eye compares, so a big feature is balanced with height or coverage elsewhere, a small one gets a clean, simple frame, and a strong one is shown rather than hidden.
+2. **"Find your case in 30 seconds"**: a mirror or side-photo check (eye level, daylight, phone at arm's length) that tells the reader which case is his, and what to do when he is two cases at once.
+3. **Every cut name explained** in a few words the first time it appears: a quiff is hair pushed up and back at the front; a French crop is short sides with the top falling onto the forehead.
+4. **What to avoid** for each case, not only what to ask for.
+5. **A quick table**: your feature, ask for, avoid.
+6. **The UAE angle** where it matters: heat and humidity flatten height by the afternoon; sweat and caps; what to use instead of wet-look gel.
+7. **A short FAQ**, "Questions men ask": three or four questions a reader really has about that feature, each answered in two or three sentences, including what to do when two rules clash.
+8. **Short sentences and everyday words**, because most readers read English as a second language, and the other eleven languages are translated from it.
+9. Then "Say it at the chair".
+
+For this series aim for 600 to 900 words in English, not the 300 to 450 of rule 5: the table and the FAQ need the room. These are barbering conventions, not facts to prove; any study or number that comes up is checked first (rule 1) or left out. The sample post `big-nose-small-nose` on the branch `preview/feature-series` (English and Arabic) shows the shape.
 
 - **What haircut suits me (four-step check):** Forehead: big → fringe, no slick-back; small → keep it uncovered; wide but not long → curtains. Cheekbones: wide → tight sides and height on top; narrow → keep width on the sides, no high fade. Jaw: sharp → tight sides and volume on top; soft or round → short sides and a square top. Back of the head: flat → leave length there; round → keep it short. Balanced face: most cuts work.
 - **Beard styles for a shaved head:** when hair is going everywhere, a buzz cut or a clean shave with a beard frames the face; a beard fade and a clean neckline keep it sharp; patchy growth stays at stubble.
