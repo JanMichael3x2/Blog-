@@ -1,7 +1,7 @@
 ---
 title: "Big nose, small nose or long nose: the haircut that balances it"
-seoTitle: "Haircut for a big nose, a small nose or a long nose: the cut that balances each"
-description: "A haircut for a big nose adds height on top. A small nose wants it short and clean. A long nose needs some hair brought forward. One rule, five cases, and what to tell your barber."
+seoTitle: "Haircut for a big nose, a small nose or a long nose: which cut balances each, and why"
+description: "A haircut for a big nose adds height on top. A small nose wants it short and neat. A long nose needs some hair over the forehead. Here is how to tell which one you have, what to ask for, and why it works."
 keywords:
   - "haircut for big nose"
   - "hairstyle for big nose men"
@@ -11,29 +11,68 @@ keywords:
 coverAlt: "A man seen in profile in the barber's chair, with height being built on top"
 ---
 
-Your nose sits in the middle of your face, so every haircut is seen next to it. A cut does not change the nose. It changes what the eye measures the nose against. Put volume above a big nose and the nose looks smaller. Flatten everything around a small nose and the face looks empty. That is the whole rule: balance it, do not hide it.
+No haircut changes the shape of a nose. But the hair around a face changes what the nose looks like next to it. That is why two men can get the same cut and only one of them looks right in it. This guide gives you the rule, a quick way to find your own case, and the words to use at the barber.
 
-## If your nose is big
+## The rule, in one line
 
-Add height on top. A quiff, a textured crop with some lift, or a pompadour pulls the eye upward, and the nose becomes one feature among several instead of the main one. Keep the sides short enough that the height shows. Avoid a flat, slicked-down top: it leaves the nose as the tallest thing on your face.
+Your eye compares. A nose looks big when everything around it is flat and small. It looks smaller when there is something above it to look at. So a big feature is balanced, not hidden, and a small feature gets a clean, simple frame.
 
-## If your nose is small
+## Find your case in 30 seconds
 
-Keep it short and clean. A crew cut, a buzz cut or a short crop with tight sides suits a small nose, because there is nothing to balance, and big hair would swallow the face. Clean edges around the ears and the neck do more here than length does.
+Take a photo from the side, at eye level, in daylight. Do not use the front camera held close to your face: it stretches the middle of the face and makes any nose look bigger. Hold the phone at arm's length, or ask someone to take it.
 
-## If your nose is long
+- **Big:** the nose is the first thing you notice in the side photo.
+- **Small:** it is short and you hardly notice it.
+- **Long:** it runs a long way down the face, from between the eyes to the tip.
+- **Wide:** from the front, it is the broadest thing in the middle of the face.
+- **Crooked, or with a bump:** the line of the nose is not straight.
 
-Do not slick your hair back. Pulling everything off the face lengthens the profile, and the nose with it. Bring some hair forward instead: a fringe, a messy front, or a crop that falls onto the forehead shortens the line from the hairline to the tip of the nose.
+Many men are two of these at once, for example long and big. Go with the one you noticed first.
 
-## If your nose is wide or crooked
+## Big nose: add height on top
 
-Wide: add volume on top, as for a big nose, so the width has something above it. Crooked: skip the middle part. A straight line down the centre of the head leads the eye straight down to the bend; a side part, or no part at all, sends it elsewhere. A bump on the bridge: let some hair fall at the front rather than cutting everything straight up and back.
+Ask for length on top that stands up: a quiff (hair pushed up and back at the front), a textured crop with some lift, or a pompadour (a taller, rounder version of the quiff). Keep the sides short so the height shows. The eye now travels up, and the nose becomes one feature among several instead of the main one.
 
-## Why it works
+Avoid a flat top combed down, or a buzz cut with nothing on top. Then the nose is the tallest thing on your face.
 
-The eye reads a face as a set of proportions, and hair is the only one of them you can change in half an hour. Height on top makes the lower face look shorter. Hair falling forward makes a long profile look shorter. Short, tight sides make whatever is in the middle look bigger. Choose the effect you want, then choose the cut that gives it.
+## Small nose: keep it short and neat
 
-If you are not sure which case is yours, take a photo in profile, at eye level, in daylight. The side view tells you more about your nose than the mirror does.
+A crew cut, a buzz cut or a short crop with tight sides suits a small nose. There is nothing to balance, so big hair only swallows the face and makes the nose look like a dot. Clean edges around the ears and the neck do more for you than length does.
+
+## Long nose: bring some hair forward
+
+Pulling all the hair back off the face stretches the profile, and the nose with it. So do not slick it back. Ask for a fringe, a messy front, or a French crop (short on the sides, with the top falling onto the forehead). Hair over the forehead shortens the line from the hairline to the tip of the nose.
+
+## Wide, crooked, or with a bump
+
+- **Wide:** add volume on top, as for a big nose, so the width has something above it.
+- **Crooked:** skip the middle part. A straight line down the centre of the head leads the eye straight down to the bend. A side part, or no part at all, sends it elsewhere.
+- **A bump on the bridge:** let some hair fall at the front rather than cutting everything straight up and back.
+
+## The quick table
+
+| Your nose | Ask for | Avoid |
+|---|---|---|
+| Big | Height on top, short sides | A flat top, hair combed down |
+| Small | Short and neat, clean edges | Big volume, a long fringe |
+| Long | A fringe, or hair falling forward | Slicked back |
+| Wide | Volume on top | A flat top |
+| Crooked | A side part, or no part | A middle part |
+| With a bump | Some hair at the front | Everything pushed back |
+
+## In Dubai's weather
+
+Heat and humidity flatten height by the afternoon. If your cut depends on volume, ask the barber to leave enough length on top to stand up on its own, and use a matte clay rather than a wet-look gel, which drops as soon as you sweat.
+
+## Questions men ask
+
+**Can a haircut make my nose look smaller?** No cut changes the nose itself. It changes what the eye compares it with. Height on top and short sides give the eye somewhere else to go, and the nose reads smaller.
+
+**Is a buzz cut a bad idea with a big nose?** It leaves nothing above the nose, so the nose becomes the tallest thing on the face. If you want it very short, keep a little more on top than on the sides (a crew cut), and a beard adds balance below.
+
+**I have a big nose and a round face. Which rule wins?** Both want height on top and short sides, so they agree. When two rules clash, for example a long nose and a big forehead, follow the one you noticed first in your side photo, and tell the barber about the other one.
+
+**Does a beard help?** A little. A full beard adds weight to the lower face, so the nose is no longer the only strong feature in the middle. Keep the beard line clean; a messy beard pulls the eye down to the nose again.
 
 ## Say it at the chair
 
