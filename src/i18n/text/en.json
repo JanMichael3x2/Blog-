@@ -132,6 +132,358 @@
         "Crooked nose",
         "A side part, or no part at all. A middle part leads the eye straight to the bend."
       ]
+    ],
+    "what-haircut-suits-me": [
+      [
+        "Step 1: the forehead",
+        "Big or tall? A fringe covers part of it. Small? Push the hair back."
+      ],
+      [
+        "Step 2: the cheekbones",
+        "Wide? Tight sides and height on top, so the width sits under something taller."
+      ],
+      [
+        "Step 3: the jaw",
+        "Soft or round? Short sides and a square top give the face the corners the jaw lacks."
+      ],
+      [
+        "Step 4: the back of the head",
+        "Flat at the back? Leave some length there, so the head looks round from the side."
+      ]
+    ],
+    "beard-for-shaved-head": [
+      [
+        "Small chin",
+        "Grow it. A full beard, squared at the bottom, builds the chin out."
+      ],
+      [
+        "Big chin",
+        "Keep it short: heavy stubble. A long beard makes the chin bigger."
+      ],
+      [
+        "Soft jaw",
+        "Leave it longer at the corners, under the ears, where the corners should be."
+      ],
+      [
+        "Sharp jaw",
+        "Short, tight and clean. The beard can be as sharp as the jaw."
+      ],
+      [
+        "Patchy growth",
+        "Stay at stubble with sharp edges. Growing it out shows the gaps."
+      ]
+    ],
+    "big-forehead-high-hairline": [
+      [
+        "Big forehead",
+        "A textured fringe covers part of it. Slicked back shows all of it."
+      ],
+      [
+        "High hairline",
+        "Keep the top short, with a short fringe. A long top stretches the forehead."
+      ],
+      [
+        "Wide forehead",
+        "Curtains: a middle part with the front falling to each side narrows it."
+      ],
+      [
+        "Short forehead",
+        "The opposite: push the hair back, or go short on top. Keep it uncovered."
+      ]
+    ],
+    "haircut-for-your-hair-type": [
+      [
+        "Straight hair",
+        "A textured crop. A tall quiff lies flat again by the afternoon."
+      ],
+      [
+        "Wavy hair",
+        "Curtains with shorter sides. Let the wave do the work."
+      ],
+      [
+        "Curly hair",
+        "A curly fringe with a taper: the curls on top, the sides kept short."
+      ],
+      [
+        "Coily hair",
+        "An afro taper with a clean line-up. Don't cut the top too short."
+      ],
+      [
+        "Thin hair",
+        "A crew cut. Length and a middle part show the scalp."
+      ],
+      [
+        "Thick hair",
+        "A quiff, thinned inside, so it holds its shape without the bulk."
+      ]
+    ],
+    "chubby-face-slim-face-cheekbones": [
+      [
+        "Chubby or full face",
+        "Tight sides and height on top. Width at the sides adds to the face."
+      ],
+      [
+        "Slim or skinny face",
+        "Leave the sides longer, with a low taper. A skin fade makes it thinner."
+      ],
+      [
+        "Sharp cheekbones",
+        "Short sides and a mid or high fade. Show them, don't cover them."
+      ],
+      [
+        "Hollow cheeks",
+        "Skip the high fade. A low fade or taper keeps hair above the ear."
+      ],
+      [
+        "Double chin",
+        "Don't cut the beard line too high. A low beard line covers the fold."
+      ]
+    ],
+    "products-for-thin-hair": [
+      [
+        "Thin at the front",
+        "Matte clay: a little, warmed in the palms, pushed up and forward."
+      ],
+      [
+        "Thin at the crown",
+        "Hair fibres on dry, styled hair, patted in and set with spray."
+      ],
+      [
+        "A widening part",
+        "Texture powder on the roots along the part, rubbed in."
+      ],
+      [
+        "Flat all over",
+        "Sea-salt spray on damp hair, scrunched, then air-dried or low heat."
+      ],
+      [
+        "Shiny gel",
+        "Throw it away. It clumps the hair together and shows the scalp."
+      ],
+      [
+        "One product, a little",
+        "Matte, never shine. Use it where the hair is thin, and no more than that."
+      ]
+    ],
+    "receding-hairline-cuts": [
+      [
+        "The corners",
+        "A textured crop, pushed forward over the M. Slicked back shows it."
+      ],
+      [
+        "The front",
+        "A French crop: short sides, the top falling forward onto the forehead."
+      ],
+      [
+        "The crown",
+        "A crew cut with a tight fade. Short all over hides a patch; a long top shows it."
+      ],
+      [
+        "A widening part",
+        "A messy fringe with no part. A straight part draws a line along the gap."
+      ],
+      [
+        "Everywhere",
+        "A buzz cut, and a beard to give the face weight lower down."
+      ]
+    ],
+    "look-taller-younger-sharper": [
+      [
+        "Look taller",
+        "A quiff with short sides. Height on top adds to your height."
+      ],
+      [
+        "Already tall",
+        "A textured crop. A tall quiff on a tall man is too much."
+      ],
+      [
+        "Look older, more senior",
+        "A slick back. Neat and controlled, nothing messy."
+      ],
+      [
+        "Look younger",
+        "A messy fringe. Soft and loose, with no stiff, shiny products."
+      ],
+      [
+        "A sharper jaw",
+        "A high fade with a square top. Corners on top, corners on the jaw."
+      ],
+      [
+        "Lowest effort",
+        "A buzz cut. Nothing to style, every morning."
+      ]
+    ],
+    "washing-habits-damage-tests": [
+      [
+        "Shampoo the scalp, not the lengths",
+        "Fingertips on the scalp. The rinse running through cleans the lengths."
+      ],
+      [
+        "Don't rub it dry",
+        "Press and squeeze with the towel, or use a T-shirt. Rubbing scrapes the strands."
+      ],
+      [
+        "Don't brush it wet",
+        "A wide-tooth comb, ends first. Wet hair snaps where it tangles."
+      ],
+      [
+        "Not too hot",
+        "Wash in warm water and finish with cool. Very hot water dries it out."
+      ],
+      [
+        "The stretch test",
+        "Pull one wet strand gently. Healthy hair stretches a little and springs back; damaged hair snaps."
+      ]
+    ],
+    "ears-that-stick-out": [
+      [
+        "Big ears, or ears that stick out",
+        "Let the sides cover the tops: a low taper, scissors over comb."
+      ],
+      [
+        "Small ears",
+        "A skin fade works. There is nothing to hide, so choose the fade for the face."
+      ],
+      [
+        "Sticking out at the back",
+        "Leave weight behind the ears and taper the neckline."
+      ],
+      [
+        "Avoid the high fade",
+        "Shaved sides leave the ears standing alone. The eye goes straight to them."
+      ]
+    ],
+    "patchy-beard": [
+      [
+        "Stay at stubble",
+        "Heavy stubble with sharp edges. The gaps vanish at this length."
+      ],
+      [
+        "Set the cheek line low",
+        "Below the gaps, along the jaw. The patchy cheeks are shaved away."
+      ],
+      [
+        "Don't grow it out",
+        "Length does not cover the gaps. It makes them longer."
+      ],
+      [
+        "Small chin",
+        "Keep the stubble a little longer at the chin, so the chin builds out."
+      ]
+    ],
+    "glasses-eyebrows-eyes": [
+      [
+        "Glasses",
+        "The hair must not touch the frames: the front cut above them, or pushed back."
+      ],
+      [
+        "Thick eyebrows",
+        "Keep the hair off them, pushed up or back. A heavy fringe makes a hedge."
+      ],
+      [
+        "Thin eyebrows",
+        "A fringe just above the brows gives them a frame."
+      ],
+      [
+        "Uneven eyebrows",
+        "Sweep the front to one side. A straight, centred fringe shows the difference."
+      ],
+      [
+        "Small eyes",
+        "Keep the hair off the face: the front short or back, clean sides."
+      ],
+      [
+        "Big eyes",
+        "A fringe looks great. Let the eyes be the first thing people see."
+      ]
+    ],
+    "does-a-cap-make-you-bald": [
+      [
+        "A tight cap",
+        "It pulls on the hair under the band every hour it is worn. Go up a size, loosen the strap."
+      ],
+      [
+        "A cap that fits",
+        "No line, no soreness: it pulls nothing. Keep wearing it."
+      ],
+      [
+        "The red line",
+        "A line or soreness after the cap means it is too small. That is the only thing to fix."
+      ],
+      [
+        "Hairs in the cap",
+        "A few are the day's normal shedding. Clumps, or more every week: see a doctor."
+      ]
+    ],
+    "head-shape-haircut": [
+      [
+        "Wide head",
+        "Tight sides, height on top. Width at the sides makes it wider."
+      ],
+      [
+        "Long or narrow head",
+        "Skip the height: a shorter top, fuller sides, a low taper."
+      ],
+      [
+        "Flat on top",
+        "Texture on top rounds it. A flat-top style makes it flatter."
+      ],
+      [
+        "Pointed at the crown",
+        "Leave more hair around the point to round it off. A buzz cut shows it."
+      ],
+      [
+        "Sticks out at the back",
+        "A low taper, not a high fade. A high fade makes the back stand out more."
+      ],
+      [
+        "Flat at the back",
+        "Leave weight there. A skin fade at the back flattens it further."
+      ]
+    ],
+    "haircuts-for-a-long-face": [
+      [
+        "Keep the top short",
+        "Short and textured. Height on top makes a long face longer."
+      ],
+      [
+        "Leave the sides fuller",
+        "A low taper with hair left on the sides adds width where you need it."
+      ],
+      [
+        "A fringe shortens the face",
+        "A textured fringe, a French crop or curtains cover part of the forehead."
+      ],
+      [
+        "Avoid the quiff",
+        "A quiff, a pompadour, any height: it stretches the face upwards."
+      ],
+      [
+        "The beard",
+        "Short under the chin, width at the jaw. A long chin beard lengthens the face."
+      ]
+    ],
+    "hairline-shapes": [
+      [
+        "M-shaped",
+        "Keep the front messy and let it fall forward. No slick-back, no hard line-up."
+      ],
+      [
+        "High all across",
+        "Keep the top short, with a short fringe. A long top stretches the forehead."
+      ],
+      [
+        "Uneven",
+        "Leave it textured. Don't line it up: a straightened edge shows the difference."
+      ],
+      [
+        "Widow's peak",
+        "Push it back and up, and show it off. A fringe hides it."
+      ],
+      [
+        "Straight",
+        "You can wear almost anything. Choose the cut for your face, not the hairline."
+      ]
     ]
   }
 }

@@ -14,8 +14,11 @@ interface One { frames: string; scenes: Scene[] }
 const one = (explainers as Record<string, One>)[slug];
 type Lines = Record<string, [string, string][]>;
 const words = (text[lang] as { explain?: Lines }).explain?.[slug] ?? (text.en as { explain?: Lines }).explain?.[slug] ?? [];
+// A scene whose frame has not been made yet is left out until it is.
+const frames = new Set(Object.keys(import.meta.glob('/public/explain/*-1280.webp')).map(f => f.replace('/public', '')));
+const made = (s: { src: string }) => frames.has(`${s.src}-1280.webp`);
 const scenes = one && words.length === one.scenes.length
-  ? one.scenes.map((s, i) => ({ ...s, headline: words[i][0], advice: words[i][1], src: `/explain/${one.frames}-${s.frame}` }))
+  ? one.scenes.map((s, i) => ({ ...s, headline: words[i][0], advice: words[i][1], src: `/explain/${one.frames}-${s.frame}` })).filter(made)
   : [];
 // The arrow or tick drawn beside the man, in a 100 x 100 box.
 const shapes: Record<Cue, string> = {

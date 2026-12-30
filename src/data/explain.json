@@ -1,55 +1,173 @@
 {
+  "what-haircut-suits-me": {
+    "frames": "20-check",
+    "scenes": [
+      {"frame": "1-big-forehead", "cue": "down", "at": [43, 22]},
+      {"frame": "2-wide-cheekbones", "cue": "up", "at": [42, 15]},
+      {"frame": "3-soft-jaw", "cue": "tick", "at": [42, 15]},
+      {"frame": "4-flat-back", "cue": "tick", "at": [41, 14]}
+    ]
+  },
+  "beard-for-shaved-head": {
+    "frames": "21-beard",
+    "scenes": [
+      {"frame": "1-small-chin", "cue": "tick", "at": [41, 14]},
+      {"frame": "2-big-chin", "cue": "tick", "at": [41, 14]},
+      {"frame": "3-soft-jaw", "cue": "tick", "at": [42, 15]},
+      {"frame": "4-sharp-jaw", "cue": "tick", "at": [42, 15]},
+      {"frame": "5-patchy", "cue": "tick", "at": [42, 15]}
+    ]
+  },
+  "big-forehead-high-hairline": {
+    "frames": "22-forehead",
+    "scenes": [
+      {"frame": "1-big-fringe", "cue": "down", "at": [43, 22]},
+      {"frame": "2-high-hairline-short", "cue": "tick", "at": [42, 15]},
+      {"frame": "3-wide-curtains", "cue": "tick", "at": [42, 15]},
+      {"frame": "4-short-pushed-back", "cue": "up", "at": [42, 15]}
+    ]
+  },
+  "haircut-for-your-hair-type": {
+    "frames": "23-type",
+    "scenes": [
+      {"frame": "1-straight-crop", "cue": "tick", "at": [42, 15]},
+      {"frame": "2-wavy-curtains", "cue": "tick", "at": [42, 15]},
+      {"frame": "3-curly-fringe", "cue": "tick", "at": [42, 15]},
+      {"frame": "4-coily-afro-taper", "cue": "tick", "at": [42, 15]},
+      {"frame": "5-thin-crew", "cue": "tick", "at": [42, 15]},
+      {"frame": "6-thick-quiff", "cue": "up", "at": [42, 15]}
+    ]
+  },
+  "chubby-face-slim-face-cheekbones": {
+    "frames": "24-face",
+    "scenes": [
+      {"frame": "1-chubby", "cue": "up", "at": [42, 15]},
+      {"frame": "2-slim", "cue": "tick", "at": [42, 15]},
+      {"frame": "3-cheekbones", "cue": "tick", "at": [42, 15]},
+      {"frame": "4-hollow", "cue": "tick", "at": [42, 15]},
+      {"frame": "5-double-chin", "cue": "tick", "at": [41, 14]}
+    ]
+  },
+  "products-for-thin-hair": {
+    "frames": "25-products",
+    "scenes": [
+      {"frame": "1-front-clay", "cue": "up", "at": [42, 15]},
+      {"frame": "2-crown-fibres", "cue": "tick", "at": [42, 15]},
+      {"frame": "3-part-powder", "cue": "tick", "at": [42, 15]},
+      {"frame": "4-flat-salt-spray", "cue": "up", "at": [42, 15]},
+      {"frame": "5-shiny-gel", "cue": "cross", "at": [42, 15]},
+      {"frame": "6-jars"}
+    ]
+  },
+  "receding-hairline-cuts": {
+    "frames": "26-hairline",
+    "scenes": [
+      {"frame": "1-corners-crop", "cue": "down", "at": [43, 22]},
+      {"frame": "2-front-french-crop", "cue": "down", "at": [43, 22]},
+      {"frame": "3-crown-crew", "cue": "tick", "at": [42, 15]},
+      {"frame": "4-part-messy-fringe", "cue": "tick", "at": [42, 15]},
+      {"frame": "5-buzz-beard", "cue": "tick", "at": [42, 15]}
+    ]
+  },
+  "look-taller-younger-sharper": {
+    "frames": "27-look",
+    "scenes": [
+      {"frame": "1-taller-quiff", "cue": "up", "at": [41, 14]},
+      {"frame": "2-crop", "cue": "tick", "at": [41, 14]},
+      {"frame": "3-slick-back", "cue": "tick", "at": [42, 15]},
+      {"frame": "4-messy-fringe", "cue": "down", "at": [43, 22]},
+      {"frame": "5-high-fade-square", "cue": "tick", "at": [42, 15]},
+      {"frame": "6-buzz", "cue": "tick", "at": [42, 15]}
+    ]
+  },
   "big-nose-small-nose": {
     "frames": "28-nose",
     "scenes": [
-      {
-        "frame": "1-big-quiff",
-        "cue": "up",
-        "at": [
-          41,
-          14
-        ]
-      },
-      {
-        "frame": "2-small-crop",
-        "cue": "tick",
-        "at": [
-          41,
-          14
-        ]
-      },
-      {
-        "frame": "3-long-fringe",
-        "cue": "down",
-        "at": [
-          43,
-          21
-        ]
-      },
-      {
-        "frame": "4-bump-front",
-        "cue": "down",
-        "at": [
-          43,
-          21
-        ]
-      },
-      {
-        "frame": "5-wide-volume",
-        "cue": "up",
-        "at": [
-          42,
-          15
-        ]
-      },
-      {
-        "frame": "6-crooked-side-part",
-        "cue": "tick",
-        "at": [
-          42,
-          14
-        ]
-      }
+      {"frame": "1-big-quiff", "cue": "up", "at": [41, 14]},
+      {"frame": "2-small-crop", "cue": "tick", "at": [41, 14]},
+      {"frame": "3-long-fringe", "cue": "down", "at": [43, 21]},
+      {"frame": "4-bump-front", "cue": "down", "at": [43, 21]},
+      {"frame": "5-wide-volume", "cue": "up", "at": [42, 15]},
+      {"frame": "6-crooked-side-part", "cue": "tick", "at": [42, 14]}
+    ]
+  },
+  "washing-habits-damage-tests": {
+    "frames": "29-wash",
+    "scenes": [
+      {"frame": "1-shampoo-scalp", "cue": "tick", "at": [42, 15]},
+      {"frame": "2-towel", "cue": "cross", "at": [42, 15]},
+      {"frame": "3-comb", "cue": "tick", "at": [42, 15]},
+      {"frame": "4-hot-water"},
+      {"frame": "5-strand-test"}
+    ]
+  },
+  "ears-that-stick-out": {
+    "frames": "30-ears",
+    "scenes": [
+      {"frame": "1-big-covered", "cue": "tick", "at": [41, 14]},
+      {"frame": "2-small-skin-fade", "cue": "tick", "at": [41, 14]},
+      {"frame": "3-back-weight", "cue": "tick", "at": [42, 15]},
+      {"frame": "4-avoid-high-fade", "cue": "cross", "at": [41, 14]}
+    ]
+  },
+  "patchy-beard": {
+    "frames": "31-beard",
+    "scenes": [
+      {"frame": "1-patchy-stubble", "cue": "tick", "at": [42, 15]},
+      {"frame": "2-low-cheek-line", "cue": "tick", "at": [42, 15]},
+      {"frame": "3-grown-out", "cue": "cross", "at": [42, 15]},
+      {"frame": "4-small-chin-longer", "cue": "tick", "at": [41, 14]}
+    ]
+  },
+  "glasses-eyebrows-eyes": {
+    "frames": "32-eyes",
+    "scenes": [
+      {"frame": "1-glasses", "cue": "tick", "at": [42, 15]},
+      {"frame": "2-thick-brows", "cue": "up", "at": [42, 15]},
+      {"frame": "3-thin-brows", "cue": "down", "at": [43, 22]},
+      {"frame": "4-uneven-brows", "cue": "tick", "at": [42, 15]},
+      {"frame": "5-small-eyes", "cue": "up", "at": [42, 15]},
+      {"frame": "6-big-eyes", "cue": "down", "at": [43, 22]}
+    ]
+  },
+  "does-a-cap-make-you-bald": {
+    "frames": "33-cap",
+    "scenes": [
+      {"frame": "1-tight", "cue": "cross", "at": [46, 12]},
+      {"frame": "2-fits", "cue": "tick", "at": [45, 12]},
+      {"frame": "3-mark", "cue": "cross", "at": [42, 15]},
+      {"frame": "4-inside"}
+    ]
+  },
+  "head-shape-haircut": {
+    "frames": "34-head",
+    "scenes": [
+      {"frame": "1-wide", "cue": "up", "at": [42, 15]},
+      {"frame": "2-long", "cue": "tick", "at": [42, 15]},
+      {"frame": "3-flat-top", "cue": "tick", "at": [41, 14]},
+      {"frame": "4-pointed-crown"},
+      {"frame": "5-back-sticks-out", "cue": "tick", "at": [41, 14]},
+      {"frame": "6-flat-back", "cue": "tick", "at": [42, 15]}
+    ]
+  },
+  "haircuts-for-a-long-face": {
+    "frames": "35-long",
+    "scenes": [
+      {"frame": "1-short-top", "cue": "tick", "at": [42, 15]},
+      {"frame": "2-fuller-sides", "cue": "tick", "at": [42, 15]},
+      {"frame": "3-fringe", "cue": "down", "at": [43, 22]},
+      {"frame": "4-avoid-quiff", "cue": "cross", "at": [44, 12]},
+      {"frame": "5-beard", "cue": "tick", "at": [42, 15]}
+    ]
+  },
+  "hairline-shapes": {
+    "frames": "36-hairline",
+    "scenes": [
+      {"frame": "1-m-shape", "cue": "down", "at": [43, 22]},
+      {"frame": "2-high", "cue": "tick", "at": [42, 15]},
+      {"frame": "3-uneven", "cue": "tick", "at": [42, 15]},
+      {"frame": "4-widows-peak", "cue": "up", "at": [42, 15]},
+      {"frame": "5-straight", "cue": "tick", "at": [42, 15]}
     ]
   }
 }
