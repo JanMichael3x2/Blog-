@@ -8,7 +8,7 @@ keywords:
   - "kulot na buhok ng lalaki"
   - "maalon na buhok"
   - "manipis na buhok ng lalaki"
-coverAlt: "Malapitang kuha ng kulot na buhok ng isang lalaki"
+coverAlt: "Ang likod ng ulo ng isang lalaking may makapal at kulot-alon na buhok"
 ---
 
 Puwedeng humiling ng parehong gupit ang dalawang lalaki at umalis na magkaiba ang resulta, dahil magkaiba ang kilos ng buhok nila. Karaniwang hinahati ang buhok sa apat na uri ayon sa kulot nito. Kapag alam mo ang sa iyo, maiintindihan mo ang halos lahat ng ginagawa ng buhok mo.

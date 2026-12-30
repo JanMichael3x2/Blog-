@@ -8,7 +8,7 @@ keywords:
   - "收边渐变"
   - "low taper"
   - "low taper fade"
-coverAlt: "一位男士 Taper 发型的侧面"
+coverAlt: "一位男士锥形剪发的侧面，耳边和颈部的头发逐渐变短"
 ---
 
 Taper（收边渐变）和 Fade（渐变）都让头发越往下越短。这两个词经常被混用，结果就是剪出一个谁也没要的发型。下面用大白话说清区别。

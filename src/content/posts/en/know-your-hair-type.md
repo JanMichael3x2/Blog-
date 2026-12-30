@@ -8,7 +8,7 @@ keywords:
   - "straight wavy curly coily hair"
   - "hair type chart for men"
   - "fine hair men"
-coverAlt: "Close-up of a man's curly hair"
+coverAlt: "The back of a man's head with thick wavy hair"
 ---
 
 Two men can ask for the same haircut and leave with different results, because their hair behaves differently. Hair is usually sorted into four types by its curl pattern. Knowing yours explains most of what your hair does.

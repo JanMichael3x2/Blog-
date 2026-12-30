@@ -8,7 +8,7 @@ keywords:
   - "beard fade"
   - "neckline ng balbas"
   - "fade with beard"
-coverAlt: "Hinuhugis ng barbero ang balbas ng isang lalaki gamit ang trimmer"
+coverAlt: "Isang lalaking may makapal at maayos na balbas, ang patilya ay dumudugtong sa faded na gilid"
 ---
 
 Nagtatagpo ang buhok at balbas mo sa iisang mukha, kaya iisang hugis ang nakikita ng tao. Kapag ginupit ang dalawa bilang magkahiwalay na trabaho, halata ang dugtungan. Tatlong lugar ang nagpapasya kung mukha silang magkapares.

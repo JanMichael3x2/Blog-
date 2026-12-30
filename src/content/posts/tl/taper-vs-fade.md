@@ -8,7 +8,7 @@ keywords:
   - "taper fade na gupit"
   - "low taper"
   - "gupit na low taper"
-coverAlt: "Tanaw mula sa gilid ng taper na gupit ng isang lalaki"
+coverAlt: "Tanaw mula sa gilid ng taper na gupit, unti-unting umiikli ang buhok sa tainga at batok"
 ---
 
 Parehong mula mahaba papaikli ang buhok sa taper at sa fade habang bumababa sa ulo. Laging napagpapalit ang dalawang salitang ito, at ang resulta ay gupit na walang humiling. Narito ang pagkakaiba sa simpleng salita.

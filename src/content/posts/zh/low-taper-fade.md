@@ -8,7 +8,7 @@ keywords:
   - "low taper"
   - "low taper 和 low fade 的区别"
   - "low taper fade 怎么说"
-coverAlt: "一位男士发型的侧面，耳朵周围是低位收边"
+coverAlt: "一位男士低位锥形渐变的侧面，两侧短而均匀，耳边有小幅渐变"
 ---
 
 Low Taper Fade（低位收边渐变）改动很小，效果却很干净。头发只在两个地方变短：鬓角和后颈线。两侧和后面其余的地方保留长度。

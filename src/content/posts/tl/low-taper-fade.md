@@ -8,7 +8,7 @@ keywords:
   - "low taper"
   - "low taper vs low fade"
   - "paano magpagupit ng low taper fade"
-coverAlt: "Tanaw mula sa gilid ng gupit ng isang lalaki na may low taper sa paligid ng tainga"
+coverAlt: "Tanaw mula sa gilid ng low taper fade, maikli at pantay ang gilid na may maliit na fade sa tainga"
 ---
 
 Maliit na pagbabago ang low taper fade pero malinis ang resulta. Sa dalawang lugar lang umiikli ang buhok: sa patilya at sa batok. May haba pa rin ang natitirang gilid at likod ng ulo.

@@ -8,7 +8,7 @@ keywords:
   - "difference between taper and fade"
   - "low taper"
   - "taper haircut"
-coverAlt: "Side view of a man's tapered haircut"
+coverAlt: "Side view of a man's tapered haircut, the hair shortening gradually around the ear and neck"
 ---
 
 A taper and a fade both take the hair from longer to shorter as it moves down the head. The two words get mixed up all the time, and the result is a haircut nobody asked for. Here is the difference in plain words.

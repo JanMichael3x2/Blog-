@@ -8,7 +8,7 @@ keywords:
   - "low taper"
   - "low taper vs low fade"
   - "how to ask for a low taper fade"
-coverAlt: "Side view of a man's haircut with a low taper around the ear"
+coverAlt: "Side view of a man's low taper fade, short even sides with a small fade around the ear"
 ---
 
 A low taper fade is a small change with a clean result. The hair gets shorter in two places only: at the sideburns and at the neckline. The rest of the sides and back keep their length.

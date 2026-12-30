@@ -8,7 +8,7 @@ keywords:
   - "gaano kabilis tumubo ang buhok"
   - "gaano katagal ang fade"
   - "gupit ng lalaki"
-coverAlt: "Nililinis ng barbero ang batok ng isang lalaki gamit ang clipper"
+coverAlt: "Isang lalaking humaba na ang gupit, malambot at magulo na ang mga gilid"
 ---
 
 Gaano kadalas ka dapat magpagupit? Magsimula sa bilis ng tubo ng buhok. Humigit-kumulang kalahating pulgada kada buwan ang tubo ng buhok sa ulo, o mahigit isang sentimetro. Ibig sabihin, mga 5 mm kada dalawang linggo. Iba-iba ito sa bawat tao, pero magandang batayan ito sa pagplano ng susunod mong punta sa barbero.

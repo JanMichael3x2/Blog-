@@ -9,7 +9,7 @@ keywords:
   - "best hair product for men"
   - "matte hair clay"
   - "men's hair styling products"
-coverAlt: "Hair styling products on a barbershop shelf"
+coverAlt: "Open tins of clay, wax and pomade and a tube of gel on a barbershop counter"
 ---
 
 Clay, wax, pomade, gel: brands use these names loosely, so judge a hair product by two things printed on almost every tin: hold and finish. Hold is how firmly the hair stays where you put it. Finish runs from matte, with no shine, to a gloss that looks wet.

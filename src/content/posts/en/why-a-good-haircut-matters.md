@@ -8,7 +8,7 @@ keywords:
   - "haircut and confidence"
   - "haircut that suits you"
   - "best haircut for men"
-coverAlt: "A man sits in a barber's chair after his haircut"
+coverAlt: "A man with a fresh, sharp haircut in a black shirt, looking quietly confident"
 ---
 
 You choose your clothes each morning. Your haircut is already chosen, and you wear it to every meeting, every wedding and every photo. That is why a good haircut is important, and why it deserves more thought than many men give it.

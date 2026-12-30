@@ -9,7 +9,7 @@ keywords:
   - "high fade"
   - "skin fade"
   - "fade na gupit"
-coverAlt: "Tanaw mula sa likod ng bagong fade na gupit ng isang lalaki"
+coverAlt: "Ang likod at gilid ng ulo ng isang lalaki na may bagong mid fade"
 ---
 
 Sa fade, mula mahaba ay nagiging napakaikli ang buhok nang walang nakikitang linya. Iisa lang ang inilalarawan ng low, mid at high: kung gaano kataas sa ulo umaakyat ang maikling bahagi.

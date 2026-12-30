@@ -8,7 +8,7 @@ keywords:
   - "how to ask for a haircut"
   - "barber terms"
   - "haircut terminology"
-coverAlt: "A barber and his customer talk before the haircut"
+coverAlt: "A man in the barber's chair explaining what he wants"
 ---
 
 "Short on the sides and a little off the top" describes a dozen different haircuts. Your barber is not guessing badly. He has been given too little to work with. Five details turn a vague request into one clear haircut.

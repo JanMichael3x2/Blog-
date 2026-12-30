@@ -8,7 +8,7 @@ keywords:
   - "anong gupit ang bagay sa akin"
   - "grooming ng lalaki"
   - "magandang gupit para sa lalaki"
-coverAlt: "Isang lalaking nakaupo sa upuan ng barbero pagkatapos magpagupit"
+coverAlt: "Isang lalaking may bago at malinis na gupit, nakaitim na polo, tahimik na tiwala sa sarili"
 ---
 
 Pinipili mo ang damit mo tuwing umaga. Ang gupit mo ay napili na, at suot mo ito sa bawat meeting, bawat kasal at bawat litrato. Kaya nararapat itong pag-isipan nang higit sa ginagawa ng maraming lalaki.

@@ -8,7 +8,7 @@ keywords:
   - "pampatigas ng buhok"
   - "matte hair clay"
   - "pang ayos ng buhok"
-coverAlt: "Mga hair styling product sa estante ng barbershop"
+coverAlt: "Mga bukas na lata ng clay, wax at pomade at isang tube ng gel sa counter ng barbershop"
 ---
 
 Clay, wax, pomade, gel: maluwag ang gamit ng mga brand sa mga pangalang ito, kaya husgahan ang hair product sa dalawang bagay na nakasulat sa halos bawat lata: hold at finish. Ang hold ay kung gaano katibay nananatili ang buhok kung saan mo inilagay. Ang finish ay mula matte, na walang kintab, hanggang sa kintab na mukhang basa.

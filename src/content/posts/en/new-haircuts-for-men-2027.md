@@ -10,7 +10,7 @@ keywords:
   - "mullet haircut"
   - "textured fringe"
   - "buzz cut"
-coverAlt: "Back view of a man's short textured haircut with a fade"
+coverAlt: "A man with a textured fringe falling forward and a low fade on the sides"
 ---
 
 If you have just typed "new haircut for men 2027" into Google, this post is for you. In the last week of December 2026 we looked at what Google's search box suggests to men in the UAE when they search for haircuts. Google gives no numbers, so this is not a ranking. But seven names kept coming back. Here is what each one means.

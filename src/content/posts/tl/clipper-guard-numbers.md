@@ -8,7 +8,7 @@ keywords:
   - "number 2 na gupit"
   - "sukat ng guard ng razor sa mm"
   - "haircut numbers"
-coverAlt: "Isang hair clipper at ang mga guard nito sa mesa ng barbero"
+coverAlt: "Isang hair clipper at ang walong guard comb nito na nakahanay sa counter ng barbershop"
 ---
 
 Kapag tinanong ka ng barbero ng "anong number?", ang tinutukoy niya ay ang plastik na guard sa clipper. Inilalayo ng guard ang blade sa balat mo, at sinasabi ng number nito kung gaano kahaba ang buhok na maiiwan.

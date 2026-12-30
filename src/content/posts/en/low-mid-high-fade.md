@@ -9,7 +9,7 @@ keywords:
   - "high fade"
   - "skin fade"
   - "fade haircut"
-coverAlt: "Back view of a man's fresh fade haircut"
+coverAlt: "The back and side of a man's head with a fresh mid fade"
 ---
 
 A fade takes the hair from longer to very short without a visible line. The words low, mid and high describe one thing: how far up the head the short part climbs.

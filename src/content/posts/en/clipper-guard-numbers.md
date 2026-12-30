@@ -8,7 +8,7 @@ keywords:
   - "number 2 haircut"
   - "clipper guard sizes in mm"
   - "haircut number chart"
-coverAlt: "A hair clipper and its guard combs on a barber's station"
+coverAlt: "A hair clipper and its eight guard combs in a row on a barbershop counter"
 ---
 
 When a barber asks "what number?", he means the plastic guard on the clipper. The guard holds the blade away from your skin, and its number tells you how much hair is left.

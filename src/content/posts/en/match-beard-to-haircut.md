@@ -9,7 +9,7 @@ keywords:
   - "beard fade"
   - "beard neckline"
   - "fade with beard"
-coverAlt: "A barber shapes a man's beard with a trimmer"
+coverAlt: "A man with a full, well-shaped beard, the sideburns blending into the faded sides"
 ---
 
 Your hair and your beard meet on the same face, so people see one outline. When the two are cut as separate jobs, the join shows. Three places decide how well your beard blends into your haircut.

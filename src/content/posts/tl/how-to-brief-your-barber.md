@@ -8,7 +8,7 @@ keywords:
   - "mga tawag sa gupit ng lalaki"
   - "mga tawag sa gupit"
   - "salita ng barbero"
-coverAlt: "Nag-uusap ang barbero at ang kostumer niya bago ang gupit"
+coverAlt: "Isang lalaking nakaupo sa upuan ng barbero at ipinapaliwanag ang gusto niya"
 ---
 
 Isang dosenang magkakaibang gupit ang inilalarawan ng "maikli sa gilid at bawas nang kaunti sa ibabaw." Hindi mali ang hula ng barbero mo. Kulang lang ang ibinigay sa kanya. Limang detalye ang gagawa ng malabong hiling na iisang malinaw na gupit.

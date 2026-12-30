@@ -8,7 +8,7 @@ keywords:
   - "how fast does hair grow"
   - "how often to get a fade"
   - "haircut frequency"
-coverAlt: "A barber tidies the neckline of a man's haircut with clippers"
+coverAlt: "A man whose haircut has grown out, the sides gone soft and untidy"
 ---
 
 How often should you get a haircut? Start with how fast hair grows. Scalp hair grows about half an inch a month on average, a little over one centimetre. That works out at roughly 5 mm every two weeks. It varies from person to person, but it's a good rule for planning your next visit.
