@@ -484,6 +484,36 @@
         "Straight",
         "You can wear almost anything. Choose the cut for your face, not the hairline."
       ]
+    ],
+    "find-your-face-shape": [
+      [
+        "Oval",
+        "The face is longer than the cheekbones are wide, the forehead is wider than the jaw, and the jaw is rounded."
+      ],
+      [
+        "Round",
+        "Cheekbones and face length are about equal, and the jaw is soft."
+      ],
+      [
+        "Square",
+        "All four are close, and the jaw has sharp corners."
+      ],
+      [
+        "Oblong",
+        "Face length is clearly the largest, while forehead, cheekbones and jaw are similar."
+      ],
+      [
+        "Heart",
+        "The forehead and cheekbones are wide, and the chin is narrow."
+      ],
+      [
+        "Diamond",
+        "The cheekbones are the widest part, with a narrower forehead and jaw."
+      ],
+      [
+        "Triangle",
+        "The jaw is the widest part and the forehead the narrowest."
+      ]
     ]
   }
 }

@@ -1,34 +1,12 @@
 ---
 // The animated explainer of a post: one man, photographed once per rule, with the rule's words beside him in the
 // post's language. The pictures crossfade every few seconds; the dots under them let a reader stop and pick a rule.
-// Scenes come from src/data/explain.json (which frame, where to draw the arrow or tick); the words from
-// src/i18n/text/<lang>.json ("explain"), English when a language has none yet. Frames are made by tools/frames.py.
-import { langOf, slugOf, text, type Post } from '../site';
-import explainers from '../data/explain.json';
+// Which post has one, its scenes and its words: src/explainers.ts.
+import { langOf, slugOf, type Post } from '../site';
+import { scenesOf, shapes } from '../explainers';
 interface Props { post: Post }
 const { post } = Astro.props;
-const lang = langOf(post), slug = slugOf(post);
-type Cue = 'up' | 'down' | 'forward' | 'back' | 'tick' | 'cross';
-interface Scene { frame: string; cue?: Cue; at?: [number, number] }
-interface One { frames: string; scenes: Scene[] }
-const one = (explainers as Record<string, One>)[slug];
-type Lines = Record<string, [string, string][]>;
-const words = (text[lang] as { explain?: Lines }).explain?.[slug] ?? (text.en as { explain?: Lines }).explain?.[slug] ?? [];
-// A scene whose frame has not been made yet is left out until it is.
-const frames = new Set(Object.keys(import.meta.glob('/public/explain/*-1280.webp')).map(f => f.replace('/public', '')));
-const made = (s: { src: string }) => frames.has(`${s.src}-1280.webp`);
-const scenes = one && words.length === one.scenes.length
-  ? one.scenes.map((s, i) => ({ ...s, headline: words[i][0], advice: words[i][1], src: `/explain/${one.frames}-${s.frame}` })).filter(made)
-  : [];
-// The arrow or tick drawn beside the man, in a 100 x 100 box.
-const shapes: Record<Cue, string> = {
-  up: 'M50 88 V18 M28 40 L50 18 L72 40',
-  down: 'M50 12 V82 M28 60 L50 82 L72 60',
-  forward: 'M12 50 H82 M60 28 L82 50 L60 72',
-  back: 'M88 50 H18 M40 28 L18 50 L40 72',
-  tick: 'M18 54 L42 76 L84 26',
-  cross: 'M26 26 L74 74 M74 26 L26 74',
-};
+const scenes = scenesOf(slugOf(post), langOf(post));
 ---
 {scenes.length > 0 && (
   <div class="explain" data-explain role="group" aria-roledescription="animated explainer" aria-label={post.data.title}>

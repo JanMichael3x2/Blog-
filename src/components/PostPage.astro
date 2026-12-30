@@ -3,7 +3,7 @@ import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Art from './Art.astro';
 import Explainer from './Explainer.astro';
-import explainers from '../data/explain.json';
+import { scenesOf } from '../explainers';
 import PostCard from './PostCard.astro';
 import { blogName, salon, withBlogName, dateOf, fill, home, langInfo, langOf, metaOf, minutesOf, numberOf, photoOf, postsIn, preview, salonSite, showDate, slugOf, text, twinsOf, urlOf, type Post } from '../site';
 interface Props { post: Post }
@@ -14,7 +14,7 @@ const t = text[lang];
 const m = metaOf(post);
 const date = dateOf(post);
 const photo = photoOf(post);
-const explained = slugOf(post) in explainers;
+const explained = scenesOf(slugOf(post), langOf(post)).length > 0;
 const minutes = await minutesOf(post);
 const { Content } = await render(post);
 const mine = await postsIn(lang); // newest first

@@ -80,5 +80,37 @@
       "Gel",
       "Wet look"
     ]
-  ]
+  ],
+  "explain": {
+    "find-your-face-shape": [
+      [
+        "Oval",
+        "Mas mahaba ang mukha kaysa lapad ng cheekbones, mas malapad ang noo kaysa panga, at pabilog ang panga."
+      ],
+      [
+        "Bilog",
+        "Halos magkapareho ang cheekbones at haba ng mukha, at malambot ang panga."
+      ],
+      [
+        "Kuwadrado",
+        "Magkakalapit ang apat na sukat, at matatalas ang kanto ng panga."
+      ],
+      [
+        "Pahaba",
+        "Malinaw na pinakamalaki ang haba ng mukha, habang magkakahawig ang noo, cheekbones at panga."
+      ],
+      [
+        "Puso",
+        "Malapad ang noo at cheekbones, at makitid ang baba."
+      ],
+      [
+        "Diamond",
+        "Cheekbones ang pinakamalapad, mas makitid ang noo at panga."
+      ],
+      [
+        "Tatsulok",
+        "Panga ang pinakamalapad at noo ang pinakamakitid."
+      ]
+    ]
+  }
 }

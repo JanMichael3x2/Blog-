@@ -4,21 +4,24 @@
     "thumb": "/photos/how-often-640.jpg",
     "width": 1600,
     "height": 900,
-    "mid": "/photos/how-often-960.jpg"
+    "mid": "/photos/how-often-960.jpg",
+    "frame": "cover-01-how-often"
   },
   "clippers": {
     "file": "/photos/clippers.jpg",
     "thumb": "/photos/clippers-640.jpg",
     "width": 1600,
     "height": 900,
-    "mid": "/photos/clippers-960.jpg"
+    "mid": "/photos/clippers-960.jpg",
+    "frame": "cover-03-clippers"
   },
   "fade": {
     "file": "/photos/fade.jpg",
     "thumb": "/photos/fade-640.jpg",
     "width": 1600,
     "height": 900,
-    "mid": "/photos/fade-960.jpg"
+    "mid": "/photos/fade-960.jpg",
+    "frame": "cover-04-fade"
   },
   "face-shape": {
     "file": "/photos/face-shape.jpg",
@@ -35,49 +38,56 @@
     "thumb": "/photos/taper-640.jpg",
     "width": 1600,
     "height": 900,
-    "mid": "/photos/taper-960.jpg"
+    "mid": "/photos/taper-960.jpg",
+    "frame": "cover-05-taper"
   },
   "products": {
     "file": "/photos/products.jpg",
     "thumb": "/photos/products-640.jpg",
     "width": 1600,
     "height": 900,
-    "mid": "/photos/products-960.jpg"
+    "mid": "/photos/products-960.jpg",
+    "frame": "cover-06-products"
   },
   "confidence": {
     "file": "/photos/confidence.jpg",
     "thumb": "/photos/confidence-640.jpg",
     "width": 1600,
     "height": 900,
-    "mid": "/photos/confidence-960.jpg"
+    "mid": "/photos/confidence-960.jpg",
+    "frame": "cover-07-confidence"
   },
   "beard": {
     "file": "/photos/beard.jpg",
     "thumb": "/photos/beard-640.jpg",
     "width": 1600,
     "height": 900,
-    "mid": "/photos/beard-960.jpg"
+    "mid": "/photos/beard-960.jpg",
+    "frame": "cover-08-beard"
   },
   "hair-type": {
     "file": "/photos/hair-type.jpg",
     "thumb": "/photos/hair-type-640.jpg",
     "width": 1600,
     "height": 900,
-    "mid": "/photos/hair-type-960.jpg"
+    "mid": "/photos/hair-type-960.jpg",
+    "frame": "cover-09-hair-type"
   },
   "briefing": {
     "file": "/photos/briefing.jpg",
     "thumb": "/photos/briefing-640.jpg",
     "width": 1600,
     "height": 900,
-    "mid": "/photos/briefing-960.jpg"
+    "mid": "/photos/briefing-960.jpg",
+    "frame": "cover-10-briefing"
   },
   "low-taper-fade": {
     "file": "/photos/low-taper-fade.jpg",
     "thumb": "/photos/low-taper-fade-640.jpg",
     "width": 1600,
     "height": 900,
-    "mid": "/photos/low-taper-fade-960.jpg"
+    "mid": "/photos/low-taper-fade-960.jpg",
+    "frame": "cover-11-low-taper-fade"
   },
   "big-nose": {
     "file": "/photos/big-nose.jpg",
@@ -220,6 +230,7 @@
     "thumb": "/photos/new-haircuts-for-men-2027-640.jpg",
     "width": 1600,
     "height": 900,
-    "mid": "/photos/new-haircuts-for-men-2027-960.jpg"
+    "mid": "/photos/new-haircuts-for-men-2027-960.jpg",
+    "frame": "cover-12-new-haircuts"
   }
 }
