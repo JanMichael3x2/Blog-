@@ -23,9 +23,9 @@ What the daily run writes next. The blog opened on 23 December 2026 and publishe
 | Hair and scalp care | `care` | Hair types, washing, thinning hair, heat and climate | `hair-type` or `how-often` |
 | In the barber's chair | `chair` | How to brief a barber, how often to cut, what the tools and terms mean | `briefing` or `clippers` |
 
-## Already written (posts 1 to 11)
+## Already written (posts 1 to 12)
 
-how-often-to-get-a-haircut, find-your-face-shape (the cover story), clipper-guard-numbers, low-mid-high-fade, taper-vs-fade, clay-wax-pomade-gel, why-a-good-haircut-matters, match-beard-to-haircut, know-your-hair-type, how-to-brief-your-barber, low-taper-fade (queue No. 11).
+how-often-to-get-a-haircut, find-your-face-shape (the cover story), clipper-guard-numbers, low-mid-high-fade, taper-vs-fade, clay-wax-pomade-gel, why-a-good-haircut-matters, match-beard-to-haircut, know-your-hair-type, how-to-brief-your-barber, low-taper-fade (queue No. 11), new-haircuts-for-men-2027 (queue No. 12).
 
 ## Queue: write these next, in this order
 
