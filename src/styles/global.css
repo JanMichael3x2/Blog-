@@ -202,8 +202,8 @@ p { margin: 0; }
 /* The animated explainer: one man photographed once per rule, the rule's words beside him; the pictures take turns */
 .figure.explained { max-width: 960px; margin-block-start: clamp(26px, 4vw, 44px); container-type: inline-size; }
 .explain .scenes { display: grid; border-radius: 12px; box-shadow: var(--tile); overflow: hidden; background: #000; }
-.explain .scene { grid-area: 1 / 1; position: relative; margin: 0; opacity: 0; visibility: hidden; transition: opacity 0.7s ease, visibility 0s 0.7s; }
-.explain .scene.on { opacity: 1; visibility: visible; transition: opacity 0.7s ease; }
+.explain .scene { grid-area: 1 / 1; position: relative; margin: 0; opacity: 0; visibility: hidden; transition: opacity 0.4s ease, visibility 0s 0.4s; }
+.explain .scene.on { opacity: 1; visibility: visible; transition: opacity 0.4s ease; }
 .explain .scene img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: 0 50%; border-radius: 0; background: #000; filter: none; }
 .explain figcaption { position: absolute; left: calc(var(--tx, 50) * 1%); right: 5%; top: 9%; bottom: 9%; display: flex; flex-direction: column; justify-content: center; gap: 0.5em; text-align: start; }
 .explain .step { font-family: var(--site-font); font-size: 12px; font-size: 1.7cqi; letter-spacing: 0.14em; color: var(--muted); }
@@ -211,10 +211,10 @@ p { margin: 0; }
 .explain .say { display: block; line-height: calc(var(--lh) * 0.88); color: var(--text); font-size: 16px; font-size: calc(2.25cqi * var(--bump)); text-wrap: pretty; }
 .explain .cue { position: absolute; left: calc(var(--x) * 1%); top: calc(var(--y) * 1%); width: calc(var(--s, 11) * 1%); height: auto; aspect-ratio: 1; transform: translate(-50%, -50%); overflow: visible; }
 .explain .cue path { fill: none; stroke: var(--ink); stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 300; stroke-dashoffset: 300; }
-.explain .scene.on .cue path { animation: explain-draw 0.6s 0.35s ease-out forwards; }
-.explain .scene.on figcaption > * { animation: explain-rise 0.55s ease-out both; }
-.explain .scene.on .head { animation-delay: 0.15s; }
-.explain .scene.on .say { animation-delay: 0.3s; }
+.explain .scene.on .cue path { animation: explain-draw 0.4s 0.15s ease-out forwards; }
+.explain .scene.on figcaption > * { animation: explain-rise 0.35s ease-out both; }
+.explain .scene.on .head { animation-delay: 0.08s; }
+.explain .scene.on .say { animation-delay: 0.16s; }
 @keyframes explain-draw { to { stroke-dashoffset: 0; } }
 @keyframes explain-rise { from { opacity: 0; transform: translateY(0.35em); } to { opacity: 1; transform: none; } }
 .explain .dots { display: flex; justify-content: center; gap: 2px; margin-block-start: 6px; }

@@ -42,10 +42,9 @@ const scenes = scenesOf(slugOf(post), langOf(post));
   </div>
 )}
 <script>
-  // Every explainer on the page: the scenes take turns while the figure is on screen; a dot stops the turns and shows
-  // that rule. Someone who asked their device for less motion gets the first rule still, and the dots to step through.
-  const SCENE = 4000;
-  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Every explainer on the page: the scenes take turns, one a second, while the figure is on screen; a dot stops the
+  // turns and shows that rule. Someone who asked their device for less motion still gets the turns, without the fades.
+  const SCENE = 1000;
   for (const box of document.querySelectorAll<HTMLElement>('[data-explain]')) {
     const scenes = [...box.querySelectorAll<HTMLElement>('.scene')];
     const dots = [...box.querySelectorAll<HTMLButtonElement>('.dots button')];
@@ -56,7 +55,7 @@ const scenes = scenesOf(slugOf(post), langOf(post));
       dots.forEach((d, k) => d.setAttribute('aria-selected', k === at ? 'true' : 'false'));
     };
     const stop = () => { clearInterval(timer); timer = 0; };
-    const play = () => { if (!still && !timer && !box.classList.contains('held')) timer = setInterval(() => show(at + 1), SCENE); };
+    const play = () => { if (!timer && !box.classList.contains('held')) timer = setInterval(() => show(at + 1), SCENE); };
     dots.forEach((d, k) => d.addEventListener('click', () => { box.classList.add('held'); stop(); show(k); }));
     new IntersectionObserver(([e]) => (e.isIntersecting ? play() : stop()), { threshold: 0.35 }).observe(box);
     document.addEventListener('visibilitychange', () => (document.hidden ? stop() : play()));

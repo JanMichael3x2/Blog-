@@ -48,7 +48,7 @@ Save to the `main` branch and the site rebuilds by itself.
 
 ### The explainers
 
-The posts of the feature series (queue lines 20 to 36, one feature of the face each) carry an animated explainer under the cover: photographs of one fictional man, one per rule, that take turns every four seconds with an arrow or tick beside him and the rule's words in the post's language. The man is not a real person: Kai generates the pictures himself with an AI image tool from the prompts in the Project doc "Image prompts for the feature series", and keeps the originals outside the repo.
+The posts of the feature series (queue lines 20 to 36, one feature of the face each) carry an animated explainer under the cover: photographs of one fictional man, one per rule, that take turns every second (a dot stops them on one rule) with an arrow or tick beside him and the rule's words in the post's language. The man is not a real person: Kai generates the pictures himself with an AI image tool from the prompts in the Project doc "Image prompts for the feature series", and keeps the originals outside the repo.
 
 - `tools/frames.py <folder>` writes the web copies of new originals to `public/explain/<name>-1280.webp` and `-768.webp`.
 - `src/data/explain.json` lists each post's scenes: the frame, the cue (`up`, `down`, `forward`, `back`, `tick`, `cross`) and where it sits, in percent of the picture; `"text"` moves the words to the right (the percent of the width where they start, normally 50) when the man fills more than the left half of a frame. `src/components/Explainer.astro` renders them; a scene whose frame is not made yet is left out.
