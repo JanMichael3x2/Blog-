@@ -165,14 +165,18 @@ p { margin: 0; }
 .card p { font-size: calc(15.5px * var(--bump)); color: var(--muted); }
 
 /* "Say it at the chair" */
-.chair { padding-block: clamp(44px, 6vw, 80px) clamp(30px, 4vw, 50px); text-align: center; }
-.chair h2 { font-size: calc(clamp(32px, 4.2vw, 56px) * var(--hs)); }
-.chair .intro { max-width: 34em; margin: 10px auto 0; color: var(--muted); }
-.chair dl { max-width: 900px; margin: clamp(26px, 3.4vw, 40px) auto 0; padding: 6px clamp(18px, 3vw, 32px); border-radius: 12px; background: var(--card); box-shadow: var(--tile); text-align: start; }
-.chair dl div { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 40px; padding-block: 16px; }
-.chair dl div + div { border-block-start: 1px solid var(--line); }
-.chair dt { font-weight: 600; color: var(--ink); font-size: calc(17px * var(--bump)); }
-.chair dd { margin: 0; font-size: 17px; color: var(--muted); }
+.faq { padding-block: clamp(44px, 6vw, 80px) clamp(30px, 4vw, 50px); text-align: center; }
+.faq h2 { font-size: calc(clamp(32px, 4.2vw, 56px) * var(--hs)); }
+.faq .intro { max-width: 34em; margin: 10px auto 0; color: var(--muted); }
+.faq dl { max-width: 900px; margin: clamp(26px, 3.4vw, 40px) auto 0; padding: 6px clamp(18px, 3vw, 32px); border-radius: 12px; background: var(--card); box-shadow: var(--tile); text-align: start; }
+.faq dl div { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 6px 40px; padding-block: 18px; }
+.faq dl div + div { border-block-start: 1px solid var(--line); }
+.faq dt { font-weight: 600; color: var(--ink); font-size: calc(17px * var(--bump)); text-wrap: balance; }
+.faq dd { margin: 0; font-size: 16px; line-height: var(--lh); color: var(--muted); }
+.faq dd a { display: inline-block; margin-inline-start: 0.35em; color: var(--ink); text-decoration-color: var(--line); text-underline-offset: 3px; }
+.faq dd a:hover { text-decoration-color: var(--ink); }
+.faq dd a::after { content: ' \2192'; }
+[dir='rtl'] .faq dd a::after { content: ' \2190'; }
 
 /* A post: the way back, then the headline block */
 .back { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-block-end: 14px; color: var(--muted); font-size: 15px; font-weight: 500; }
@@ -305,7 +309,7 @@ p { margin: 0; }
 }
 @media (max-width: 700px) {
   .photo img { aspect-ratio: 4 / 3; }
-  .chair dl div { grid-template-columns: minmax(0, 1fr); }
+  .faq dl div { grid-template-columns: minmax(0, 1fr); }
   .foot-grid { grid-template-columns: minmax(0, 1fr); padding-block: 44px 28px; }
   .prose table { display: block; overflow-x: auto; font-size: 0.84em; }
   .prose th, .prose td { min-width: 5.5em; }

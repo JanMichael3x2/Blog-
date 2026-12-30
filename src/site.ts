@@ -83,6 +83,16 @@ export const urlOf = (post: Post) => home(langOf(post)) + slugOf(post) + '/';
 export const metaOf = (post: Post) => meta[slugOf(post)];
 export const dateOf = (post: Post) => new Date(metaOf(post).date + 'T00:00:00Z');
 export const photoOf = (post: Post) => photos[metaOf(post).photo ?? ''] ?? null;
+/** The post's FAQ: under the heading "Questions men ask" (text[lang].faqTitle), each question is a bold line ending in a
+ *  question mark with its answer in the same paragraph. Links and emphasis are stripped, so the words can go anywhere. */
+const plain = (md: string) => md.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/\*\*/g, '').replace(/<[^>]+>/g, '').trim();
+export function faqOf(post: Post): { q: string; a: string }[] {
+  const body = post.body ?? '';
+  const start = body.indexOf(`\n## ${text[langOf(post)].faqTitle}\n`);
+  if (start < 0) return [];
+  const section = body.slice(start + 1).split('\n## ')[0]; // the heading and its paragraphs, up to the next heading
+  return [...section.matchAll(/^\*\*([^*\n]+[?？؟])\*\*[ \t]+(.+)$/gm)].map(([, q, a]) => ({ q: plain(q), a: plain(a) }));
+}
 
 /** "No. 04": a post's place in the order of publication. Posts that went out on the same day keep the order they have in posts.json. */
 const listed = Object.keys(meta);

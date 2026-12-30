@@ -21,15 +21,8 @@
     "care": "Hair care",
     "chair": "In the barber's chair"
   },
-  "chairTitle": "Say it at the chair",
-  "chairIntro": "The same request in two languages, so nothing gets lost between you and your barber.",
-  "phrases": [
-    "Low fade, number 2 on the sides",
-    "Just a trim, keep the length on top",
-    "Scissors only, no clippers",
-    "Leave the back natural, not squared",
-    "A little shorter, please"
-  ],
+  "faqTitle": "Questions men ask",
+  "faqIntro": "Short answers from the posts. Each one leads to the full story.",
   "next": "Next story",
   "more": "Keep reading",
   "all": "All stories",

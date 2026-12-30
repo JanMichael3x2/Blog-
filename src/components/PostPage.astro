@@ -5,7 +5,7 @@ import Art from './Art.astro';
 import Explainer from './Explainer.astro';
 import { scenesOf } from '../explainers';
 import PostCard from './PostCard.astro';
-import { blogName, salon, withBlogName, dateOf, fill, home, langInfo, langOf, metaOf, minutesOf, numberOf, photoOf, postsIn, preview, salonSite, showDate, slugOf, text, twinsOf, urlOf, type Post } from '../site';
+import { blogName, salon, withBlogName, dateOf, faqOf, fill, home, langInfo, langOf, metaOf, minutesOf, numberOf, photoOf, postsIn, preview, salonSite, showDate, slugOf, text, twinsOf, urlOf, type Post } from '../site';
 interface Props { post: Post }
 const { post } = Astro.props;
 const lang = langOf(post);
@@ -26,10 +26,8 @@ const full = (path: string) => new URL(path, Astro.site).href;
 const here = full(urlOf(post));
 const image = photo?.file ?? '/og.jpg';
 const searchTitle = withBlogName(post.data.seoTitle ?? post.data.title);
-// The post's FAQ ("Questions men ask"): each question is a bold line ending in a question mark, its answer in the same
-// paragraph. Search engines get them as FAQ data; the words are the post's own, with links and emphasis stripped.
-const plain = (md: string) => md.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/\*\*/g, '').replace(/<[^>]+>/g, '').trim();
-const faq = [...(post.body ?? '').matchAll(/^\*\*([^*\n]+[?？؟])\*\*[ \t]+(.+)$/gm)].map(([, q, a]) => ({ q: plain(q), a: plain(a) }));
+// The post's FAQ, as search engines get it: the words are the post's own, with links and emphasis stripped.
+const faq = faqOf(post);
 const schema = [
   {
     '@context': 'https://schema.org', '@type': 'BlogPosting', '@id': here + '#post', mainEntityOfPage: here, url: here,

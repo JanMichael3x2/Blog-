@@ -19,15 +19,8 @@
     "care": "Alaga sa buhok",
     "chair": "Sa upuan ng barbero"
   },
-  "chairTitle": "Sabihin ito sa upuan",
-  "chairIntro": "Iisang hiling sa dalawang wika, para walang malito sa pagitan mo at ng barbero mo.",
-  "phrases": [
-    "Low fade, number 2 sa gilid",
-    "Trim lang, huwag bawasan ang haba sa ibabaw",
-    "Gunting lang, huwag clipper",
-    "Natural lang ang batok, huwag kuwadrado",
-    "Paikliin pa nang kaunti, pakiusap"
-  ],
+  "faqTitle": "Mga tanong ng mga lalaki",
+  "faqIntro": "Maiikling sagot mula sa mga post. Bawat isa ay nagdadala sa buong kuwento.",
   "next": "Susunod na kuwento",
   "more": "Basahin pa",
   "all": "Lahat ng kuwento",

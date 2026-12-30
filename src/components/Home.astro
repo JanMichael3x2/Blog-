@@ -1,7 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import PostCard from './PostCard.astro';
-import { coverStory, fill, home, langInfo, metaOf, minutesOf, numberOf, openLangs, photoOf, postsIn, preview, salon, searchName, slugOf, blogName, text, urlOf, type Lang } from '../site';
+import homeFaq from '../data/home-faq.json';
+import { coverStory, faqOf, fill, home, langInfo, metaOf, minutesOf, numberOf, openLangs, photoOf, postsIn, preview, salon, searchName, slugOf, blogName, text, urlOf, type Lang } from '../site';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = text[lang];
@@ -17,8 +18,13 @@ const themes = (Object.keys(t.sections) as (keyof typeof t.sections)[])
   .map((section) => [section, earlier.filter((p) => metaOf(p).section === section)] as const)
   .filter(([, list]) => list.length > 0);
 const photo = lead && photoOf(lead);
-// The second language of "Say it at the chair": Arabic on the English page, English everywhere else.
-const second: Lang = lang === 'en' ? 'ar' : 'en';
+// The FAQ: questions picked in src/data/home-faq.json from the posts' own "Questions men ask", each linking to its post,
+// so the words are the post's in every language. A pick whose post is not open yet in this language is left out.
+const faq = homeFaq.flatMap(({ post: slug, q }) => {
+  const post = posts.find((p) => slugOf(p) === slug);
+  const item = post && faqOf(post)[q];
+  return post && item ? [{ ...item, post }] : [];
+});
 const twins = Object.fromEntries(openLangs.map((code) => [code, home(code)]));
 const site = new URL('/', Astro.site).href;
 const here = new URL(home(lang), Astro.site).href;
@@ -33,6 +39,10 @@ const schema = [
   // The name search results show for the whole blog. It belongs on the front page of the site only.
   ...(lang === 'en' ? [{ '@context': 'https://schema.org', '@type': 'WebSite', '@id': site + '#website', url: site, name: searchName,
     alternateName: [blogName, 'New Look 1973 Gents Salon'], publisher: { '@id': site + '#salon' } }] : []),
+  ...(faq.length ? [{
+    '@context': 'https://schema.org', '@type': 'FAQPage', '@id': here + '#faq', inLanguage: info.tag,
+    mainEntity: faq.map(({ q, a }) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+  }] : []),
 ];
 ---
 <Base lang={lang} title={t.siteTitle} description={t.intro} twins={twins} schema={schema} front>
@@ -84,15 +94,20 @@ const schema = [
       </div>
     </section>
   )}
-  <section class="chair">
-    <div class="wrap">
-      <h2>{t.chairTitle}</h2>
-      <p class="intro">{t.chairIntro}</p>
-      <dl>
-        {t.phrases.map((phrase, i) => (
-          <div><dt>{phrase}</dt><dd lang={langInfo(second).tag} dir={langInfo(second).dir}>{text[second].phrases[i]}</dd></div>
-        ))}
-      </dl>
-    </div>
-  </section>
+  {faq.length > 0 && (
+    <section class="faq">
+      <div class="wrap">
+        <h2>{t.faqTitle}</h2>
+        <p class="intro">{t.faqIntro}</p>
+        <dl>
+          {faq.map(({ q, a, post }) => (
+            <div>
+              <dt>{q}</dt>
+              <dd>{a} <a href={urlOf(post)}>{post.data.title}</a></dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+    </section>
+  )}
 </Base>
