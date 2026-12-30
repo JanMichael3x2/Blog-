@@ -111,6 +111,126 @@
         "Tatsulok",
         "Panga ang pinakamalapad at noo ang pinakamakitid."
       ]
+    ],
+    "clipper-guard-numbers": [
+      [
+        "Guard 1",
+        "3 mm: Napakaikli, sumisilip ang anit."
+      ],
+      [
+        "Guard 2",
+        "6 mm: Maikli at malinis, karaniwang pinipili sa gilid."
+      ],
+      [
+        "Guard 4",
+        "13 mm: Mas mahabang buzz cut."
+      ],
+      [
+        "Guard 8",
+        "25 mm: Isang pulgada."
+      ]
+    ],
+    "low-mid-high-fade": [
+      [
+        "Low fade",
+        "Nananatili ang maikling bahagi malapit sa tainga at sa hairline sa batok."
+      ],
+      [
+        "Mid fade",
+        "Nasa bandang sentido ang blend, mga kalahati ng gilid."
+      ],
+      [
+        "High fade",
+        "Umaakyat ang maikling bahagi malapit sa itaas na kanto ng ulo."
+      ]
+    ],
+    "taper-vs-fade": [
+      [
+        "Taper",
+        "Unti-unting pinaiikli ng taper ang buhok at sa mga gilid lang ang maikling bahagi: sa patilya at sa batok."
+      ],
+      [
+        "Fade",
+        "Mas pinaiikli ng fade ang buhok, madalas hanggang balat, at dinadala ang maikling bahagi paikot sa buong gilid at likod."
+      ]
+    ],
+    "clay-wax-pomade-gel": [
+      [
+        "Clay",
+        "Finish: Matte. Hold: Katamtaman hanggang malakas."
+      ],
+      [
+        "Wax",
+        "Finish: Mababa hanggang katamtamang kintab, depende sa product. Hold: Katamtaman, at naaayos pa ulit."
+      ],
+      [
+        "Pomade",
+        "Finish: Katamtaman hanggang mataas na kintab. Hold: Katamtaman."
+      ],
+      [
+        "Gel",
+        "Finish: Mataas na kintab, wet look. Hold: Malakas, at tumitigas."
+      ]
+    ],
+    "know-your-hair-type": [
+      [
+        "Tuwid",
+        "Lapat na bumabagsak mula ugat hanggang dulo."
+      ],
+      [
+        "Maalon",
+        "Maluwag na hugis S."
+      ],
+      [
+        "Kulot",
+        "Malinaw na mga ikot at pilipit."
+      ],
+      [
+        "Kulot na kulot",
+        "Masisikip na ikot o zigzag."
+      ]
+    ],
+    "low-taper-fade": [
+      [
+        "Low",
+        "Sinasabi nito kung saan nagsisimula ang gupit: malapit sa tainga at sa hairline sa batok."
+      ],
+      [
+        "Taper",
+        "Sinasabi nito kung saan nananatili ang maikling bahagi: sa patilya at batok lang, hindi paikot sa buong ulo."
+      ],
+      [
+        "Fade",
+        "Sinasabi nito kung paano nagtatapos ang pinakaibaba: unti-unti itong nawawala, madalas hanggang balat."
+      ]
+    ],
+    "how-often-to-get-a-haircut": [
+      [
+        "Bagong gupit",
+        "Mga 6 mm sa gilid, kagagaling lang sa upuan."
+      ],
+      [
+        "2 linggo",
+        "Mga 11 mm: halos doble na, nagsisimulang lumambot ang mga gilid."
+      ],
+      [
+        "4 na linggo",
+        "Mga 16 mm: wala na ang hugis, lumaki na ang fade."
+      ],
+      [
+        "6 na linggo",
+        "Mga 21 mm: may buhok na sa tainga. Oras nang bumalik."
+      ]
+    ],
+    "match-beard-to-haircut": [
+      [
+        "Matigas na linya",
+        "Maikling faded na gilid sa tabi ng makapal na balbas: may lumilitaw na baitang sa harap ng tainga."
+      ],
+      [
+        "Blended",
+        "Ang balbas ay fade pataas sa gupit, kaya unti-unting nagbabago ang haba at iisang hugis ang buhok at balbas."
+      ]
     ]
   }
 }

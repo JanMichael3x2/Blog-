@@ -514,6 +514,126 @@
         "Triangle",
         "The jaw is the widest part and the forehead the narrowest."
       ]
+    ],
+    "clipper-guard-numbers": [
+      [
+        "Guard 1",
+        "3 mm: Very short, skin shows through."
+      ],
+      [
+        "Guard 2",
+        "6 mm: Short and neat, a common choice for sides."
+      ],
+      [
+        "Guard 4",
+        "13 mm: The longer buzz cut."
+      ],
+      [
+        "Guard 8",
+        "25 mm: One inch."
+      ]
+    ],
+    "low-mid-high-fade": [
+      [
+        "Low fade",
+        "The short section stays close to the ear and the hairline at the neck."
+      ],
+      [
+        "Mid fade",
+        "The blend sits around the temple, about halfway up the side."
+      ],
+      [
+        "High fade",
+        "The short section climbs close to the top corner of the head."
+      ]
+    ],
+    "taper-vs-fade": [
+      [
+        "Taper",
+        "A taper shortens the hair gradually and keeps the short work at the edges: the sideburns and the neckline."
+      ],
+      [
+        "Fade",
+        "A fade takes the hair much shorter, often down to the skin, and carries the short section all the way round the sides and back."
+      ]
+    ],
+    "clay-wax-pomade-gel": [
+      [
+        "Clay",
+        "Finish: Matte. Hold: Medium to strong."
+      ],
+      [
+        "Wax",
+        "Finish: Low to medium shine, depending on the product. Hold: Medium, and it stays workable."
+      ],
+      [
+        "Pomade",
+        "Finish: Medium to high shine. Hold: Medium."
+      ],
+      [
+        "Gel",
+        "Finish: High shine, wet look. Hold: Strong, and it sets hard."
+      ]
+    ],
+    "know-your-hair-type": [
+      [
+        "Straight",
+        "Falls flat from root to tip."
+      ],
+      [
+        "Wavy",
+        "A loose S shape."
+      ],
+      [
+        "Curly",
+        "Clear loops and spirals."
+      ],
+      [
+        "Coily",
+        "Tight coils or zigzags."
+      ]
+    ],
+    "low-taper-fade": [
+      [
+        "Low",
+        "Says where it starts: close to the ear and the hairline at the neck."
+      ],
+      [
+        "Taper",
+        "Says where the short work stays: at the edges, not all round the head."
+      ],
+      [
+        "Fade",
+        "Says how the edge ends: it blends away, often down to the skin."
+      ]
+    ],
+    "how-often-to-get-a-haircut": [
+      [
+        "Fresh cut",
+        "About 6 mm on the sides, straight from the chair."
+      ],
+      [
+        "2 weeks",
+        "About 11 mm: nearly double, the edges starting to soften."
+      ],
+      [
+        "4 weeks",
+        "About 16 mm: the outline has gone and the fade has grown out."
+      ],
+      [
+        "6 weeks",
+        "About 21 mm: hair over the ears. Time to go back."
+      ]
+    ],
+    "match-beard-to-haircut": [
+      [
+        "Hard line",
+        "Short faded sides against a full beard: a step shows in front of the ear."
+      ],
+      [
+        "Blended",
+        "The beard faded up into the haircut, so the length changes gradually and hair and beard make one outline."
+      ]
     ]
   }
 }

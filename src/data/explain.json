@@ -1,4 +1,70 @@
 {
+  "how-often-to-get-a-haircut": {
+    "frames": "01-growth",
+    "scenes": [
+      {"frame": "1-fresh"},
+      {"frame": "2-two-weeks"},
+      {"frame": "3-four-weeks"},
+      {"frame": "4-six-weeks"}
+    ]
+  },
+  "clipper-guard-numbers": {
+    "frames": "03-guards",
+    "scenes": [
+      {"frame": "1-number-1"},
+      {"frame": "2-number-2"},
+      {"frame": "3-number-4"},
+      {"frame": "4-number-8"}
+    ]
+  },
+  "low-mid-high-fade": {
+    "frames": "04-fade",
+    "scenes": [
+      {"frame": "1-low"},
+      {"frame": "2-mid"},
+      {"frame": "3-high"}
+    ]
+  },
+  "taper-vs-fade": {
+    "frames": "05-taper",
+    "scenes": [
+      {"frame": "1-taper"},
+      {"frame": "2-fade"}
+    ]
+  },
+  "clay-wax-pomade-gel": {
+    "frames": "06-products",
+    "scenes": [
+      {"frame": "1-clay"},
+      {"frame": "2-wax"},
+      {"frame": "3-pomade"},
+      {"frame": "4-gel"}
+    ]
+  },
+  "match-beard-to-haircut": {
+    "frames": "08-beard",
+    "scenes": [
+      {"frame": "1-hard-line"},
+      {"frame": "2-blended"}
+    ]
+  },
+  "know-your-hair-type": {
+    "frames": "09-types",
+    "scenes": [
+      {"frame": "1-straight"},
+      {"frame": "2-wavy"},
+      {"frame": "3-curly"},
+      {"frame": "4-coily"}
+    ]
+  },
+  "low-taper-fade": {
+    "frames": "11-low-taper",
+    "scenes": [
+      {"frame": "1-low"},
+      {"frame": "2-taper"},
+      {"frame": "3-fade"}
+    ]
+  },
   "find-your-face-shape": {
     "frames": "02-shape",
     "scenes": [
