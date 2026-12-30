@@ -195,11 +195,42 @@ p { margin: 0; }
 .labels.words b { font-size: calc(clamp(10px, 1.8vw, 18px) * (0.5 + var(--hs) / 2)); overflow-wrap: anywhere; }
 .unit { text-align: center; color: var(--muted); font-size: 15px; margin-block-start: 6px; }
 .figure .soon { bottom: auto; top: 12px; }
-/* The animated explainer: a drawn profile beside its words, in the page's own type */
-.figure.explained { max-width: 960px; margin-block-start: clamp(26px, 4vw, 44px); }
-.explainer svg { display: block; width: 100%; height: auto; border-radius: 12px; box-shadow: var(--tile); }
-.explain .head { font-family: var(--head); font-weight: var(--w-head); font-size: calc(64px * var(--hs)); fill: var(--ink); }
-.explain .say { font-size: calc(36px * var(--bump)); fill: var(--text); }
+/* The animated explainer: one man photographed once per rule, the rule's words beside him; the pictures take turns */
+.figure.explained { max-width: 960px; margin-block-start: clamp(26px, 4vw, 44px); container-type: inline-size; }
+.explain .scenes { display: grid; border-radius: 12px; box-shadow: var(--tile); overflow: hidden; background: #000; }
+.explain .scene { grid-area: 1 / 1; position: relative; margin: 0; opacity: 0; visibility: hidden; transition: opacity 0.7s ease, visibility 0s 0.7s; }
+.explain .scene.on { opacity: 1; visibility: visible; transition: opacity 0.7s ease; }
+.explain .scene img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: 0 50%; border-radius: 0; background: #000; }
+.explain figcaption { position: absolute; left: 50%; right: 5%; top: 9%; bottom: 9%; display: flex; flex-direction: column; justify-content: center; gap: 0.5em; text-align: start; }
+.explain .step { font-family: var(--site-font); font-size: 12px; font-size: 1.7cqi; letter-spacing: 0.14em; color: var(--muted); }
+.explain .head { display: block; font-family: var(--head); font-weight: var(--w-head); line-height: var(--lh-head); letter-spacing: var(--track-head); color: var(--ink); font-size: 30px; font-size: calc(4.8cqi * var(--hs)); text-wrap: balance; }
+.explain .say { display: block; line-height: calc(var(--lh) * 0.88); color: var(--text); font-size: 16px; font-size: calc(2.25cqi * var(--bump)); text-wrap: pretty; }
+.explain .cue { position: absolute; left: calc(var(--x) * 1%); top: calc(var(--y) * 1%); width: 11%; height: auto; aspect-ratio: 1; transform: translate(-50%, -50%); overflow: visible; }
+.explain .cue path { fill: none; stroke: var(--ink); stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 260; stroke-dashoffset: 260; }
+.explain .scene.on .cue path { animation: explain-draw 0.6s 0.35s ease-out forwards; }
+.explain .scene.on figcaption > * { animation: explain-rise 0.55s ease-out both; }
+.explain .scene.on .head { animation-delay: 0.15s; }
+.explain .scene.on .say { animation-delay: 0.3s; }
+@keyframes explain-draw { to { stroke-dashoffset: 0; } }
+@keyframes explain-rise { from { opacity: 0; transform: translateY(0.35em); } to { opacity: 1; transform: none; } }
+.explain .dots { display: flex; justify-content: center; gap: 2px; margin-block-start: 6px; }
+.explain .dots button { display: grid; place-items: center; width: 32px; height: 32px; padding: 0; border: 0; background: none; cursor: pointer; }
+.explain .dots i { display: block; width: 8px; height: 8px; border-radius: 50%; background: #555; transition: background 0.3s ease, transform 0.3s ease; }
+.explain .dots button:hover i { background: var(--muted); }
+.explain .dots [aria-selected='true'] i { background: var(--ink); transform: scale(1.35); }
+@media (max-width: 639px) {
+  /* On a phone the words sit under the picture, and the picture keeps the man and drops the empty space */
+  .explain .scene img { aspect-ratio: 4 / 3; }
+  .explain figcaption { position: static; display: grid; gap: 4px; padding: 14px 16px 18px; }
+  .explain .step { font-size: 12px; }
+  .explain .head { font-size: calc(22px * var(--hs)); }
+  .explain .say { font-size: calc(15px * var(--bump)); }
+  .explain .cue { left: calc(var(--x) * 4% / 3); width: 15%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .explain .scene, .explain .scene.on { transition: none; }
+  .explain .scene.on .cue path, .explain .scene.on figcaption > * { animation: none; stroke-dashoffset: 0; }
+}
 
 /* A post: the text */
 .prose { max-width: calc(42em + 2 * clamp(18px, 4vw, 32px)); margin-inline: auto; padding: clamp(28px, 4vw, 48px) clamp(18px, 4vw, 32px) clamp(44px, 6vw, 80px); font-size: calc(18px * var(--bump)); }

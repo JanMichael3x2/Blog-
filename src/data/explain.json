@@ -1,10 +1,55 @@
 {
   "big-nose-small-nose": {
-    "view": "profile",
+    "frames": "28-nose",
     "scenes": [
-      { "head": { "nose": "big" }, "hair": { "top": 1 }, "cue": "up" },
-      { "head": { "nose": "small" }, "hair": { "top": 0.08, "sides": 0.3, "nape": 0 }, "cue": "tick" },
-      { "head": { "nose": "long" }, "hair": { "top": 0.3, "fringe": 1 }, "cue": "forward" }
+      {
+        "frame": "1-big-quiff",
+        "cue": "up",
+        "at": [
+          41,
+          14
+        ]
+      },
+      {
+        "frame": "2-small-crop",
+        "cue": "tick",
+        "at": [
+          41,
+          14
+        ]
+      },
+      {
+        "frame": "3-long-fringe",
+        "cue": "down",
+        "at": [
+          43,
+          21
+        ]
+      },
+      {
+        "frame": "4-bump-front",
+        "cue": "down",
+        "at": [
+          43,
+          21
+        ]
+      },
+      {
+        "frame": "5-wide-volume",
+        "cue": "up",
+        "at": [
+          42,
+          15
+        ]
+      },
+      {
+        "frame": "6-crooked-side-part",
+        "cue": "tick",
+        "at": [
+          42,
+          14
+        ]
+      }
     ]
   }
 }
