@@ -8,7 +8,7 @@ keywords:
   - "beard styles for patchy beard"
   - "how to style a patchy beard"
   - "beard fade for patchy beard"
-coverAlt: "A barber trimming a short beard to an even length with clippers"
+coverAlt: "A man with heavy stubble and the cheek line set low along the jaw"
 ---
 
 Most men with a patchy beard make the same mistake: they grow it out, waiting for the gaps to fill in. They rarely do, and the longer hair on either side makes each gap look like a hole. A patchy beard looks best short, shaped, and sharp at the edges. This guide is about how to do that, and how to use the beard to balance the chin and the jaw while you are at it.

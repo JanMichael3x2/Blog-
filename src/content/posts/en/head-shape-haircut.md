@@ -8,7 +8,7 @@ keywords:
   - "haircut for big head men"
   - "haircut for small head men"
   - "haircut for pointed head"
-coverAlt: "A man seen from behind in the barber's chair, the barber checking the shape of the head"
+coverAlt: "A man in profile with full wavy hair at the back of the head"
 ---
 
 Everyone talks about face shape. Nobody talks about head shape, and the barber sees it before anything else, because the cut sits on the head, not the face. A head can be wide, long, flat at the back, flat on top, pointed at the crown, or big or small for the body. Each one changes where the hair should be left and where it should be taken. Short cuts show the head shape most, which is why a buzz cut suits some men and not others.

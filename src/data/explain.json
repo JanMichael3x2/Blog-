@@ -1,5 +1,6 @@
 {
   "what-haircut-suits-me": {
+    "cover": "2-wide-cheekbones",
     "frames": "20-check",
     "scenes": [
       {"frame": "1-big-forehead", "cue": "down", "at": [43, 22]},
@@ -9,6 +10,7 @@
     ]
   },
   "beard-for-shaved-head": {
+    "cover": "4-sharp-jaw",
     "frames": "21-beard",
     "scenes": [
       {"frame": "1-small-chin", "cue": "tick", "at": [41, 14]},
@@ -19,6 +21,7 @@
     ]
   },
   "big-forehead-high-hairline": {
+    "cover": "3-wide-curtains",
     "frames": "22-forehead",
     "scenes": [
       {"frame": "1-big-fringe", "cue": "down", "at": [43, 22]},
@@ -28,6 +31,7 @@
     ]
   },
   "haircut-for-your-hair-type": {
+    "cover": "3-curly-fringe",
     "frames": "23-type",
     "scenes": [
       {"frame": "1-straight-crop", "cue": "tick", "at": [42, 15]},
@@ -39,6 +43,7 @@
     ]
   },
   "chubby-face-slim-face-cheekbones": {
+    "cover": "3-cheekbones",
     "frames": "24-face",
     "scenes": [
       {"frame": "1-chubby", "cue": "up", "at": [42, 15]},
@@ -49,6 +54,7 @@
     ]
   },
   "products-for-thin-hair": {
+    "cover": "6-jars",
     "frames": "25-products",
     "scenes": [
       {"frame": "1-front-clay", "cue": "up", "at": [42, 15]},
@@ -60,6 +66,7 @@
     ]
   },
   "receding-hairline-cuts": {
+    "cover": "5-buzz-beard",
     "frames": "26-hairline",
     "scenes": [
       {"frame": "1-corners-crop", "cue": "down", "at": [43, 22]},
@@ -70,6 +77,7 @@
     ]
   },
   "look-taller-younger-sharper": {
+    "cover": "3-slick-back",
     "frames": "27-look",
     "scenes": [
       {"frame": "1-taller-quiff", "cue": "up", "at": [41, 14]},
@@ -81,6 +89,7 @@
     ]
   },
   "big-nose-small-nose": {
+    "cover": "3-long-fringe",
     "frames": "28-nose",
     "scenes": [
       {"frame": "1-big-quiff", "cue": "up", "at": [41, 14]},
@@ -92,6 +101,7 @@
     ]
   },
   "washing-habits-damage-tests": {
+    "cover": "3-comb",
     "frames": "29-wash",
     "scenes": [
       {"frame": "1-shampoo-scalp", "cue": "tick", "at": [42, 15]},
@@ -102,6 +112,7 @@
     ]
   },
   "ears-that-stick-out": {
+    "cover": "1-big-covered",
     "frames": "30-ears",
     "scenes": [
       {"frame": "1-big-covered", "cue": "tick", "at": [41, 14]},
@@ -111,6 +122,7 @@
     ]
   },
   "patchy-beard": {
+    "cover": "2-low-cheek-line",
     "frames": "31-beard",
     "scenes": [
       {"frame": "1-patchy-stubble", "cue": "tick", "at": [42, 15]},
@@ -120,6 +132,7 @@
     ]
   },
   "glasses-eyebrows-eyes": {
+    "cover": "1-glasses",
     "frames": "32-eyes",
     "scenes": [
       {"frame": "1-glasses", "cue": "tick", "at": [42, 15]},
@@ -131,6 +144,7 @@
     ]
   },
   "does-a-cap-make-you-bald": {
+    "cover": "2-fits",
     "frames": "33-cap",
     "scenes": [
       {"frame": "1-tight", "cue": "cross", "at": [46, 12]},
@@ -140,6 +154,7 @@
     ]
   },
   "head-shape-haircut": {
+    "cover": "5-back-sticks-out",
     "frames": "34-head",
     "scenes": [
       {"frame": "1-wide", "cue": "up", "at": [42, 15]},
@@ -151,6 +166,7 @@
     ]
   },
   "haircuts-for-a-long-face": {
+    "cover": "2-fuller-sides",
     "frames": "35-long",
     "scenes": [
       {"frame": "1-short-top", "cue": "tick", "at": [42, 15]},
@@ -161,6 +177,7 @@
     ]
   },
   "hairline-shapes": {
+    "cover": "4-widows-peak",
     "frames": "36-hairline",
     "scenes": [
       {"frame": "1-m-shape", "cue": "down", "at": [43, 22]},

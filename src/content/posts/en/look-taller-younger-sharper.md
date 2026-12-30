@@ -8,7 +8,7 @@ keywords:
   - "haircut to look older"
   - "haircut for sharper jawline"
   - "low maintenance haircut men"
-coverAlt: "A man standing straighter in the barbershop mirror after the cut"
+coverAlt: "A man with his hair slicked back, turned three-quarters in the barber's chair"
 ---
 
 Men usually ask what haircut suits their face. A better question is what they want the haircut to do. A cut can add a few centimetres, take a few years off, put a few years on, or give a jaw the corners it never had. Decide the effect first, and the cut follows. This guide pairs the six things men most often want with the cut that gives each one.

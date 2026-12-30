@@ -8,7 +8,7 @@ keywords:
   - "haircut for receding hairline men"
   - "hairstyle for receding hairline"
   - "receding hairline barber"
-coverAlt: "A barber shaping the front of a man's hair with scissors, the hairline left where it is"
+coverAlt: "A man with a buzz cut and a full beard in the barber's chair"
 ---
 
 A receding hairline changes which haircuts work, but it does not shrink the list as much as men fear. The right cut makes the corners part of the style. The wrong one draws a frame around them. This guide is about cuts and what to say to the barber. It is not about treatment: a cut hides thinning, it does not stop it, and questions about stopping it belong with a doctor.

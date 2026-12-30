@@ -8,7 +8,7 @@ keywords:
   - "haircut for men with high hairline"
   - "big forehead haircut"
   - "fringe for big forehead"
-coverAlt: "A man with his hair pushed back in the barber's mirror, showing the hairline"
+coverAlt: "A man with curtains, the front parted in the middle and falling to each side of a wide forehead"
 ---
 
 A big forehead is one of the most common things men ask a barber to "do something about". It is also one of the easiest to balance, because the fix is simple: bring some hair forward. The mistake most men make is the opposite. They slick everything back, which shows the whole forehead, and then wonder why it looks bigger.

@@ -8,7 +8,7 @@ keywords:
   - "cap hair loss"
   - "tight hat hair loss"
   - "hair in cap"
-coverAlt: "A cap on the hook beside the barber's mirror"
+coverAlt: "A man in a black cap that fits loosely, turned three-quarters in the barbershop"
 ---
 
 Half the men in Dubai wear a cap for the sun, and half of them have heard that it will make them bald. The short answer is that a cap that fits does nothing to your hairline. The longer answer is that a cap can damage hair in one specific way, it is easy to check for, and it is easy to fix. This guide covers the check, the fix, and what the hairs inside the cap mean. It does not cover treatment for hair loss; that is a doctor's subject.

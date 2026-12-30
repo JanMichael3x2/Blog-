@@ -8,7 +8,7 @@ keywords:
   - "haircut for small eyes men"
   - "hairstyle for big eyes men"
   - "fringe with glasses men"
-coverAlt: "A man in glasses in the barber's chair, the fringe cut to sit above the frames"
+coverAlt: "A man in black-framed glasses in the barber's chair, the front cut above the frames"
 ---
 
 The eyes are where people look first, and three things sit around them: the eyebrows, the glasses if you wear them, and the hair above. Get the hair wrong and it crowds the eyes or hides the brows. Get it right and the whole face looks awake. The rule for all three is about one thing: where the front of the hair ends.

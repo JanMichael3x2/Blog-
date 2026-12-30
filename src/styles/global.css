@@ -200,7 +200,7 @@ p { margin: 0; }
 .explain .scenes { display: grid; border-radius: 12px; box-shadow: var(--tile); overflow: hidden; background: #000; }
 .explain .scene { grid-area: 1 / 1; position: relative; margin: 0; opacity: 0; visibility: hidden; transition: opacity 0.7s ease, visibility 0s 0.7s; }
 .explain .scene.on { opacity: 1; visibility: visible; transition: opacity 0.7s ease; }
-.explain .scene img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: 0 50%; border-radius: 0; background: #000; }
+.explain .scene img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: 0 50%; border-radius: 0; background: #000; filter: none; }
 .explain figcaption { position: absolute; left: 50%; right: 5%; top: 9%; bottom: 9%; display: flex; flex-direction: column; justify-content: center; gap: 0.5em; text-align: start; }
 .explain .step { font-family: var(--site-font); font-size: 12px; font-size: 1.7cqi; letter-spacing: 0.14em; color: var(--muted); }
 .explain .head { display: block; font-family: var(--head); font-weight: var(--w-head); line-height: var(--lh-head); letter-spacing: var(--track-head); color: var(--ink); font-size: 30px; font-size: calc(4.8cqi * var(--hs)); text-wrap: balance; }

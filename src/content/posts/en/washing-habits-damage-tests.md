@@ -8,7 +8,7 @@ keywords:
   - "damaged hair men"
   - "wet hair breakage"
   - "how to dry hair without damage"
-coverAlt: "A towel, a wide-tooth comb and a bottle of shampoo on a barbershop shelf"
+coverAlt: "A wide-tooth comb and a folded T-shirt on a barbershop counter"
 ---
 
 Men blame the wrong things for broken hair. They blame washing it every day, the water in Dubai, or the product. Daily washing is fine. What breaks hair is how it is washed: scrubbed, rubbed and brushed while it is wet, which is when it is weakest. Change three habits and most breakage stops within a few weeks of growth.

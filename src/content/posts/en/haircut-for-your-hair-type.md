@@ -8,7 +8,7 @@ keywords:
   - "haircut for wavy hair men"
   - "curly hair men haircut"
   - "haircut for thick hair men"
-coverAlt: "Four men with four hair types waiting in a barbershop"
+coverAlt: "A man with a curly fringe and tapered sides in the barber's chair"
 ---
 
 Most bad haircuts are not bad cuts. They are good cuts on the wrong hair. A textured crop that looks sharp on straight hair turns into a sponge on coils; curtains that flow on wavy hair hang like string on thin, straight hair. The cut has to be chosen for the hair that will wear it. Our guide to [knowing your hair type](/know-your-hair-type/) tells you which type you have. This one tells you what to do with it.

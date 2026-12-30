@@ -8,7 +8,7 @@ keywords:
   - "hairstyle to hide big ears men"
   - "haircut for small ears"
   - "low taper for big ears"
-coverAlt: "A barber trimming the hair above a man's ear with scissors, leaving it to cover the top"
+coverAlt: "A man in profile, the hair left over the tops of the ears with a low taper"
 ---
 
 Ears are the feature men forget until a barber shaves the sides and suddenly there they are. The size of the ears does not change; what changes is whether the hair covers the tops of them or leaves them standing in bare skin. That one decision, how high the sides come up, is most of this guide.

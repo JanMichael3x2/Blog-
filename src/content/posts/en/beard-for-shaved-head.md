@@ -8,7 +8,7 @@ keywords:
   - "beard for bald head"
   - "bald with beard"
   - "beard fade bald head"
-coverAlt: "A man with a shaved head and a full beard in the barber's chair"
+coverAlt: "A man with a shaved head and a short, tight beard, turned three-quarters in the barber's chair"
 ---
 
 A shaved head takes away the frame that hair gives a face. A beard gives it back. That is why the bald-with-beard look works for so many men: the weight moves from the top of the face to the bottom, and the face looks balanced again. The question is not whether to grow one, but which one, and how to keep it clean.

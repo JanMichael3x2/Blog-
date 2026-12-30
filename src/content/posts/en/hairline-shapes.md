@@ -8,7 +8,7 @@ keywords:
   - "uneven hairline haircut"
   - "m shaped hairline haircut"
   - "straight hairline haircut"
-coverAlt: "A man's hairline seen in the barber's mirror, pushed back to show its shape"
+coverAlt: "A man with his hair pushed back to show a widow's peak, facing the barber's mirror"
 ---
 
 Push your hair back and look at the line where it starts. That line has a shape, and the shape decides more about the front of your haircut than the face below it. Some hairlines want to be shown, some want to be softened, and one wants to be left alone. This guide reads the five shapes and gives each one its cut.

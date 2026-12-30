@@ -8,7 +8,7 @@ keywords:
   - "haircut for my face shape men"
   - "how to choose a haircut men"
   - "best haircut for me"
-coverAlt: "A man checks the shape of his face in a barbershop mirror before the cut"
+coverAlt: "A man facing the barber's mirror, short sides and height on top above wide cheekbones"
 ---
 
 "What haircut suits me?" is the question every barber hears, and most men ask it the wrong way round. They bring a photo of someone else and ask for that. The better way is to read your own face first. Four parts of it decide most of the answer: your forehead, your cheekbones, your jaw, and the back of your head. Check them in that order and the cut almost chooses itself.

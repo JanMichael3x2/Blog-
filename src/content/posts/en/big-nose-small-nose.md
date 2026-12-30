@@ -8,7 +8,7 @@ keywords:
   - "haircut for long nose"
   - "haircut for small nose"
   - "haircut for crooked nose"
-coverAlt: "A man seen in profile in the barber's chair, with height being built on top"
+coverAlt: "A man in profile in the barber's chair, the fringe falling forward over the forehead"
 ---
 
 No haircut changes the shape of a nose. But the hair around a face changes what the nose looks like next to it. That is why two men can get the same cut and only one of them looks right in it. This guide gives you the rule, a quick way to find your own case, and the words to use at the barber.

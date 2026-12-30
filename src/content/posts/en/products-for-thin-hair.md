@@ -8,7 +8,7 @@ keywords:
   - "matte clay for thin hair"
   - "hair fibres"
   - "texture powder men"
-coverAlt: "Four styling products lined up on a barbershop counter"
+coverAlt: "A tin of matte clay, a pot of texture powder and a bottle of sea-salt spray on a barbershop counter"
 ---
 
 A haircut sets the shape; a product decides whether thin hair shows the scalp or hides it. Most men with thin hair use the one product that makes it worse, a shiny gel, and skip the three that help. This guide is about those three, where each goes, and why.

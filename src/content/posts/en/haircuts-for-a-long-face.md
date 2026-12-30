@@ -8,7 +8,7 @@ keywords:
   - "hairstyle for long face men"
   - "haircut for oblong face men"
   - "haircut for narrow face men"
-coverAlt: "A man with a long face in the barber's chair, the barber keeping the top short"
+coverAlt: "A man with a long face and fuller sides, facing the barber's mirror"
 ---
 
 A long face is the face shape most often given the wrong haircut, because the most popular cuts of the last ten years, the quiff and the high fade, both make it longer. The fix is the opposite of what the trend says: less height, more width. Once you see why, the choice is easy. Our guide to [finding your face shape](/find-your-face-shape/) tells you how to measure; this one is for the men who measured and found a long one.

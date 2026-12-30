@@ -8,7 +8,7 @@ keywords:
   - "haircut for slim face men"
   - "haircut for sharp cheekbones"
   - "haircut for double chin"
-coverAlt: "A man in the barber's chair, the barber measuring the width of the face against the cut"
+coverAlt: "A man with sharp cheekbones and short faded sides in the barber's chair"
 ---
 
 Face shape is about the outline. This guide is about what fills it: how much the cheeks carry, whether the cheekbones show, and what the chin does. These change with weight, with age and with a beard, so a cut that suited you five years ago may not suit you now. The good news is that the rule is simple and the barber can apply it in one visit.
