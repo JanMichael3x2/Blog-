@@ -38,6 +38,16 @@ Itingala nang kaunti ang ulo at ilagay ang dalawang daliri sa itaas ng Adam's ap
 
 Ipagawa ang dalawa sa iisang punta hangga't kaya. Maitatakda ng barbero ang patilya nang minsanan, habang nasa harap niya ang gupit at ang balbas.
 
+## Mga tanong ng mga lalaki
+
+**Dapat bang kasinghaba ng buhok ang balbas?** Hindi kinakailangan, pero dapat balanse ang bigat. Ang maikli o naka-fade na gilid ay nangangailangan ng balbas na naka-fade sa patilya para walang lumabas na baitang; kaya ng mahabang buhok ang mas makapal na balbas. Ang dugtong sa patilya ang napapansin ng mga tao, hindi ang haba mismo.
+
+**Saan dapat ang linya ng balbas sa leeg?** Dalawang daliri sa itaas ng Adam's apple, na kumukurba paitaas patungo sa likod ng bawat tainga. Ahitin ang lahat sa ibaba nito. Ang linyang nasa mismong buto ng panga ay nagpapamukhang siksik ang balbas.
+
+**Paano ko aayusin ang matigas na linya sa pagitan ng fade at balbas?** Hilinging i-fade ang balbas paitaas sa gupit, para unti-unting magbago ang haba sa dalawang direksyon. Ilang minutong trabaho ito gamit ang trimmer, at pinakamadali kapag sabay ginawa ang buhok at balbas sa iisang pagpunta.
+
+**Dapat ko bang i-trim ang linya ng pisngi?** Tanging ang mga ligaw na buhok sa itaas ng natural na linya. Ang pagputol ng linya ng pisngi nang mas mababa ay nagpapamukhang manipis ang balbas, at ilang linggo bago ito tumubo muli.
+
 ## Sabihin ito sa upuan
 
 > "I-fade ang balbas papunta sa patilya, at ilagay ang neckline dalawang daliri sa itaas ng Adam's apple."

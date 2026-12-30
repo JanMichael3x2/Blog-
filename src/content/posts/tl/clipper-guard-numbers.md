@@ -41,3 +41,13 @@ Mas mukhang makapal sa number 2 ang makapal, maitim at tuwid na buhok kaysa sa m
 Unahin ang gilid, saka ang ibabaw: "Number 2 sa gilid, gunting sa ibabaw." Kung fade ang gusto mo, sabihin ang pinakamaikling number at kung gaano kataas ito aakyat.
 
 Hindi sigurado? Magpasimula sa isang number na mas mahaba. Puwede pang bawasan ng barbero, pero walang makakapagbalik ng naputol na.
+
+## Mga tanong ng mga lalaki
+
+**Ano ang number 2 na gupit?** Ang gilid na ginupit gamit ang number 2 na guard, na nag-iiwan ng mga 6 mm ng buhok. Maikli at malinis nang hindi nakikita ang balat, kaya ito ang pinakakaraniwang pinipili para sa gilid. Ang itaas ay karaniwang ginugupit ng gunting.
+
+**Ano ang ibig sabihin ng number 0?** Walang guard: ang hubad na talim, na nag-iiwan ng mas mababa pa sa isang milimetro. Hanggang dito bumababa ang skin fade sa ibaba. Sabihin ito nang malinaw, dahil ilang linggo bago muling tumubo ang 0.
+
+**Pareho ba ang mga number sa bawat barberya?** Halos. Karamihan sa mga brand ay may hakbang na mga 3 mm bawat number, pero bahagyang magkaiba ang eksaktong haba, at may mga barberong gumagamit ng kalahating number para sa blending. Kung mahalaga sa iyo, sabihin din ang haba sa milimetro.
+
+**Aling number ang dapat kong simulan?** Isang number na mas mahaba kaysa sa iniisip mo. Puwedeng magbawas pa ang barbero sa parehong pagpunta, pero walang makapagbabalik ng buhok.

@@ -44,6 +44,16 @@ Many men do. Go by two clues: which measurement is the largest, and whether your
 
 The rule is balance. A round face gains from height on top and shorter sides. A long face gains from some width at the sides and less height on top. A square jaw carries short, sharp cuts well. Each shape gets its own guide on this blog.
 
+## Questions men ask
+
+**Do I need an exact answer?** No. Most men sit between two shapes. Use the two clues that decide most haircuts: which measurement is the largest, and whether the jaw is rounded or angular.
+
+**Which haircut suits a round face?** Height on top and shorter sides. A fade or a taper at the sides with some length on top adds length to the face, and a side part or a quiff does the same. Avoid fullness at the sides, which adds width.
+
+**Which haircut suits a long face?** The opposite: some weight at the sides and less height on top. A medium length that covers the ears a little, or a fringe worn forward, shortens the face. A high fade with a tall quiff makes it longer.
+
+**Does a beard change my face shape?** It changes the outline the eye reads. A beard that is fuller at the chin lengthens a round face, and one kept short at the chin with fuller cheeks widens a long one. Tell the barber about both when you ask for a cut.
+
 ## Say it at the chair
 
 > "I think my face is round. What would you change to add some height?"

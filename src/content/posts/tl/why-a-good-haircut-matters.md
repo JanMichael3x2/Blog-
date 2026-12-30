@@ -37,6 +37,16 @@ Pinakamaganda ang gupit sa loob ng ilang linggo, saka lumalambot ang hugis. Ang 
 
 Sabihin sa barbero mo ang trabaho mo, kung paano ka manamit at kung gaano katagal mo inaayos ang buhok mo. Gumugupit ang mahusay na barbero para sa buhay na mayroon ka, at mas marami siyang nalalaman sa tatlong sagot na iyon kaysa sa isang litrato.
 
+## Mga tanong ng mga lalaki
+
+**Talaga bang binabago ng gupit kung paano ka nakikita ng mga tao?** Oo. Ang buhok mo ang frame ng mukha mo sa bawat usapan at litrato, at ang gupit na bagay sa iyo ay nababasa ng mga tao bilang gaan at kumpiyansa. Ang gupit na lumalaban sa mukha mo ay humihila ng tingin sa sarili nito.
+
+**Mas magandang gupit ba ang mahal na gupit?** Hindi sa sarili nito. Ang pinakamaayos na mga lalaki ay karaniwang ang mga bumabalik sa tamang oras, hindi ang mga pinakamalaki ang bayad. Ang magandang gupit mula sa barberong kilala ang buhok mo, na sinusunod ang iskedyul, ay mas mabuti kaysa sa mahal na gupit na tumubo na.
+
+**Paano ko malalaman kung bagay sa akin ang gupit ko?** Nakakalimutan mo ito. Kung sumisilip ka sa salamin, inaayos ito paulit-ulit o umiiwas sa kamera, may lumalaban sa iyo: ang hugis ng mukha, ang uri ng buhok o ang oras mo sa umaga.
+
+**Ano ang sasabihin ko sa bagong barbero?** Tatlong bagay: ang trabaho mo, kung paano ka manamit, at kung gaano katagal ka sa buhok mo sa umaga. Mas marami ang sinasabi ng mga sagot na iyon kaysa sa litrato, at ang litratong idinagdag ay nagtatapos ng lahat.
+
 ## Sabihin ito sa upuan
 
 > "Dalawang minuto lang ang inilalaan ko sa buhok ko tuwing umaga. Anong gupit ang babagay doon?"

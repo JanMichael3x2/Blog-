@@ -38,6 +38,16 @@ Curl pattern is one of two things to know. The other is the strand itself: fine,
 
 For the products themselves, see [Clay, wax, pomade or gel](/clay-wax-pomade-gel/).
 
+## Questions men ask
+
+**How do I know if my hair is wavy or curly?** Wash it, skip the product and let it dry on its own. A loose S shape is wavy; clear loops and spirals are curly; tight coils or zigzags are coily. Styled hair hides the answer.
+
+**Can my hair type change?** The pattern can shift with age and with some medicines, and it often looks different at different lengths: short curly hair can read as wavy. The thickness of the strand stays much the same.
+
+**Why does my curly hair end up shorter than I asked for?** Curls shrink as they dry. A barber who cuts your hair wet sees a length you will never wear. Tell him how you wear it dry, and ask for a little more length than you think.
+
+**Is fine hair the same as thinning hair?** No. Fine describes the strand, which some men simply have; thinning means fewer hairs than before. Fine hair that is not thinning just needs light products and a cut with some texture.
+
 ## Say it at the chair
 
 > "My hair is wavy and fine. Cut it for how it dries, not how it looks wet."

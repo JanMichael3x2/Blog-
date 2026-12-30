@@ -33,3 +33,13 @@ These are starting points. If you still like what you see in the mirror, you can
 Ask for a tidy-up of the neckline and around the ears between full haircuts. Those edges are the first thing people see. A lower fade also grows out more softly than a high one, because there is less contrast to lose.
 
 Does cutting your hair make it grow faster? No. Growth happens at the root, under the skin. A trim removes damaged ends, so the hair looks healthier, but the speed stays the same.
+
+## Questions men ask
+
+**How often should a man get a haircut?** It depends on how short the sides are. A skin fade looks sharp for one to two weeks, a fade or taper with some length for two to four, and a scissor cut for four to six. If you still like what you see in the mirror, you can wait.
+
+**Does cutting hair make it grow faster or thicker?** No. Growth happens at the root under the skin, and a trim cannot reach it. Hair looks fuller after a cut because the thin, damaged ends are gone, not because it grew faster.
+
+**How can I make a haircut last longer?** Ask for a slightly lower fade, which grows out more softly than a high one, and book a tidy-up of the neck and the ears between full haircuts. Those edges are the first thing people see.
+
+**Can I go too often?** Not for the hair: cutting does it no harm. The only cost is the visit itself, so a weekly tidy-up suits a man who wants a skin fade sharp all the time.

@@ -38,6 +38,16 @@ Isa lang ang kulot sa dalawang dapat mong malaman. Ang isa pa ay ang mismong hib
 
 Para sa mga product mismo, tingnan ang [Clay, wax, pomade o gel](/tl/clay-wax-pomade-gel/).
 
+## Mga tanong ng mga lalaki
+
+**Paano ko malalaman kung wavy o curly ang buhok ko?** Hugasan, huwag maglagay ng produkto at hayaang matuyo nang kusa. Ang maluwag na hugis S ay wavy; ang malinaw na mga ikot at spiral ay curly; ang masikip na mga coil o zigzag ay coily. Itinatago ng inayos na buhok ang sagot.
+
+**Puwede bang magbago ang uri ng buhok ko?** Puwedeng magbago ang pattern dahil sa edad at ilang gamot, at madalas itong magmukhang iba sa iba't ibang haba: ang maikling curly na buhok ay puwedeng magmukhang wavy. Halos hindi nagbabago ang kapal ng hibla.
+
+**Bakit mas maikli ang curly kong buhok kaysa sa hiningi ko?** Umuurong ang kulot habang natutuyo. Ang barberong gumugupit nang basa ay nakakakita ng habang hindi mo kailanman isusuot. Sabihin sa kanya kung paano mo ito isinusuot nang tuyo, at humingi ng kaunting dagdag na haba kaysa sa iniisip mo.
+
+**Pareho ba ang pinong buhok at nanininipis na buhok?** Hindi. Ang pino ay naglalarawan sa hibla, na simpleng taglay ng ilang lalaki; ang nanininipis ay nangangahulugang mas kaunting buhok kaysa dati. Ang pinong buhok na hindi nanininipis ay nangangailangan lang ng magagaang produkto at gupit na may kaunting texture.
+
 ## Sabihin ito sa upuan
 
 > "Maalon at pino ang buhok ko. Gupitin ito ayon sa hitsura kapag tuyo, hindi kapag basa."

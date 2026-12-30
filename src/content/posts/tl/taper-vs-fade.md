@@ -38,6 +38,16 @@ Pinagsasama ng pariralang ito ang dalawang salita, kaya iba-iba ang kahulugan ni
 
 Piliin ang taper kung gusto mo ng malinis na hugis na walang nakakapansing nagbabago. Piliin ang fade kung gusto mong bahagi ng ayos ang gilid at ayos lang sa iyong bumalik nang mas madalas. Tutulungan ka ng [Gaano kadalas dapat magpagupit?](/tl/how-often-to-get-a-haircut/) na kuwentahin ang pagitan.
 
+## Mga tanong ng mga lalaki
+
+**Alin ang mas maayos tumubo, taper o fade?** Taper. Nasa patilya at batok lang ang maikling bahagi, kaya maliit ang bagong tubo roon at halos hindi nagbabago ang natitirang gupit. Ang fade ay nagpapakita ng tubo sa buong gilid sa loob ng dalawang linggo.
+
+**Puwede pa ring maging malinis ang taper?** Oo. Ang taper na hanggang balat sa gilid ay nagbibigay ng malinaw na hugis nang walang malakas na contrast ng fade. Humingi ng low taper fade at sabihin kung gaano kaikli ang gilid.
+
+**Alin ang mas mabuti para sa opisina?** Puwede ang dalawa, pero ang taper ang mas tahimik na pagpili, at bagay ito sa mga klasikong gupit tulad ng side part. Ang low fade ang bersyon ng fade na bagay sa opisina.
+
+**Ano ang sasabihin ko kung hindi ako sigurado kung alin ang gusto ko?** Ilarawan ang resulta, hindi ang pangalan. Sabihin kung gusto mong halos natatakpan ang gilid o maikli paikot, at kung balat o number ang pinakamaikling punto. Ang barbero ang magbibigay ng pangalan.
+
 ## Sabihin ito sa upuan
 
 > "Taper lang sa patilya at batok, huwag hanggang balat."

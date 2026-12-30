@@ -38,6 +38,16 @@ The phrase joins both words, so it means different things to different barbers. 
 
 Choose a taper if you want a neat outline that nobody notices changing. Choose a fade if you want the sides to be part of the style and you are happy to visit more often. [How often should you get a haircut?](/how-often-to-get-a-haircut/) helps you work out the gap.
 
+## Questions men ask
+
+**Which grows out better, a taper or a fade?** A taper. The short work sits only at the sideburns and the neckline, so the regrowth there is small and the rest of the haircut barely changes. A fade shows its growth across the whole side within a couple of weeks.
+
+**Can a taper still look sharp?** Yes. A taper taken down to the skin at the edges gives a crisp outline without the strong contrast of a fade. Ask for a low taper fade and say how short the edge should go.
+
+**Which is better for an office?** Both can be, but a taper is the quieter choice, and it suits classic cuts such as a side part. A low fade is the office-friendly version of a fade.
+
+**What should I say if I am not sure which I want?** Describe the result, not the name. Say whether you want the sides mostly covered or taken short all round, and whether the shortest point should be skin or a number. Your barber will name it for you.
+
 ## Say it at the chair
 
 > "A taper at the sideburns and neckline only, not down to the skin."

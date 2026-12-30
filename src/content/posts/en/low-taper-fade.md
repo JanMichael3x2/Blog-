@@ -49,6 +49,16 @@ Give your barber three details.
 
 A photo taken from the side helps.
 
+## Questions men ask
+
+**Is a low taper fade good for an office?** Yes. The sides keep their length and only the edges change, so it reads as a neat haircut rather than a statement. It is the safest first step if you have never had a fade.
+
+**Low taper fade or low fade: which grows out better?** The low taper fade. Only the sideburns and the neckline were cut short, so the regrowth stays at the edges. A low fade grows out across the whole lower side and shows sooner.
+
+**Does a low taper fade work with curly hair?** Well. The sides keep enough length for the curl to form, and the clean edges stop the outline from looking untidy. Ask the barber to cut the top for how it dries.
+
+**How do I ask for it?** Three details: where (the sideburns and the neckline only), how short at the edge (skin or a guard number), and what happens on top. A photo from the side helps.
+
 ## Say it at the chair
 
 > "A low taper at the sideburns and the neckline, down to the skin at the edge, and leave the sides as they are."

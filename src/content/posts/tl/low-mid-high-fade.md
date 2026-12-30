@@ -33,3 +33,13 @@ Umaakyat ang maikling bahagi malapit sa itaas na kanto ng ulo. Ang ibabaw na ang
 **Ano ang mangyayari sa ibabaw?** Sabihin sa barbero kung paano mo inaayos ang buhok mo sa karaniwang umaga. Dapat magtapos ang fade kung saan nagsisimula ang ayos na iyon.
 
 Nakakatulong ang litrato, lalo na kung kuha mula sa gilid. Pumili ng taong kahawig ng buhok mo sa kapal at kulot.
+
+## Mga tanong ng mga lalaki
+
+**Aling fade ang bagay sa unang beses?** Low o mid fade. Pareho nilang pinapanatili ang karamihan ng gilid, kaya banayad ang pagbabago mula sa huling gupit mo, at puwedeng itaas ang alinman sa susunod. Mas malaking desisyon ang high fade.
+
+**Bagay ba ang fade sa manipis o umuurong na buhok?** Karaniwang bagay ang low o mid fade, dahil nananatili ang takip sa gilid at napupunta ang mata sa itaas. Mas maraming anit ang nalalantad sa high fade at lumalabas ang manipis na bahagi. Panatilihing bahagyang mas mahaba ang itaas kaysa sa gilid para mapanatili ang balanse.
+
+**Gaano kadalas kailangang gupitin ang fade?** Kapag mas maikli ang ibaba, mas maagang nahahalata. Ang skin fade ay malinis nang isa hanggang dalawang linggo; ang fade na humihinto sa isang number ay dalawa hanggang apat. Ang paglilinis ng gilid sa pagitan ng mga buong gupit ay nagpapatagal nito.
+
+**Pareho ba ang skin fade at high fade?** Hindi. Ang skin ay nagsasabi kung gaano kaikli ang ibaba; ang high ay kung gaano kataas ang pag-akyat. Puwedeng low at hanggang balat ang fade, o high at humihinto sa number 1, kaya sabihin ang dalawang salita sa barbero.

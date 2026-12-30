@@ -33,6 +33,16 @@ Clay, wax, pomade, gel: brands use these names loosely, so judge a hair product 
 
 Start with an amount the size of a fingertip. Rub it between your palms until it disappears, then work it in from the back of the head forward, and from the roots to the ends. Add more only if you need it. Too much product is the usual reason a style looks greasy.
 
+## Questions men ask
+
+**Which product is best for fine or thin hair?** A matte clay, used sparingly. It adds grip and the look of thickness without the shine that shows the scalp. Heavy, oily products weigh fine hair down and make it look thinner.
+
+**Which product gives a natural look with no shine?** Clay. Most waxes add a little shine, pomade adds more, and gel always looks wet. If clay feels too strong, use less of it rather than switching product.
+
+**Why does my hair look greasy after styling?** Almost always too much product. Start with a fingertip amount, rub it between your palms until it disappears, and work it in from the back forward. Add more only if a piece will not sit.
+
+**Should I put product on wet or dry hair?** Clay and wax work best on dry or barely damp hair, where the hold is strongest. Pomade and gel spread more evenly on damp hair and suit combed styles. Either way, towel-dry first: dripping hair dilutes everything.
+
 ## Say it at the chair
 
 > "What did you just use, and how much of it?"

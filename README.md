@@ -36,6 +36,7 @@ Write the post here.
 ```
 
 - The file name becomes the address: `/textured-crop/`, `/ar/textured-crop/`, `/hi/textured-crop/`.
+- Every post ends with a short FAQ, "Questions men ask" (the heading in the post's language, as in the other posts of that language): three or four questions a reader really has, each as a bold line ending in a question mark with its answer in the same paragraph, placed before "Say it at the chair" when the post has one. The page turns them into `FAQPage` data for search engines by itself.
 - `section` is one of `face`, `cut`, `styling`, `life`, `beard`, `care`, `chair`.
 - `art` picks the drawing: `fades`, `guards`, `growth`, `faces`, `taper`, `products`, `beard`, `types`, or `plain`. The drawings are made by `npm run art`.
 - `photo` names an entry in `src/data/photos.json`: `{ "file": "/photos/name.jpg", "mid": "/photos/name-960.jpg", "thumb": "/photos/name-640.jpg", "width": 1600, "height": 900 }`, with the three files in `public/photos/`. While an entry is `null` the drawing is the cover.
@@ -57,7 +58,7 @@ The posts of the feature series (queue lines 20 to 36, one feature of the face e
 
 ## Search engines
 
-Every page carries its own search title and description, a link to the same page in each other language (`hreflang`), article data for Google (`BlogPosting` and breadcrumbs), share-preview tags, and a place in the sitemap. They are built from the post's header lines, so writing those lines well is the whole job:
+Every page carries its own search title and description, a link to the same page in each other language (`hreflang`), article data for Google (`BlogPosting`, breadcrumbs, and the post's FAQ as `FAQPage`, read from the bold questions under "Questions men ask"), share-preview tags, and a place in the sitemap. They are built from the post's header lines, so writing those lines well is the whole job:
 
 - Put the main search phrase first in `seoTitle`, and once in `description` and in the opening lines of the post.
 - Use the other `keywords` in the section headings where they fit naturally.

@@ -39,6 +39,16 @@ Tilt your head back a little and place two fingers above your Adam's apple. The 
 
 Have both done in the same visit when you can. The barber can then set the sideburns once, with the haircut and the beard in front of him.
 
+## Questions men ask
+
+**Should the beard be the same length as the hair?** Not necessarily, but the weights should balance. Short or faded sides want a beard faded at the sideburns so no step shows; longer hair carries a fuller beard. The join at the sideburns is what people notice, not the lengths themselves.
+
+**Where should the beard neckline be?** Two fingers above the Adam's apple, curving up towards the back of each ear. Shave everything below it. A line set on the jawbone itself makes the beard look pinched.
+
+**How do I fix a hard line between the fade and the beard?** Ask for the beard to be faded up into the haircut, so the length changes gradually in both directions. It is a few minutes' work with a trimmer, and it is easiest when hair and beard are done in the same visit.
+
+**Should I trim the cheek line?** Only the stray hairs above the natural line. Cutting the cheek line lower makes the beard look thin, and it takes weeks to grow back.
+
 ## Say it at the chair
 
 > "Fade the beard into the sideburns, and set the neckline two fingers above the Adam's apple."

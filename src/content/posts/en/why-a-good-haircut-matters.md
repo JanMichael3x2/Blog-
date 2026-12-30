@@ -37,6 +37,16 @@ A haircut looks its best for a few weeks, then the shape softens. The men who al
 
 Tell your barber about your work, how you dress and how long you spend on your hair. A good barber cuts for the life you have, and those three answers tell him more than a photo.
 
+## Questions men ask
+
+**Does a haircut really change how people see you?** Yes. Your hair frames your face in every conversation and photo, and people read a cut that suits you as ease and confidence. A cut that fights your face draws the eye to itself.
+
+**Is an expensive haircut a better haircut?** Not on its own. The best-groomed men are usually the ones who go back on time, not the ones who pay the most. A good cut from a barber who knows your hair, kept on schedule, beats a costly cut that has grown out.
+
+**How do I know if my haircut suits me?** You forget about it. If you check mirrors, push it back into place or avoid the camera, something is working against you: the face shape, the hair type or the time you have in the morning.
+
+**What should I tell a new barber?** Three things: your work, how you dress, and how long you spend on your hair in the morning. Those answers tell him more than a photo, and a photo on top of them settles the rest.
+
 ## Say it at the chair
 
 > "I spend two minutes on my hair in the morning. What cut works with that?"

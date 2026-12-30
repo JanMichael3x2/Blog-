@@ -41,3 +41,13 @@ Thick, dark, straight hair looks fuller at a 2 than fine or light hair does. Str
 Give the sides first, then the top: "Number 2 on the sides, scissors on top." If you want a fade, give the shortest number and say how high it should go.
 
 Not sure? Ask to start one number longer. Your barber can always take more off, and nobody can put it back.
+
+## Questions men ask
+
+**What is a number 2 haircut?** The sides cut with the number 2 guard, which leaves about 6 mm of hair. It is short and neat without showing skin, which is why it is the most common choice for the sides. The top is usually cut with scissors.
+
+**What does number 0 mean?** No guard at all: the bare blade, which leaves well under a millimetre. A skin fade goes down to this at the bottom. Say it clearly, because a 0 takes weeks to grow back.
+
+**Are the numbers the same in every barbershop?** Nearly. Most brands use steps of about 3 mm per number, but the exact lengths differ a little, and some barbers use half numbers for blending. If it matters to you, give the length in millimetres as well.
+
+**Which number should I start with?** One number longer than you think. Your barber can always take more off in the same visit, and nobody can put hair back.

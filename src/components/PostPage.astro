@@ -26,6 +26,10 @@ const full = (path: string) => new URL(path, Astro.site).href;
 const here = full(urlOf(post));
 const image = photo?.file ?? '/og.jpg';
 const searchTitle = withBlogName(post.data.seoTitle ?? post.data.title);
+// The post's FAQ ("Questions men ask"): each question is a bold line ending in a question mark, its answer in the same
+// paragraph. Search engines get them as FAQ data; the words are the post's own, with links and emphasis stripped.
+const plain = (md: string) => md.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/\*\*/g, '').replace(/<[^>]+>/g, '').trim();
+const faq = [...(post.body ?? '').matchAll(/^\*\*([^*\n]+[?？؟])\*\*[ \t]+(.+)$/gm)].map(([, q, a]) => ({ q: plain(q), a: plain(a) }));
 const schema = [
   {
     '@context': 'https://schema.org', '@type': 'BlogPosting', '@id': here + '#post', mainEntityOfPage: here, url: here,
@@ -43,6 +47,10 @@ const schema = [
       { '@type': 'ListItem', position: 2, name: post.data.title, item: here },
     ],
   },
+  ...(faq.length ? [{
+    '@context': 'https://schema.org', '@type': 'FAQPage', '@id': here + '#faq', inLanguage: info.tag,
+    mainEntity: faq.map(({ q, a }) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+  }] : []),
 ];
 ---
 <Base lang={lang} title={searchTitle} description={post.data.description} twins={await twinsOf(slugOf(post))} image={image} type="article" schema={schema}>

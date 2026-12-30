@@ -33,3 +33,13 @@ The short section climbs close to the top corner of the head. The top becomes th
 **What happens on top?** Tell your barber how you wear it on a normal morning. The fade should end where that style begins.
 
 A photo helps, especially one from the side. Pick someone whose hair is similar to yours in thickness and curl.
+
+## Questions men ask
+
+**Which fade suits a first-timer?** A low or a mid fade. Both keep most of the side, so the change from your last haircut is gentle, and either can be taken higher next time. A high fade is a bigger commitment.
+
+**Does a fade work with thin or receding hair?** A low or a mid fade usually does, because it keeps cover on the sides and draws the eye to the top. A high fade exposes more scalp and shows thin patches. Keep the top a little longer than the sides to hold the balance.
+
+**How often does a fade need cutting?** The shorter the bottom, the sooner it shows. A skin fade looks sharp for one to two weeks; a fade that stops at a number lasts two to four. A tidy-up of the edges between full cuts stretches it.
+
+**Is a skin fade the same as a high fade?** No. Skin says how short the bottom goes; high says how far up it climbs. A fade can be low and down to the skin, or high and stop at a number 1, so say both words to your barber.

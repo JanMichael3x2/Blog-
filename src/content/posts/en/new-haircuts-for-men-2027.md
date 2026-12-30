@@ -47,6 +47,16 @@ One clipper length all over, or nearly. There is nothing to style. You choose th
 
 A name in a search box is not a reason to wear a cut. Your hair and your face decide what works. Start with [your hair type](/know-your-hair-type/) and [your face shape](/find-your-face-shape/). Then bring a photo and tell your barber three things: the name of the cut, how short the sides go, and how you wear the top.
 
+## Questions men ask
+
+**What is the most popular haircut for men right now?** Fades, under several names: low fade, mid fade, skin fade and low taper fade all kept coming back in Google's suggestions for the UAE. The top varies; the short, blended sides are the common thread.
+
+**Which of these haircuts is easiest to keep?** The buzz cut, with nothing to style. A low taper fade comes next, because only the edges grow out. A skin fade and a mid fade need a visit every one to two weeks to stay sharp.
+
+**Can I ask for a haircut by name only?** You can, but add three things, because the names mean different things to different barbers: how short the sides go, how high the fade climbs, and how you wear the top. A photo from the side settles the rest.
+
+**Do these haircuts suit every face?** No. A name in a search box is not a reason to wear a cut. Height on top suits a round face, a fringe helps a high forehead, and a high fade suits a strong jaw more than a long face. Start with your face shape and your hair type.
+
 ## Say it at the chair
 
 > "A low fade down to the skin, and a textured fringe on top that I can wear forward."

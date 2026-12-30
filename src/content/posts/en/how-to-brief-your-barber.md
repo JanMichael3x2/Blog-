@@ -37,6 +37,16 @@ Tell him how you style your hair on a normal morning, which products you use and
 
 Repeat the plan back in one sentence and ask whether it will work with your hair. If he suggests a change, listen. He can see the back of your head, and you cannot.
 
+## Questions men ask
+
+**Is it rude to show my barber a photo?** No. Barbers prefer it. A photo settles length, shape and the sides at once. Choose someone whose hair is like yours in thickness and curl, or the result will not match.
+
+**What if I don't know the names of haircuts?** You don't need them. Say how short the sides should be as a guard number, how much to take off the top in centimetres, and how you wear it in the morning. The barber will name the cut.
+
+**What should I do if the haircut is going wrong?** Say so while he is cutting, politely and early. A barber can change course halfway; nobody can put hair back once the clippers have passed.
+
+**Should I say something about the neckline?** Yes, because it is the first place regrowth shows. A tapered or natural neckline grows out softly; a squared one looks sharp on the day and untidy two weeks later.
+
 ## Say it at the chair
 
 > "Number 2 on the sides with a low taper, two centimetres off the top, and leave the neckline natural."

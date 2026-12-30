@@ -49,6 +49,16 @@ Sabihin sa barbero ang tatlong detalye.
 
 Nakakatulong ang litratong kuha mula sa gilid.
 
+## Mga tanong ng mga lalaki
+
+**Bagay ba ang low taper fade sa opisina?** Oo. Nananatili ang haba ng gilid at tanging ang mga gilid lang ang nagbabago, kaya nababasa itong malinis na gupit sa halip na pahayag. Ito ang pinakaligtas na unang hakbang kung hindi ka pa nagpa-fade.
+
+**Low taper fade o low fade: alin ang mas maayos tumubo?** Ang low taper fade. Tanging ang patilya at batok ang pinaikli, kaya nananatili sa gilid ang bagong tubo. Ang low fade ay tumutubo sa buong ibabang gilid at mas maagang nahahalata.
+
+**Bagay ba ang low taper fade sa curly na buhok?** Oo, bagay. Nananatili sa gilid ang sapat na haba para mabuo ang kulot, at pinipigilan ng malinis na gilid na magmukhang magulo ang hugis. Hilingin sa barbero na gupitin ang itaas ayon sa pagkatuyo nito.
+
+**Paano ko ito hihingin?** Tatlong detalye: saan (patilya at batok lang), gaano kaikli sa gilid (balat o guard number), at ano ang mangyayari sa itaas. Nakakatulong ang litrato mula sa gilid.
+
 ## Sabihin ito sa upuan
 
 > "Low taper sa patilya at batok, hanggang balat sa pinakaibaba, at huwag galawin ang gilid."

@@ -44,6 +44,16 @@ Marami ang ganoon. Dalawang palatandaan ang sundin: aling sukat ang pinakamalaki
 
 Balanse ang panuntunan. Nakikinabang ang bilog na mukha sa taas sa ibabaw at mas maikling gilid. Nakikinabang ang mahabang mukha sa kaunting lapad sa gilid at mas mababang ibabaw. Bagay sa kuwadradong panga ang maikli at matalas na gupit. May sariling gabay ang bawat hugis sa blog na ito.
 
+## Mga tanong ng mga lalaki
+
+**Kailangan ko ba ng eksaktong sagot?** Hindi. Karamihan sa mga lalaki ay nasa pagitan ng dalawang hugis. Gamitin ang dalawang palatandaang nagpapasya sa karamihan ng gupit: aling sukat ang pinakamalaki, at kung bilugan o may sulok ang panga.
+
+**Anong gupit ang bagay sa bilog na mukha?** Taas sa itaas at mas maikling gilid. Ang fade o taper sa gilid na may kaunting haba sa itaas ay nagpapahaba ng mukha, at gayon din ang side part o quiff. Iwasan ang kapal sa gilid, dahil nagdaragdag iyon ng lapad.
+
+**Anong gupit ang bagay sa mahabang mukha?** Ang kabaligtaran: kaunting bigat sa gilid at mas kaunting taas sa itaas. Ang katamtamang haba na bahagyang tumatakip sa tainga, o bangs na pinapaharap, ay nagpapaikli ng mukha. Ang high fade na may matangkad na quiff ay nagpapahaba pa.
+
+**Nababago ba ng balbas ang hugis ng mukha ko?** Binabago nito ang hugis na nababasa ng mata. Ang balbas na mas makapal sa baba ay nagpapahaba ng bilog na mukha, at ang maikli sa baba na mas makapal sa pisngi ay nagpapalapad ng mahabang mukha. Sabihin sa barbero ang dalawa kapag humihingi ng gupit.
+
 ## Sabihin ito sa upuan
 
 > "Sa tingin ko bilog ang mukha ko. Ano ang babaguhin mo para magkaroon ng kaunting taas?"

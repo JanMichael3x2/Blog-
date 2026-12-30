@@ -46,6 +46,16 @@ Iisang haba ng clipper sa buong ulo, o halos ganoon. Walang aayusin. Pinipili an
 
 Hindi dahilan ang pangalan sa search box para piliin ang isang gupit. Ang buhok at mukha mo ang nagpapasya kung ano ang bagay. Magsimula sa [uri ng buhok mo](/tl/know-your-hair-type/) at sa [hugis ng mukha mo](/tl/find-your-face-shape/). Pagkatapos, magdala ng litrato at sabihin sa barbero ang tatlong bagay: ang pangalan ng gupit, kung gaano kaikli ang gilid, at kung paano mo inaayos ang ibabaw.
 
+## Mga tanong ng mga lalaki
+
+**Ano ang pinakasikat na gupit ng mga lalaki ngayon?** Fade, sa ilang pangalan: low fade, mid fade, skin fade at low taper fade ang paulit-ulit na lumabas sa mga suhestiyon ng Google para sa UAE. Iba-iba ang itaas; ang maikli at naka-blend na gilid ang pagkakatulad.
+
+**Alin sa mga gupit na ito ang pinakamadaling alagaan?** Ang buzz cut, na walang aayusin. Sumunod ang low taper fade, dahil ang mga gilid lang ang tumutubo. Ang skin fade at mid fade ay nangangailangan ng pagpunta bawat isa hanggang dalawang linggo para manatiling malinis.
+
+**Puwede ba akong humingi ng gupit sa pangalan lang?** Puwede, pero magdagdag ng tatlong bagay, dahil magkakaiba ang ibig sabihin ng mga pangalan sa iba't ibang barbero: gaano kaikli ang gilid, gaano kataas ang fade, at kung paano mo isinusuot ang itaas. Ang litrato mula sa gilid ang magtatapos ng lahat.
+
+**Bagay ba ang mga gupit na ito sa bawat mukha?** Hindi. Ang pangalan sa search box ay hindi dahilan para isuot ang gupit. Ang taas sa itaas ay bagay sa bilog na mukha, nakakatulong ang bangs sa mataas na noo, at mas bagay ang high fade sa matibay na panga kaysa sa mahabang mukha. Magsimula sa hugis ng mukha mo at uri ng buhok mo.
+
 ## Sabihin ito sa upuan
 
 > "Low fade hanggang balat, at textured fringe sa ibabaw na puwede kong ipaharap."

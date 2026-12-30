@@ -32,6 +32,16 @@ Clay, wax, pomade, gel: maluwag ang gamit ng mga brand sa mga pangalang ito, kay
 
 Magsimula sa kasinlaki ng dulo ng daliri. Kuskusin sa pagitan ng mga palad hanggang mawala, saka ipahid mula sa likod ng ulo paharap, at mula ugat hanggang dulo. Magdagdag lang kung kailangan. Sobrang product ang karaniwang dahilan kung bakit mukhang malangis ang ayos.
 
+## Mga tanong ng mga lalaki
+
+**Aling produkto ang pinakamainam sa pino o manipis na buhok?** Matte clay, na kaunti lang ang gamit. Nagbibigay ito ng hawak at itsura ng kapal nang walang kinang na nagpapakita ng anit. Ang mabibigat at mamantikang produkto ay nagpapabigat sa pinong buhok at nagpapamukhang mas manipis.
+
+**Aling produkto ang nagbibigay ng natural na itsura nang walang kinang?** Clay. Karamihan sa wax ay may kaunting kinang, mas marami ang pomade, at laging basa ang itsura ng gel. Kung masyadong matigas ang clay, bawasan ang dami sa halip na magpalit ng produkto.
+
+**Bakit mukhang mamantika ang buhok ko pagkatapos mag-ayos?** Halos palaging sobra ang produkto. Magsimula sa dami na kasinlaki ng dulo ng daliri, kuskusin sa mga palad hanggang mawala, at ipahid mula likod paharap. Magdagdag lang kung may bahaging ayaw pumuwesto.
+
+**Sa basa o tuyong buhok ko ilalagay ang produkto?** Pinakamahusay ang clay at wax sa tuyo o bahagyang mamasa-masang buhok, kung saan pinakamalakas ang hawak. Mas pantay kumalat ang pomade at gel sa mamasa-masang buhok at bagay sa mga sinusuklay na ayos. Sa alinman, patuyuin muna ng tuwalya: ang tumutulong buhok ay nagpapalabnaw ng lahat.
+
 ## Sabihin ito sa upuan
 
 > "Ano 'yung ginamit mo ngayon, at gaano karami?"

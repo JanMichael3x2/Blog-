@@ -37,6 +37,16 @@ Sabihin sa kanya kung paano mo inaayos ang buhok mo sa karaniwang umaga, aling p
 
 Ulitin ang plano sa isang pangungusap at itanong kung gagana ito sa buhok mo. Kung may imungkahi siyang pagbabago, makinig. Nakikita niya ang likod ng ulo mo, ikaw hindi.
 
+## Mga tanong ng mga lalaki
+
+**Bastos bang magpakita ng litrato sa barbero?** Hindi. Mas gusto ito ng mga barbero. Ang litrato ang nagtatakda ng haba, hugis at gilid nang sabay-sabay. Pumili ng taong may buhok na katulad ng sa iyo sa kapal at kulot, kung hindi ay hindi magtutugma ang resulta.
+
+**Paano kung hindi ko alam ang mga pangalan ng gupit?** Hindi mo kailangan. Sabihin kung gaano kaikli ang gilid bilang guard number, kung ilang sentimetro ang babawasin sa itaas, at kung paano mo ito isinusuot sa umaga. Ang barbero ang magbibigay ng pangalan sa gupit.
+
+**Ano ang gagawin ko kung mali ang takbo ng gupit?** Sabihin habang gumugupit siya, magalang at maaga. Puwedeng magbago ng direksyon ang barbero sa kalagitnaan; walang makapagbabalik ng buhok kapag dumaan na ang clipper.
+
+**Dapat ba akong magsabi tungkol sa batok?** Oo, dahil doon unang nahahalata ang bagong tubo. Ang naka-taper o natural na linya sa batok ay malumanay tumubo; ang parisukat ay malinis sa araw na iyon at magulo pagkalipas ng dalawang linggo.
+
 ## Sabihin ito sa upuan
 
 > "Number 2 sa gilid na may low taper, bawas na dalawang sentimetro sa ibabaw, at natural lang ang batok."
