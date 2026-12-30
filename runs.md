@@ -31,3 +31,4 @@
 - 2026-12-30 07:08 | OK approval sent: know-your-hair-type
 - 2026-12-30 09:07 | OK approval: know-your-hair-type, no answer
 - 2026-12-30 09:45 | OK published No. 9 know-your-hair-type; waiting 3; wrote new-haircuts-for-men-2027
+- 2026-12-30 11:31 | OK already out today; build, check and push access fine; waiting 3
