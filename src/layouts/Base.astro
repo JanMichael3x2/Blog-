@@ -45,7 +45,7 @@ interface Props {
   /** Structured data for search engines */
   schema?: object[];
 }
-const { lang, title, description, twins, image = '/og.png', type = 'website', noindex = false, front = false, schema = [] } = Astro.props;
+const { lang, title, description, twins, image = '/og.jpg', type = 'website', noindex = false, front = false, schema = [] } = Astro.props;
 const t = text[lang];
 const info = langInfo(lang);
 const full = (path: string) => new URL(path, Astro.site).href;

@@ -24,7 +24,7 @@ const next = mine[at - 1] ?? mine[at + 1];
 const more = mine.filter((p) => p.id !== post.id && p.id !== next?.id).slice(0, 3);
 const full = (path: string) => new URL(path, Astro.site).href;
 const here = full(urlOf(post));
-const image = photo?.file ?? '/og.png';
+const image = photo?.file ?? '/og.jpg';
 const searchTitle = withBlogName(post.data.seoTitle ?? post.data.title);
 const schema = [
   {
