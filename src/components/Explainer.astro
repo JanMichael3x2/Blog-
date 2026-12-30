@@ -22,7 +22,7 @@ const scenes = scenesOf(slugOf(post), langOf(post));
             loading={i === 0 ? 'eager' : 'lazy'} decoding="async"
           />
           {s.cue && s.at && (
-            <svg class={`cue ${s.cue}`} viewBox="0 0 100 100" style={`--x:${s.at[0]};--y:${s.at[1]}`} aria-hidden="true">
+            <svg class={`cue ${s.cue}`} viewBox="0 0 100 100" style={`--x:${s.at[0]};--y:${s.at[1]}${s.size ? `;--s:${s.size}` : ''}`} aria-hidden="true">
               <path d={shapes[s.cue]} />
             </svg>
           )}

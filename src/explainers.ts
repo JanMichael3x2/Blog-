@@ -6,7 +6,7 @@ import explainers from './data/explain.json';
 import { text, type Lang } from './site';
 
 export type Cue = 'up' | 'down' | 'forward' | 'back' | 'tick' | 'cross' | 'oval' | 'round' | 'square' | 'oblong' | 'heart' | 'diamond' | 'triangle';
-interface Scene { frame: string; cue?: Cue; at?: [number, number] }
+interface Scene { frame: string; cue?: Cue; at?: [number, number]; size?: number }
 interface One { frames: string; scenes: Scene[] }
 export interface Shown extends Scene { headline: string; advice: string; src: string }
 type Lines = Record<string, [string, string][]>;

@@ -2,13 +2,13 @@
   "find-your-face-shape": {
     "frames": "02-shape",
     "scenes": [
-      {"frame": "1-oval", "cue": "oval", "at": [42, 15]},
-      {"frame": "2-round", "cue": "round", "at": [42, 15]},
-      {"frame": "3-square", "cue": "square", "at": [42, 15]},
-      {"frame": "4-oblong", "cue": "oblong", "at": [42, 15]},
-      {"frame": "5-heart", "cue": "heart", "at": [42, 15]},
-      {"frame": "6-diamond", "cue": "diamond", "at": [42, 15]},
-      {"frame": "7-triangle", "cue": "triangle", "at": [42, 15]}
+      {"frame": "1-oval"},
+      {"frame": "2-round"},
+      {"frame": "3-square"},
+      {"frame": "4-oblong"},
+      {"frame": "5-heart"},
+      {"frame": "6-diamond"},
+      {"frame": "7-triangle"}
     ]
   },
   "what-haircut-suits-me": {

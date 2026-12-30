@@ -209,7 +209,7 @@ p { margin: 0; }
 .explain .step { font-family: var(--site-font); font-size: 12px; font-size: 1.7cqi; letter-spacing: 0.14em; color: var(--muted); }
 .explain .head { display: block; font-family: var(--head); font-weight: var(--w-head); line-height: var(--lh-head); letter-spacing: var(--track-head); color: var(--ink); font-size: 30px; font-size: calc(4.8cqi * var(--hs)); text-wrap: balance; }
 .explain .say { display: block; line-height: calc(var(--lh) * 0.88); color: var(--text); font-size: 16px; font-size: calc(2.25cqi * var(--bump)); text-wrap: pretty; }
-.explain .cue { position: absolute; left: calc(var(--x) * 1%); top: calc(var(--y) * 1%); width: 11%; height: auto; aspect-ratio: 1; transform: translate(-50%, -50%); overflow: visible; }
+.explain .cue { position: absolute; left: calc(var(--x) * 1%); top: calc(var(--y) * 1%); width: calc(var(--s, 11) * 1%); height: auto; aspect-ratio: 1; transform: translate(-50%, -50%); overflow: visible; }
 .explain .cue path { fill: none; stroke: var(--ink); stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 300; stroke-dashoffset: 300; }
 .explain .scene.on .cue path { animation: explain-draw 0.6s 0.35s ease-out forwards; }
 .explain .scene.on figcaption > * { animation: explain-rise 0.55s ease-out both; }
@@ -229,7 +229,7 @@ p { margin: 0; }
   .explain .step { font-size: 12px; }
   .explain .head { font-size: calc(22px * var(--hs)); }
   .explain .say { font-size: calc(15px * var(--bump)); }
-  .explain .cue { left: calc(var(--x) * 4% / 3); width: 15%; }
+  .explain .cue { left: calc(var(--x) * 4% / 3); width: calc(var(--s, 11) * 4% / 3); }
 }
 @media (prefers-reduced-motion: reduce) {
   .explain .scene, .explain .scene.on { transition: none; }
