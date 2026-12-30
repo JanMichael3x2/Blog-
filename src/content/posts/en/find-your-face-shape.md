@@ -8,7 +8,7 @@ keywords:
   - "best haircut for face shape"
   - "what is my face shape"
   - "haircut for round face men"
-coverAlt: "A man checks his haircut in a barbershop mirror"
+coverAlt: "A man facing the camera in the barber's chair"
 ---
 
 The best haircut for you depends on the face it frames. A cut adds height in one place and width in another, so the first step is to know your face shape and what you are balancing. You need a mirror, a soft tape measure and two minutes.

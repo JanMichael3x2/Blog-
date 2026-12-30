@@ -71,8 +71,9 @@ export type Art = 'fades' | 'guards' | 'growth' | 'faces' | 'taper' | 'products'
 export interface Meta { date: string; art: Art; section: Section; photo?: string; draft?: boolean; hold?: string }
 export const meta = postData as Record<string, Meta>;
 
-/** A stock or salon photo. Edit in src/data/photos.json; null = no photo yet, the drawing is used. */
-export interface Photo { file: string; mid?: string; thumb?: string; width: number; height: number; by?: string; source?: string; url?: string }
+/** A cover photo: painted by tools/paint.py, or one of the explainer frames ("frame", made by tools/frames.py --covers;
+ *  "focus" says which side the man stands on). Edit in src/data/photos.json; null = no photo yet, the drawing is used. */
+export interface Photo { file: string; mid?: string; thumb?: string; width: number; height: number; by?: string; source?: string; url?: string; frame?: string; flip?: boolean; focus?: 'left' | 'right' }
 const photos = photoData as Record<string, Photo | null>;
 
 export const home = (lang: Lang) => (lang === 'en' ? '/' : `/${lang}/`);

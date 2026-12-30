@@ -24,8 +24,11 @@
     "file": "/photos/face-shape.jpg",
     "thumb": "/photos/face-shape-640.jpg",
     "width": 1600,
-    "height": 900,
-    "mid": "/photos/face-shape-960.jpg"
+    "height": 800,
+    "mid": "/photos/face-shape-960.jpg",
+    "frame": "00-usual-front",
+    "flip": true,
+    "focus": "right"
   },
   "taper": {
     "file": "/photos/taper.jpg",
@@ -81,118 +84,135 @@
     "thumb": "/photos/big-nose-640.jpg",
     "width": 1600,
     "height": 800,
-    "mid": "/photos/big-nose-960.jpg"
+    "mid": "/photos/big-nose-960.jpg",
+    "frame": "28-nose-3-long-fringe"
   },
   "what-haircut-suits-me": {
     "file": "/photos/what-haircut-suits-me.jpg",
     "thumb": "/photos/what-haircut-suits-me-640.jpg",
     "width": 1600,
     "height": 800,
-    "mid": "/photos/what-haircut-suits-me-960.jpg"
+    "mid": "/photos/what-haircut-suits-me-960.jpg",
+    "frame": "20-check-2-wide-cheekbones"
   },
   "beard-for-shaved-head": {
     "file": "/photos/beard-for-shaved-head.jpg",
     "thumb": "/photos/beard-for-shaved-head-640.jpg",
     "width": 1600,
     "height": 800,
-    "mid": "/photos/beard-for-shaved-head-960.jpg"
+    "mid": "/photos/beard-for-shaved-head-960.jpg",
+    "frame": "21-beard-4-sharp-jaw"
   },
   "big-forehead-high-hairline": {
     "file": "/photos/big-forehead-high-hairline.jpg",
     "thumb": "/photos/big-forehead-high-hairline-640.jpg",
     "width": 1600,
     "height": 800,
-    "mid": "/photos/big-forehead-high-hairline-960.jpg"
+    "mid": "/photos/big-forehead-high-hairline-960.jpg",
+    "frame": "22-forehead-3-wide-curtains"
   },
   "haircut-for-your-hair-type": {
     "file": "/photos/haircut-for-your-hair-type.jpg",
     "thumb": "/photos/haircut-for-your-hair-type-640.jpg",
     "width": 1600,
     "height": 800,
-    "mid": "/photos/haircut-for-your-hair-type-960.jpg"
+    "mid": "/photos/haircut-for-your-hair-type-960.jpg",
+    "frame": "23-type-3-curly-fringe"
   },
   "chubby-face-slim-face-cheekbones": {
     "file": "/photos/chubby-face-slim-face-cheekbones.jpg",
     "thumb": "/photos/chubby-face-slim-face-cheekbones-640.jpg",
     "width": 1600,
     "height": 800,
-    "mid": "/photos/chubby-face-slim-face-cheekbones-960.jpg"
+    "mid": "/photos/chubby-face-slim-face-cheekbones-960.jpg",
+    "frame": "24-face-3-cheekbones"
   },
   "products-for-thin-hair": {
     "file": "/photos/products-for-thin-hair.jpg",
     "thumb": "/photos/products-for-thin-hair-640.jpg",
     "width": 1600,
     "height": 800,
-    "mid": "/photos/products-for-thin-hair-960.jpg"
+    "mid": "/photos/products-for-thin-hair-960.jpg",
+    "frame": "25-products-6-jars"
   },
   "receding-hairline-cuts": {
     "file": "/photos/receding-hairline-cuts.jpg",
     "thumb": "/photos/receding-hairline-cuts-640.jpg",
     "width": 1600,
     "height": 800,
-    "mid": "/photos/receding-hairline-cuts-960.jpg"
+    "mid": "/photos/receding-hairline-cuts-960.jpg",
+    "frame": "26-hairline-5-buzz-beard"
   },
   "look-taller-younger-sharper": {
     "file": "/photos/look-taller-younger-sharper.jpg",
     "thumb": "/photos/look-taller-younger-sharper-640.jpg",
     "width": 1600,
     "height": 800,
-    "mid": "/photos/look-taller-younger-sharper-960.jpg"
+    "mid": "/photos/look-taller-younger-sharper-960.jpg",
+    "frame": "27-look-3-slick-back"
   },
   "washing-habits-damage-tests": {
     "file": "/photos/washing-habits-damage-tests.jpg",
     "thumb": "/photos/washing-habits-damage-tests-640.jpg",
     "width": 1600,
     "height": 800,
-    "mid": "/photos/washing-habits-damage-tests-960.jpg"
+    "mid": "/photos/washing-habits-damage-tests-960.jpg",
+    "frame": "29-wash-3-comb"
   },
   "ears-that-stick-out": {
     "file": "/photos/ears-that-stick-out.jpg",
     "thumb": "/photos/ears-that-stick-out-640.jpg",
     "width": 1600,
     "height": 800,
-    "mid": "/photos/ears-that-stick-out-960.jpg"
+    "mid": "/photos/ears-that-stick-out-960.jpg",
+    "frame": "30-ears-1-big-covered"
   },
   "patchy-beard": {
     "file": "/photos/patchy-beard.jpg",
     "thumb": "/photos/patchy-beard-640.jpg",
     "width": 1600,
     "height": 800,
-    "mid": "/photos/patchy-beard-960.jpg"
+    "mid": "/photos/patchy-beard-960.jpg",
+    "frame": "31-beard-2-low-cheek-line"
   },
   "glasses-eyebrows-eyes": {
     "file": "/photos/glasses-eyebrows-eyes.jpg",
     "thumb": "/photos/glasses-eyebrows-eyes-640.jpg",
     "width": 1600,
     "height": 800,
-    "mid": "/photos/glasses-eyebrows-eyes-960.jpg"
+    "mid": "/photos/glasses-eyebrows-eyes-960.jpg",
+    "frame": "32-eyes-1-glasses"
   },
   "does-a-cap-make-you-bald": {
     "file": "/photos/does-a-cap-make-you-bald.jpg",
     "thumb": "/photos/does-a-cap-make-you-bald-640.jpg",
     "width": 1600,
     "height": 800,
-    "mid": "/photos/does-a-cap-make-you-bald-960.jpg"
+    "mid": "/photos/does-a-cap-make-you-bald-960.jpg",
+    "frame": "33-cap-2-fits"
   },
   "head-shape-haircut": {
     "file": "/photos/head-shape-haircut.jpg",
     "thumb": "/photos/head-shape-haircut-640.jpg",
     "width": 1600,
     "height": 800,
-    "mid": "/photos/head-shape-haircut-960.jpg"
+    "mid": "/photos/head-shape-haircut-960.jpg",
+    "frame": "34-head-5-back-sticks-out"
   },
   "haircuts-for-a-long-face": {
     "file": "/photos/haircuts-for-a-long-face.jpg",
     "thumb": "/photos/haircuts-for-a-long-face-640.jpg",
     "width": 1600,
     "height": 800,
-    "mid": "/photos/haircuts-for-a-long-face-960.jpg"
+    "mid": "/photos/haircuts-for-a-long-face-960.jpg",
+    "frame": "35-long-2-fuller-sides"
   },
   "hairline-shapes": {
     "file": "/photos/hairline-shapes.jpg",
     "thumb": "/photos/hairline-shapes-640.jpg",
     "width": 1600,
     "height": 800,
-    "mid": "/photos/hairline-shapes-960.jpg"
+    "mid": "/photos/hairline-shapes-960.jpg",
+    "frame": "36-hairline-4-widows-peak"
   }
 }

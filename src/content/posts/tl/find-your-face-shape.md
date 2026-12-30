@@ -8,7 +8,7 @@ keywords:
   - "paano malaman ang hugis ng mukha"
   - "gupit para sa bilog na mukha"
   - "face shape"
-coverAlt: "Tinitingnan ng isang lalaki ang gupit niya sa salamin ng barbershop"
+coverAlt: "Isang lalaking nakaharap sa kamera sa upuan ng barbero"
 ---
 
 Nakasalalay sa mukhang binabalangkas nito ang pinakabagay na gupit para sa iyo. Nagdaragdag ang gupit ng taas sa isang bahagi at lapad sa iba, kaya ang unang hakbang ay alamin ang hugis ng mukha mo (face shape) at kung ano ang binabalanse mo. Kailangan mo ng salamin, malambot na panukat at dalawang minuto.

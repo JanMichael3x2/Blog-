@@ -14,9 +14,11 @@ With no names, every PNG in the folder is converted; a frame that already has bo
 unless the original is newer.
 
         python3 tools/frames.py <folder> --covers
-writes the cover picture of every post whose entry in src/data/explain.json names a "cover" frame:
+writes the cover picture of every photo in src/data/photos.json that names a "frame":
 public/photos/<photo>.jpg (1600 x 800, the top of the frame, so the hair is never cut), -960.jpg and
--640.jpg (640 x 427, the man's side of the picture), and sets the size in src/data/photos.json.
+-640.jpg (640 x 427, the man's side of the picture), and sets the size. "flip": true mirrors the frame
+so the man stands on the right (the home page's "Cover story" badge sits top-left); "focus": "right"
+says which side the man is on, for the crops here and for object-position on the page.
 """
 import json
 import sys
@@ -55,33 +57,33 @@ ROOT = Path(__file__).resolve().parent.parent
 PHOTOS = ROOT / 'public' / 'photos'
 
 
-def cover(src: Path, photo: str) -> None:
+def cover(src: Path, photo: str, flip: bool = False, focus: str = 'left') -> None:
     with Image.open(src) as im:
         im = im.convert('RGB')
         w, h = im.size
         # A 2:1 band from the top of the picture: the head keeps its hair, the cape loses its hem.
         band = im.crop((0, 0, w, w // 2)).resize((1600, 800), Image.Resampling.LANCZOS)
+        if flip:
+            band = band.transpose(Image.Transpose.FLIP_LEFT_RIGHT)
         band.save(PHOTOS / f'{photo}.jpg', 'JPEG', quality=86, optimize=True, progressive=True)
         band.resize((960, 480), Image.Resampling.LANCZOS).save(PHOTOS / f'{photo}-960.jpg', 'JPEG', quality=84, optimize=True, progressive=True)
         # The card picture is 3:2 and keeps the man's side of the frame.
-        band.crop((0, 0, 1200, 800)).resize((640, 427), Image.Resampling.LANCZOS).save(PHOTOS / f'{photo}-640.jpg', 'JPEG', quality=84, optimize=True, progressive=True)
+        box = (400, 0, 1600, 800) if focus == 'right' else (0, 0, 1200, 800)
+        band.crop(box).resize((640, 427), Image.Resampling.LANCZOS).save(PHOTOS / f'{photo}-640.jpg', 'JPEG', quality=84, optimize=True, progressive=True)
 
 
 def covers(folder: Path) -> int:
-    explain = json.load(open(ROOT / 'src' / 'data' / 'explain.json'))
-    posts = json.load(open(ROOT / 'src' / 'data' / 'posts.json'))
     photos_path = ROOT / 'src' / 'data' / 'photos.json'
     photos = json.load(open(photos_path))
-    for slug, one in explain.items():
-        if 'cover' not in one:
+    for photo, one in photos.items():
+        if 'frame' not in one:
             continue
-        photo = posts[slug]['photo']
-        src = folder / f"{one['frames']}-{one['cover']}.png"
+        src = folder / f"{one['frame']}.png"
         if not src.exists():
             print(f'missing: {src}')
             continue
-        cover(src, photo)
-        photos[photo].update({'width': 1600, 'height': 800})
+        cover(src, photo, bool(one.get('flip')), one.get('focus', 'left'))
+        one.update({'width': 1600, 'height': 800})
         print(f'{photo:36} <- {src.name}')
     photos_path.write_text(json.dumps(photos, indent=2) + '\n')
     return 0

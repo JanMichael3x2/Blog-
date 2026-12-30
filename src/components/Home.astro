@@ -49,7 +49,7 @@ const schema = [
       <div class="cover">
         <a class="cover-media" href={urlOf(lead)} tabindex="-1" aria-hidden="true">
           {photo
-            ? <img src={photo.file} srcset={photo.mid ? `${photo.mid} 960w, ${photo.file} 1600w` : undefined} sizes={photo.mid ? '(max-width: 760px) 100vw, 680px' : undefined} alt="" width={photo.width} height={photo.height} fetchpriority="high" />
+            ? <img class:list={[photo.focus && `focus-${photo.focus}`]} src={photo.file} srcset={photo.mid ? `${photo.mid} 960w, ${photo.file} 1600w` : undefined} sizes={photo.mid ? '(max-width: 760px) 100vw, 680px' : undefined} alt="" width={photo.width} height={photo.height} fetchpriority="high" />
             : <img class="art" src="/art/hero.svg" alt="" width="2600" height="900" fetchpriority="high" />}
           <span class="tag">{t.cover}</span>
           {preview && !photo && <span class="soon">{t.photoSoon}</span>}
