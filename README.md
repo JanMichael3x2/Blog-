@@ -39,12 +39,21 @@ Write the post here.
 - `section` is one of `face`, `cut`, `styling`, `life`, `beard`, `care`, `chair`.
 - `art` picks the drawing: `fades`, `guards`, `growth`, `faces`, `taper`, `products`, `beard`, `types`, or `plain`. The drawings are made by `npm run art`.
 - `photo` names an entry in `src/data/photos.json`: `{ "file": "/photos/name.jpg", "mid": "/photos/name-960.jpg", "thumb": "/photos/name-640.jpg", "width": 1600, "height": 900 }`, with the three files in `public/photos/`. While an entry is `null` the drawing is the cover.
-- Covers are illustrations drawn by `tools/paint.py` (no photographs, no outside files). For a new post: `pip install cairocffi opencv-python-headless numpy pillow`, then `python3 tools/paint.py public/photos <post-name> --like <scene> --seed 7`. It redraws one of the ten scenes (`fade`, `taper`, `beard`, `hair-type`, `face-shape`, `confidence`, `briefing`, `how-often`, `clippers`, `products`) with other lights, skin, hair colour and fade height, and writes the three sizes. Look at the picture before using it; change the seed if it looks wrong. Never add hands or close-up faces.
+- Covers are illustrations drawn by `tools/paint.py` (no photographs, no outside files), except for the feature series (queue lines 20 to 36), whose covers and explainers use the frames described under "The explainers" below. For a new post: `pip install cairocffi opencv-python-headless numpy pillow`, then `python3 tools/paint.py public/photos <post-name> --like <scene> --seed 7`. It redraws one of the ten scenes (`fade`, `taper`, `beard`, `hair-type`, `face-shape`, `confidence`, `briefing`, `how-often`, `clippers`, `products`) with other lights, skin, hair colour and fade height, and writes the three sizes. Look at the picture before using it; change the seed if it looks wrong. Never add hands or close-up faces.
 - `"draft": true` keeps a post off the site until its day. `python3 tools/publish_next.py` publishes the next waiting post; `python3 tools/approval_mail.py /tmp/approval` writes the email that shows it to the approver first.
 - Links to other posts are written with the language in front, for example `/hi/taper-vs-fade/` (English: `/taper-vs-fade/`).
 - Each post ends with "Say it at the chair": the request in the post's language and, under it, in English (Arabic on the English pages).
 
 Save to the `main` branch and the site rebuilds by itself.
+
+### The explainers
+
+The posts of the feature series (queue lines 20 to 36, one feature of the face each) carry an animated explainer under the cover: photographs of one fictional man, one per rule, that take turns every four seconds with an arrow or tick beside him and the rule's words in the post's language. The man is not a real person: Kai generates the pictures himself with an AI image tool from the prompts in the Project doc "Image prompts for the feature series", and keeps the originals outside the repo.
+
+- `tools/frames.py <folder>` writes the web copies of new originals to `public/explain/<name>-1280.webp` and `-768.webp`.
+- `src/data/explain.json` lists each post's scenes: the frame, the cue (`up`, `down`, `forward`, `back`, `tick`, `cross`) and where it sits, in percent of the picture. `src/components/Explainer.astro` renders them; a scene whose frame is not made yet is left out.
+- The words live in `src/i18n/text/<lang>.json` under `"explain"`, one `[headline, advice]` pair per scene. A language without them shows the English words, so translate them together with the post.
+- These posts' covers are frames too: `src/data/photos.json` names the frame (`"frame"`, with `"flip"` and `"focus"` where the man must stand on the right), and `tools/frames.py <folder> --covers` writes the three cover sizes.
 
 ## Search engines
 
@@ -103,12 +112,12 @@ The scheduled task "Daily blog post" follows these steps twice a day, at 9:30 an
 
 1. **See where things stand:** `python3 tools/publish_next.py --check`
    - "already out today": do the health check below, log it, and stop.
-   - "no post is waiting": write one first (step 5), then go on.
+   - "no post is waiting in all 12 languages": write one first (step 5), then go on. A waiting post that is still missing a language keeps its place but is passed over until its files are there.
    - "stopped today": the approver stopped today's post. Nothing goes out today, and `publish_next.py` refuses to publish. Do the health check below, log it, and stop.
 2. **Publish:** `python3 tools/publish_next.py`. It dates the next waiting post today, removes its draft mark, and prints the post's name on the last line.
 3. **Build and check:** `npm ci && npm run build && python3 tools/seo_check.py dist src/content/posts`. The check must say `PROBLEMS: none`. If it does not, fix the cause in the post's own files when it is simple. If it is not, undo with `git checkout .`, log the failure and stop: never push a broken site.
 4. **Put it online:** commit as `Publish No. N: <English headline>` and `git push origin main`. GitHub then rebuilds the site (workflow "Publish the blog") and serves it within about three minutes.
-5. **Keep three posts waiting:** when fewer than three are waiting, write new ones from the queue in `PLAN.md`, as "Write a new post" above describes: 12 language files, a line in `src/data/posts.json` with `"draft": true` after the other waiting posts, and a cover with its line in `src/data/photos.json`. Build and check again, then commit as `Add waiting post: <name>` and push.
+5. **Keep three posts waiting:** when fewer than three waiting posts are in all 12 languages (`--check` prints the count), write new ones from the queue in `PLAN.md`, as "Write a new post" above describes: 12 language files, a line in `src/data/posts.json` with `"draft": true` after the other waiting posts, and a cover with its line in `src/data/photos.json`. Build and check again, then commit as `Add waiting post: <name>` and push.
 6. **Confirm:** wait three minutes, then run `gh api "repos/JanMichael3x2/Blog-/actions/runs?per_page=4" --jq '.workflow_runs[] | [.name, .head_branch, .status, .conclusion] | @tsv'`. The newest "Publish the blog" (main) and "pages build and deployment" (gh-pages) must both say `completed success`. If one is still running, wait two minutes and look again, three times at most. The blog's own address cannot be opened from the run's tools, so this is the proof.
 7. **Log:** `python3 tools/runlog.py "OK published No. N <name>; waiting W"`. The log is the file `runs.md` on the `run-log` branch.
 8. **Tell Kai** in two or three plain sentences what went live, with the link `https://blog.newlookbusinessae.com/<name>/`.
