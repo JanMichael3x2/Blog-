@@ -232,5 +232,12 @@
     "height": 800,
     "mid": "/photos/new-haircuts-for-men-2027-960.jpg",
     "frame": "cover-12-new-haircuts"
+  },
+  "burst-fade": {
+    "file": "/photos/burst-fade.jpg",
+    "thumb": "/photos/burst-fade-640.jpg",
+    "width": 1600,
+    "height": 900,
+    "mid": "/photos/burst-fade-960.jpg"
   }
 }
