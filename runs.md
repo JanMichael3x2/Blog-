@@ -34,3 +34,4 @@
 - 2026-12-30 11:31 | OK already out today; build, check and push access fine; waiting 3
 - 2026-12-31 07:08 | OK approval sent: how-to-brief-your-barber
 - 2026-12-31 09:07 | OK approval: how-to-brief-your-barber, no answer
+- 2026-12-31 09:47 | OK published No. 10 how-to-brief-your-barber; waiting 3; wrote burst-fade
