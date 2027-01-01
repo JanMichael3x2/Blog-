@@ -239,5 +239,12 @@
     "width": 1600,
     "height": 900,
     "mid": "/photos/burst-fade-960.jpg"
+  },
+  "buzz-cut": {
+    "file": "/photos/buzz-cut.jpg",
+    "thumb": "/photos/buzz-cut-640.jpg",
+    "width": 1600,
+    "height": 900,
+    "mid": "/photos/buzz-cut-960.jpg"
   }
 }
