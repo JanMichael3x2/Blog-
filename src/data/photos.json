@@ -246,5 +246,12 @@
     "width": 1600,
     "height": 900,
     "mid": "/photos/buzz-cut-960.jpg"
+  },
+  "slick-back": {
+    "file": "/photos/slick-back.jpg",
+    "thumb": "/photos/slick-back-640.jpg",
+    "width": 1600,
+    "height": 900,
+    "mid": "/photos/slick-back-960.jpg"
   }
 }

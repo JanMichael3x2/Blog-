@@ -29,5 +29,6 @@
   "haircuts-for-a-long-face": { "date": "2027-01-18", "art": "faces", "section": "face", "photo": "haircuts-for-a-long-face", "draft": true },
   "hairline-shapes": { "date": "2027-01-19", "art": "faces", "section": "face", "photo": "hairline-shapes", "draft": true },
   "burst-fade": { "date": "2027-01-20", "art": "plain", "section": "cut", "photo": "burst-fade", "draft": true },
-  "buzz-cut": { "date": "2027-01-21", "art": "plain", "section": "cut", "photo": "buzz-cut", "draft": true }
+  "buzz-cut": { "date": "2027-01-21", "art": "plain", "section": "cut", "photo": "buzz-cut", "draft": true },
+  "slick-back": { "date": "2027-01-22", "art": "products", "section": "styling", "photo": "slick-back", "draft": true }
 }
