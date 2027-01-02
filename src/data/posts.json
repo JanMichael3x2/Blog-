@@ -10,7 +10,7 @@
   "know-your-hair-type": { "date": "2026-12-30", "art": "types", "section": "care", "photo": "hair-type" },
   "how-to-brief-your-barber": { "date": "2026-12-31", "art": "plain", "section": "chair", "photo": "briefing" },
   "low-taper-fade": { "date": "2027-01-01", "art": "taper", "section": "cut", "photo": "low-taper-fade" },
-  "new-haircuts-for-men-2027": { "date": "2027-01-02", "art": "plain", "section": "cut", "photo": "new-haircuts-for-men-2027", "draft": true },
+  "new-haircuts-for-men-2027": { "date": "2027-01-02", "art": "plain", "section": "cut", "photo": "new-haircuts-for-men-2027" },
   "big-nose-small-nose": { "date": "2027-01-03", "art": "faces", "section": "face", "photo": "big-nose", "draft": true },
   "what-haircut-suits-me": { "date": "2027-01-04", "art": "faces", "section": "face", "photo": "what-haircut-suits-me", "draft": true },
   "beard-for-shaved-head": { "date": "2027-01-05", "art": "beard", "section": "beard", "photo": "beard-for-shaved-head", "draft": true },
