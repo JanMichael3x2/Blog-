@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://blog.newlookbusinessae.com/sitemap-index.xml
